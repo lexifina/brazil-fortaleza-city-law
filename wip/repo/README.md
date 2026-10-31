@@ -24,7 +24,7 @@ The first version is the Lei Orgânica of 15 December 2006 as SAPL gives it in f
 
 ## How it is built
 
-Each SAPL view becomes one file per Art.; each provision is one line, its label ("Art. 1º.", "§ 1º", "XV –") followed by its text; headings stand above the first article under them; `000-titulo.md` holds the preamble. The notes SAPL keeps under a provision and provisions it marks as superseded are left out. Table rows are one line each, cells separated by ` | `.
+Each SAPL view becomes one file per Art.; each provision is one line, its label ("Art. 1º.", "§ 1º", "XV –") followed by its text; headings stand above the first article under them; `000-titulo.md` holds the preamble. The notes SAPL keeps under a provision or links into it ("Inclusão feita pelo ..."), provisions it marks as superseded and the amending acts' own blocks it shows inside the text are left out. Table rows are one line each, cells separated by ` | `.
 
 ## How it is checked
 
