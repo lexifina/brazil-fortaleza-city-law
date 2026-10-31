@@ -53,13 +53,17 @@ class TA(HTMLParser):
             return
         cls = (dict(attrs).get('class') or '').split()
         role = None
-        if tag == 'div' and 'dptt' in cls:
+        if tag == 'div' and 'bloco_alteracao' in cls:
+            role = 'skip'  # the amending act's own block, shown inside the text: not the Lei Orgânica's words
+        elif tag == 'div' and 'dptt' in cls:
             role = 'skip' if 'desativado' in cls else 'dptt'
             if role == 'dptt':
                 self.flush()
                 self.buf = []
         elif tag == 'div' and 'dn' in cls:
             role = 'skip'
+        elif tag == 'a' and 'nota-alteracao' in cls:
+            role = 'skip'  # SAPL's note "Inclusão feita pelo Art. 1º. - Emenda à Lei Orgânica nº ..."
         elif tag == 'a' and 'dpt-link' in cls:
             role = 'label'
         self.stack.append((tag, role))
