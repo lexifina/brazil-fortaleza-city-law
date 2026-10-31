@@ -147,11 +147,12 @@ AI = ["Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources
 
 
 def law_key(label):
-    m = re.search(r'Emenda à Lei Orgânica nº\s*(\d+), de (\d{1,2}) de (\w+) de (\d{4})', label)
+    m = re.search(r'Emenda à Lei Orgânica nº\s*(\d+)(?:-([A-Za-z]))?, de (\d{1,2}) de (\w+) de (\d{4})', label)
     if not m:
         return None, None
-    d = f'{m.group(4)}-{MONTHS[m.group(3).lower()]:02d}-{int(m.group(2)):02d}'
-    return f'elo-{m.group(4)}-{int(m.group(1)):03d}', d
+    d = f'{m.group(5)}-{MONTHS[m.group(4).lower()]:02d}-{int(m.group(3)):02d}'
+    suffix = f'-{m.group(2).lower()}' if m.group(2) else ''  # "nº 5-A"
+    return f'elo-{m.group(5)}-{int(m.group(1)):03d}{suffix}', d
 
 
 def main():
@@ -164,6 +165,8 @@ def main():
         p = RAW / sha((BASE + m.group(0)).encode())
         if not p.exists():
             raise SystemExit(f'not fetched yet: {m.group(0)}')
+        if m.group(3) < m.group(2):
+            continue  # an empty period (ends the day before it starts), naming no act: SAPL bookkeeping, no version
         views.append((m.group(2), int(m.group(1)), m.group(0), p))
     views = sorted(set(views))
     # The text in force now ("Texto Atual") is the norma page itself: "Vigência a partir de <b>30 de Junho de 2025</b>"
