@@ -4,7 +4,8 @@ parser, none of the builder's code).
     python -X utf8 check_letters.py [part.json ...]
 
 For each version the page is cut at every provision block ('<div class="dptt'); each block runs to the provision's
-notes ('<div class="dn"'), which are left out, as are blocks marked "desativado". The blocks' text, reduced to letters
+notes ('<div class="dn"'), which are left out, as are blocks marked "desativado", blocks right after a
+'bloco_alteracao' opening (the amending act's own block) and SAPL's "nota-alteracao" links. The blocks' text, reduced to letters
 and digits, must equal the version's unit files (changes applied to the version before) reduced the same way, each unit
 found at its place in document order.
 """
@@ -20,11 +21,13 @@ def ld(s):
 
 def page_text(raw):
     s = raw.decode('utf-8', 'replace')
+    s = re.sub(r'(?s)<a class="nota-alteracao"[^>]*>.*?</a>', ' ', s)  # SAPL's "Inclusão feita pelo ..." notes
     out = []
-    for chunk in s.split('<div class="dptt')[1:]:
+    parts = s.split('<div class="dptt')
+    for before, chunk in zip(parts, parts[1:]):
         cls = chunk[:chunk.index('"')]
-        if 'desativado' in cls:
-            continue
+        if 'desativado' in cls or 'bloco_alteracao' in before[-120:]:
+            continue  # superseded provisions; the amending act's own block shown inside the text
         chunk = chunk[chunk.index('>') + 1:]
         j = chunk.find('<div class="dn"')
         out.append(chunk[:j if j >= 0 else len(chunk)])

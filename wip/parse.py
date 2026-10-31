@@ -7,7 +7,8 @@ SAPL keeps the Lei Orgânica (2006) as a "Texto Articulado" (TA 44) with one vie
 from <from>, and the act that gave it ("Dada por
 Emenda à Lei Orgânica nº ..."). Each view is one version, dated by its <from> day and credited to that act (the first
 to the Lei Orgânica itself). Each provision is one line: its label ("Art. 1º.", "§ 1º", "XV –") and its text; the
-notes SAPL keeps under a provision and any provision it marks as superseded ("desativado") are left out.
+notes SAPL keeps under a provision or links into it ("Inclusão feita pelo ..."), any provision it marks as superseded
+("desativado") and the amending act's own blocks it shows inside the text ("bloco_alteracao") are left out.
 """
 import argparse, html, json, re, sys
 from html.parser import HTMLParser
@@ -136,8 +137,8 @@ DECISIONS = [
     '"Dada por" Emenda à Lei Orgânica nº 25). Where SAPL starts a period without naming an amending act (from 27 August '
     '2021), the units that changed are left uncredited and committed as publisher commits, not guessed.',
     'Each provision is one line: its label ("Art. 1º.", "§ 1º", "XV –") followed by its text; table rows are one line '
-    'each, cells separated by " | ". Notes SAPL keeps under a provision and provisions it marks as superseded are left '
-    'out.',
+    'each, cells separated by " | ". Notes SAPL keeps under a provision or links into it ("Inclusão feita pelo ..."), '
+    'provisions it marks as superseded and the amending acts own blocks it shows inside the text are left out.',
     'One file per Art.; headings stand above the first article under them; the "Ato das Disposições Orgânicas '
     'Transitórias", numbered from 1 again, is adt-*. "000-titulo" holds the preamble.',
 ]
