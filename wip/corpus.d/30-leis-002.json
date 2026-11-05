@@ -1,0 +1,1887 @@
+{
+ "country": {
+  "code": "BR-CE-FORTALEZA",
+  "name": "Fortaleza",
+  "slug": "brazil-fortaleza-city",
+  "lang": "pt",
+  "tz": "America/Fortaleza",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Fortaleza (SAPL)",
+   "email": "sapl@fortaleza.ce.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Fortaleza, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.fortaleza.ce.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Fortaleza, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-05",
+   "licence": "Texts: Câmara Municipal de Fortaleza, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.fortaleza.ce.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "29 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2026-11659": {
+   "label": "Lei nº 11.659, de 29 de maio de 2026",
+   "title": "Autoriza o Chefe do Poder Executivo a desafetar, reafetar e conceder o uso de bens públicos municipais em favor da Mitra Arquidiocesana de Fortaleza.",
+   "kind": "law",
+   "enacted": "2026-05-29",
+   "published": null,
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14437",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2026-00460": {
+   "label": "Lei Complementar nº 460, de 26 de maio de 2026",
+   "title": "ALTERA DISPOSITIVOS DAS LEIS COMPLEMENTARES Nº 176, DE 19 DE DEZEMBRO DE 2014, E Nº 422, DE 20 DE MARÇO DE 2025, QUE TRATAM DA ORGANIZAÇÃO E A ESTRUTURA ADMINISTRATIVA DO PODER EXECUTIVO MUNICIPAL, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2026-05-26",
+   "published": null,
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14433",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-11658": {
+   "label": "Lei nº 11.658, de 20 de maio de 2026",
+   "title": "Desafeta imóvel público municipal, autoriza o Chefe do Poder Executivo municipal a conceder o uso da área à Escola de Trabalho Oficina do Senhor e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-05-20",
+   "published": null,
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14436",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-11657": {
+   "label": "Lei nº 11.657, de 20 de maio de 2026",
+   "title": "Institui a Semana Municipal de Conscientização Sobre o Transtorno do Déficit de Atenção com Hiperatividade (TDAH) no Calendário Oficial de Eventos do Município de Fortaleza e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-05-20",
+   "published": null,
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14435",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-11656": {
+   "label": "Lei nº 11.656, de 14 de maio de 2026",
+   "title": "CRIA O SELO MAIS MULHERES NA CULTURA NO ÂMBITO DO MUNICÍPIO DE FORTALEZA, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2026-05-14",
+   "published": "2026-05-14",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14458",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-11655": {
+   "label": "Lei nº 11.655, de 13 de maio de 2026",
+   "title": "Institui, no Calendário Oficial do Município de Fortaleza, o dia 3 de julho como data oficial comemorativa do aniversário do Bairro Manuel Sátiro",
+   "kind": "law",
+   "enacted": "2026-05-13",
+   "published": "2026-05-14",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14422",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-11654": {
+   "label": "Lei nº 11.654, de 13 de maio de 2026",
+   "title": "Fica instituído, no Calendário Oficial de Eventos do Município, o Dia do Conselheiro de Saúde, a ser comemorado, anualmente, no dia 25 de abril, e dá outras providências",
+   "kind": "law",
+   "enacted": "2026-05-13",
+   "published": "2026-05-13",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14421",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-11653": {
+   "label": "Lei nº 11.653, de 8 de maio de 2026",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a conceder o uso de área localizada na Rua Maestro Néo Miranda com a Rua Ademar Paula, no Bairro Boa Vista/Castelão, oriunda do Loteamento Castelão III, à Mitra Arquidiocesana de Fortaleza e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-05-08",
+   "published": "2026-05-08",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14420",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-11652": {
+   "label": "Lei nº 11.652, de 29 de abril de 2026",
+   "title": "Desafeta bem de uso comum do povo, autoriza sua alienação pelo Poder Executivo e dá outras providências",
+   "kind": "law",
+   "enacted": "2026-04-29",
+   "published": "2026-04-29",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14419",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-11651": {
+   "label": "Lei nº 11.651, de 28 de abril de 2026",
+   "title": "Institui o Programa FortaLer - Fortaleza de Todos e Todas Alfabetizados - no âmbito da rede pública municipal de ensino de Fortaleza e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-04-28",
+   "published": "2026-04-29",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14405",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2026-00459": {
+   "label": "Lei Complementar nº 459, de 28 de abril de 2026",
+   "title": "Altera a redação do art. 75 da Lei Complementar nº 169, de 12 de setembro de 2014, que cria o Programa Escola com Excelência em Desempenho , na forma que indica e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-04-28",
+   "published": "2026-04-29",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14404",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-11649": {
+   "label": "Lei nº 11.649, de 8 de abril de 2026",
+   "title": "Institui para o ano de 2026 o feriado municipal do Aniversário da cidade de Fortaleza, em comemoração ao seu Tricentenário e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-04-08",
+   "published": "2026-04-08",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14390",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-11648": {
+   "label": "Lei nº 11.648, de 8 de abril de 2026",
+   "title": "Autoriza o Poder Executivo a contratar operação de crédito junto a instituições financeiras públicas ou privadas, com garantia da União, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-04-08",
+   "published": "2026-04-08",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14393",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-11647": {
+   "label": "Lei nº 11.647, de 8 de abril de 2026",
+   "title": "Autoriza o Poder Executivo a contratar operação de crédito com o Banco Nacional de Desenvolvimento Econômico e Social - BNDES - e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-04-08",
+   "published": "2026-04-08",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14402",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-11646": {
+   "label": "Lei nº 11.646, de 8 de abril de 2026",
+   "title": "Autoriza o Poder Executivo a contratar operação de crédito com o Banco Nacional de Desenvolvimento Econômico e Social - BNDES - e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-04-08",
+   "published": "2026-04-08",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14397",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-11645": {
+   "label": "Lei nº 11.645, de 8 de abril de 2026",
+   "title": "Autoriza o Poder Executivo a contratar operação de crédito com o BANCO DO BRASIL S.A. e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-04-08",
+   "published": "2026-04-08",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14396",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-11644": {
+   "label": "Lei nº 11.644, de 8 de abril de 2026",
+   "title": "Autoriza o Poder Executivo a contratar operação de crédito externo com o Banco Internacional para Reconstrução e Desenvolvimento, com a garantia da União e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-04-08",
+   "published": "2026-04-08",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14395",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-11643": {
+   "label": "Lei nº 11.643, de 7 de abril de 2026",
+   "title": "DESAFETA BEM IMÓVEL PÚBLICO DE USO ESPECIAL, AUTORIZA SUA PERMUTA E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2026-04-07",
+   "published": "2026-04-08",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14392",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-11642": {
+   "label": "Lei nº 11.642, de 7 de abril de 2026",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a conceder subsídio ao serviço de transporte público coletivo regular e complementar de passageiros, executado sob regime de concessão e permissão no Município de Fortaleza, na forma que indica.",
+   "kind": "law",
+   "enacted": "2026-04-07",
+   "published": "2026-04-07",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14391",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-11641": {
+   "label": "Lei nº 11.641, de 30 de março de 2026",
+   "title": "INCLUI NO CALENDÁRIO OFICIAL DE EVENTOS DO MUNICÍPIO DE FORTALEZA, O \"CAMPEONATO CEARENSE DE TAEKWONDO\", REALIZADO NO MÊS DE MARÇO.",
+   "kind": "law",
+   "enacted": "2026-03-30",
+   "published": "2026-03-30",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14381",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-11640": {
+   "label": "Lei nº 11.640, de 30 de março de 2026",
+   "title": "INCLUI NO CALENDÁRIO OFICIAL DE EVENTOS DO MUNICÍPIO DE FORTALEZA O \"CAMPEONATO CEARENSE DE PIPA\", REALIZADO NO MÊS DE MAIO.",
+   "kind": "law",
+   "enacted": "2026-03-30",
+   "published": "2026-03-30",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14403",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-11639": {
+   "label": "Lei nº 11.639, de 30 de março de 2026",
+   "title": "INCLUI NO CALENDÁRIO OFICIAL DE EVENTOS DO MUNICÍPIO DE FORTALEZA, A \"COPA CEARENSE DE BASQUETE\", REALIZADO NO MÊS DE JULHO.",
+   "kind": "law",
+   "enacted": "2026-03-30",
+   "published": "2026-03-30",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14380",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-11638": {
+   "label": "Lei nº 11.638, de 16 de março de 2026",
+   "title": "DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL ESPECIAL E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2026-03-16",
+   "published": "2026-03-16",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14379",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-11637": {
+   "label": "Lei nº 11.637, de 16 de março de 2026",
+   "title": "AUTORIZA AO PODER EXECUTIVO ABERTURA DE CRÉDITO ADICIONAL ESPECIAL PARA PROMOVER ALTERAÇÃO DE SUBFUNÇÃOORÇAMENTÁRIA NA LEI ORÇAMENTÁRIA ANUAL (LOA) DO EXERCÍCIO DE 2026, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2026-03-16",
+   "published": null,
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14376",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-11636": {
+   "label": "Lei nº 11.636, de 10 de março de 2026",
+   "title": "Desafetas imóveis públicos, bens de uso comum do povo, em situação de ocupação consolidada, autoriza sua alienação pelo Poder Executivo e atualiza os limites do Parque Arquiteto Otacílio Teixeira Neto, conhecido como Parque Bisão.",
+   "kind": "law",
+   "enacted": "2026-03-10",
+   "published": "2026-03-10",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14374",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-11632": {
+   "label": "Lei nº 11.632, de 11 de fevereiro de 2026",
+   "title": "Promove o reajuste dos vencimentos-base dos profissionais do magistério e dos servidores ocupantes dos cargos de Assistente da Educação Infantil e Secretário de Unidade Escolar do Núcleo de Atividades de Apoio à Docência do Município de Fortaleza, na forma que indica.",
+   "kind": "law",
+   "enacted": "2026-02-11",
+   "published": "2026-02-11",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14355",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-11620": {
+   "label": "Lei nº 11.620, de 7 de janeiro de 2026",
+   "title": "INSTITUI A POLÍTICA MUNICIPAL DE ECONOMIA CRIATIVA NO MUNICÍPIO DE FORTALEZA E ATRIBUI À SECRETARIA MUNICIPAL DE DESENVOLVIMENTO ECONÔMICO A SUA IMPLEMENTAÇÃO E FOMENTO.",
+   "kind": "law",
+   "enacted": "2026-01-07",
+   "published": "2026-01-07",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14338",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-11616": {
+   "label": "Lei nº 11.616, de 29 de dezembro de 2025",
+   "title": "DISPÕE SOBRE A CONCESSÃO DE INCENTIVO POR PARTE DO PODER EXECUTIVO MUNICIPAL AOS SERVIDORES PÚBLICOS MUNICIPAIS DAS CATEGORIAS DE MÉDICOS, ENFERMEIROS, TÉCNICOS DE ENFERMAGEM E MOTORISTAS SOCORRISTAS, ASSIM COMO AOS OCUPANTES DE CARGOS DE PROVIMENTO EM COMISSÃO QUE DESEMPENHEM ESPECIFICAMENTE A FUNÇÃO DE COORDENAÇÃO OPERACIONAL, DURANTE O EVENTO DO RÉVEILLON DE FORTALEZA 2025/2026, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2025-12-29",
+   "published": "2025-12-29",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14335",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-00456": {
+   "label": "Lei Complementar nº 456, de 22 de dezembro de 2025",
+   "title": "PROMOVE A REESTRUTURAÇÃO ADMINISTRATIVA DA ESCOLA DO PARLAMENTO - EPFOR -, CRIADA PELA LEI COMPLEMENTAR Nº 322/2022, E DA COORDENADORIA DE INFORMAÇÃO E DADOS - COID -, CRIADA PELA LEI COMPLEMENTAR Nº 143/2013, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2025-12-22",
+   "published": "2025-12-22",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14334",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2026-11659",
+   "short": "Lei 11659/2026",
+   "title": "Lei nº 11.659, de 29 de maio de 2026",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14437",
+   "first_law": "lei-2026-11659",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-29",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2026/14437/11.659_plo_0272-26.pdf",
+     "sha256": "72a22f36dec287addcf3e952a0c0fbfc05daafacacddcb730ef2e7823b4f7b1b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.659, DE 29 DE MAIO DE 2026 Autoriza o Chefe do Poder Executivo a desafetar, reafetar e conceder o uso de bens públicos municipais em favor da Mitra Arquidiocesana de Fortaleza.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam desafetados, passando a integrar o patrimônio disponível do Município de Fortaleza, os bens públicos descritos a seguir:\nI - parte da área verde situada no Bairro Jardim das Oliveiras, oriunda do Loteamento Jardim das Oliveiras, registrada sob a matrícula n.º 48.915 do 1º CRI, totalizando uma área de 1.440,00m² e um perímetro de 156,00m, com os seguintes limites e dimensões: ao norte, por onde mede 30,00m em um segmento de reta, com início no vértice P1 (X: 555416.2143; Y: 9581876.4414), com um ângulo interno de 90°0'0\" e término no vértice P2, no sentido noroeste-sudeste, e limita-se com a Rua Lago das Orquídeas; a leste, por onde mede 48,00m em um segmento de reta, com início no vértice P2 (X: 555445.1256; Y: 9581868.4327), com um ângulo interno de 90°0'0\" e término no vértice P3, no sentido nordeste-sudoeste, e limita-se com a Rua Desembargador Eurico Monteiro; ao sul, por onde mede 30,00m em um segmento de reta, com início no vértice P3 (X: 555432.3115; Y: 9581822.1747), com um ângulo interno de 90°0'0\" e término no vértice P4, no sentido sudeste-noroeste, e limita-se com a área verde remanescente; a oeste, por onde mede 48,00m em um segmento de reta, com início no vértice P4 (X: 555403.4003; Y: 9581830.1835), com um ângulo interno de 90°0'0\" e término no vértice P1, no sentido sudoeste-nordeste, e limita-se com a Rua Desembargador Francisco Barros Fontenele.\nII - parte da área institucional situada no Bairro Jardim das Oliveiras, oriunda do Loteamento Jardim das Oliveiras, registrada sob a matrícula n.º 48.916 do 1º CRI, totalizando uma área de 3.736,79m² e um perímetro de 266,16m, com os seguintes limites e dimensões: ao norte, por onde mede 86,85m em um segmento de reta, com início no vértice P1 (X: 555143.0495; Y: 9581928.3179), com um ângulo interno de 90°0'0\" e término no vértice P2, no sentido noroeste-sudeste, e limita-se com a área verde; a leste, por onde mede 41,71m em um segmento de reta, com início no vértice P2 (X: 555226.7486; Y: 9581905.1322), com um ângulo interno de 87°20'0\" e término no vértice P3, no sentido nordeste-sudoeste, e limita-se com a área institucional remanescente; ao sul, por onde mede 86,29m em dois segmentos de reta: o primeiro medindo 52,04m, com início no vértice P3 (X: 555213.7561; Y: 9581865.4987), com um ângulo interno de 92°40'12\" e término no vértice P4, no sentido sudeste-noroeste, e limita-se com a área institucional remanescente, em uso pela Rua Castro de Alencar;\no segundo medindo 34,25m, com início no vértice P4 (X: 555163.6017; Y:\n9581879.3889), com um ângulo interno de 196°21'1\" e término no vértice P5, no sentido nordeste-sudoeste, e limita-se com a área institucional remanescente, em uso pela Rua Castro de Alencar; a oeste, por onde mede 51,31m em um segmento de reta, com início no vértice P5 (X: 555129.3514; Y: 9581878.8686), com um ângulo interno de 73°38'47\" e término no vértice P1, no sentido sudoeste-nordeste, e limita-se com rua sem denominação oficial (não implantada).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A área definida no art. 1º, inciso II, desta Lei fica integralmente afetada à destinação de área verde.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Fica o Chefe do Poder Executivo municipal autorizado a conceder o uso das áreas especificadas no art. 1º, inciso I, desta Lei, mediante celebração de contrato de concessão de uso, à Mitra Arquidiocesana de Fortaleza, entidade sem fins lucrativos, inscrita no CNPJ sob o n.º 07.210.925/0001-06, com sede nesta capital, na Avenida Dom Manoel, n.º 3, no Bairro Centro.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A concessão de uso das áreas referidas no art. 1º, inciso I, desta Lei destina-se ao desenvolvimento de atividades religiosas, pastorais e assistenciais voltadas à comunidade local.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A concessão de uso autorizada por esta Lei será outorgada pelo prazo de 10 (dez) anos, contados da data de assinatura do instrumento da respectiva outorga, renovável por iguais períodos consecutivos, desde que permaneçam os objetivos mencionados no art. 4º desta Lei, bem como a conveniência e o interesse públicos.\nA concessionária deverá iniciar a implantação do equipamento a que se destina até o prazo de 2 (dois) anos, a contar da assinatura do instrumento.\nCaso a implantação não seja iniciada em até 2 (dois) anos, o imóvel retornará automaticamente ao patrimônio do Município de Fortaleza.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 29 DE MAIO DE 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.659, de 29 de maio de 2026; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2026-00460",
+   "short": "LC 460/2026",
+   "title": "Lei Complementar nº 460, de 26 de maio de 2026",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14433",
+   "first_law": "lc-2026-00460",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-26",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2026/14433/460-2026_plc_0008-26.pdf",
+     "sha256": "0d18f7a2ee4c1aa192fbf9d1e37acc947a08103dd7280f9c9d11ef3c41119ace",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 460, DE 26 DE MAIO DE 2026 Altera dispositivos das Leis Complementares n.º 176, de 19 de dezembro de 2014, e n.º 422, de 20 de março de 2025, que tratam da organização e a estrutura administrativa do Poder Executivo Municipal, e dá outras providências.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI COMPLEMENTAR:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O Instituto de Pesquisa e Planejamento de Fortaleza (Ipplan Fortaleza) passa a ser vinculado à Secretaria Municipal de Governo (SEGOV), ficando revogado o item 1 do art. 12-A da Lei Complementar n.º 176, de 19 de dezembro de 2014; e a Autarquia de Urbanismo e Paisagismo de Fortaleza (URBFOR) passa a ser vinculada à Secretaria Municipal do Urbanismo e Meio Ambiente (SEUMA), ficando revogados os itens 5 e 5.4 do art. 12, bem como acrescidos os itens 7, 7.1 e 8, 8.1 ao art. 12, todos da Lei Complementar n.º 176/2014, passando a vigorar com a seguinte redação:\n\"Art. 12. .........................................................................................................\n.......................................................................................................................\n7. Vinculadas à Secretaria Municipal do Urbanismo e Meio Ambiente (SEUMA):\n7.1. Autarquia de Urbanismo e Paisagismo de Fortaleza (URBFOR).\n8. Vinculadas à Secretaria Municipal de Governo (SEGOV):\n8.1. Instituto de Pesquisa e Planejamento de Fortaleza (Ipplan Fortaleza).\"\n(NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O art. 31 da Lei Complementar n.º 176, de 19 de dezembro de 2014, passa a vigorar com a seguinte redação:\n\"Art. 31. A Controladoria e Ouvidoria Geral do Município (CGM) é um órgão de natureza permanente, essencial à administração pública municipal, subordinada diretamente ao Chefe do Poder Executivo Municipal, tendo como finalidade fortalecer a governança pública municipal por meio de ações de controle que contribuam para a eficiência, integridade, transparência, participação social e sustentabilidade na aplicação de recursos e melhoria da qualidade dos serviços públicos, competindo-lhe:\nI - prestar apoio e orientação técnica aos órgãos e entidades municipais no gerenciamento de riscos e no fortalecimento da governança administrativa, de modo a assegurar a conformidade legal, a qualidade do gasto público e o equilíbrio fiscal, sem prejuízo das competências de planejamento, orçamento e gestão atribuídas a SEPOG;\nII - realizar atividades de auditoria interna com o propósito de agregar valor à gestão pública, compreendendo serviços de avaliação e consultoria nos processos de governança, de gerenciamento de riscos e de controle interno, abrangendo a análise da legalidade, legitimidade, economicidade, eficiência, eficácia e efetividade da gestão contábil, orçamentária, financeira e patrimonial;\nIII - exercer a coordenação das atividades de ouvidoria, disponibilizando canal de comunicação entre a sociedade e a administração, por meio do recebimento, encaminhamento e tratamento de manifestações contendo sugestões, reclamações, denúncias, elogios etc.;\nIV - realizar atividades de avaliação da satisfação das partes interessadas com os serviços públicos municipais, produzindo dados estratégicos para o redirecionamento e aperfeiçoamento das políticas públicas municipais;\nV - disponibilizar e gerir canais de transparência ativa e passiva, assegurando o direito fundamental do cidadão de acesso às informações públicas, visando o fomento ao controle social como mecanismo para uma gestão ética, democrática e participativa;\nVI - promover ações de integridade pública e privada voltadas para a disseminação de uma cultura ética que inspire os agentes públicos e privados na prática de comportamentos alinhados com os valores e princípios do interesse público, visando a prevenção e combate a desvios de conduta, fraudes e corrupção;\nVII - coordenar ações de corregedoria, por meio de orientação às Comissões de Sindicância dos órgãos e entidades do Poder Executivo Municipal, visando a inspeção e apuração de atos lesivos à administração pública, sem prejuízo da competência da Procuradoria Geral do Município (PGM) na responsabilização de agentes públicos;\nVIII - realizar atividades de sindicância quando os envolvidos forem integrantes da direção superior ou da gerência superior dos órgãos e entidades do Poder Executivo Municipal;\nIX - apoiar o controle externo no exercício de sua missão institucional, respeitadas as competências e as atribuições estabelecidas no regulamento da Controladoria e Ouvidoria Geral do Município (CGM);\nX - desempenhar outras atividades inerentes à sua finalidade ou que lhe forem delegadas.\n§ 1º A Controladoria e Ouvidoria Geral do Município (CGM) atuará como órgão central do Sistema de Controle Interno do Poder Executivo Municipal, exercendo a coordenação geral das atividades de Controladoria, Auditoria Governamental, Ouvidoria, Acesso à Informação, Transparência, Integridade, Ética e Correição;\n§ 2º A atuação da CGM nos termos previstos neste artigo deve considerar a entrega de resultados sustentáveis e a capacidade de resposta às demandas da sociedade nas dimensões Ambiental, Social e de Governança (ESG).\" (NR)\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O inciso II do art. 74 da Lei Complementar n.º 176, de 19 de dezembro de 2024, que trata da denominação do Secretário(a) Chefe da Controladoria e Ouvidoria Geral do Município, passa a vigorar com a seguinte redação:\n\"Art. 74. .........................................................................................................\n.......................................................................................................................\nII - Secretário(a) da Controladoria e Ouvidoria Geral do Município;\" (NR)\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O art. 23 da Lei Complementar n.º 422, de 20 de março de 2025, passa a vigorar com a seguinte redação, para incluir órgãos e entidades que tiveram alteração administrativa decorrente da Lei Complementar n.º 422/2025 e estabelecer novo prazo de transição até 31 de dezembro de 2025:\n\"Art. 23. As alterações dos órgãos e entidades da Administração Pública Municipal decorrentes desta Lei Complementar, dar-se-á de forma gradativa, até 31 de dezembro de 2025, à medida que os demais instrumentos orçamentários, legais e regulamentares se concretizarem.\"\n(NR)\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Fica expressamente extinta a Coordenadoria Especial de Proteção e Bem-Estar Animal - COEPA, com a transferência de suas competências para a Secretaria Municipal de Proteção Animal (SMPA), observado o prazo de transição previsto no artigo anterior desta Lei Complementar.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O § 1º e o § 2º do art. 75 da Lei Complementar n.º 176, de 19 de dezembro de 2014, passam a vigorar com a seguinte redação:\n\"Art. 75. .........................................................................................................\n.......................................................................................................................\n§ 1º Equiparam-se a Secretário do Município, com mesmo nível hierárquico, prerrogativas e honras do cargo: o Procurador-Geral do Município, o Presidente do Instituto de Pesquisa e Planejamento de Fortaleza, o Superintendente da Agência de Fiscalização de Fortaleza, o Superintendente do Instituto de Previdência do Município, o Presidente da Fundação de Ciência, Tecnologia e Inovação de Fortaleza, o Presidente do Departamento Municipal de Proteção e Defesa dos Direitos do Consumidor, o Superintendente da Autarquia Municipal de Trânsito e Cidadania, o Superintendente da Autarquia de Urbanismo e Paisagismo de Fortaleza e os titulares das Coordenadorias Especiais de Políticas sobre Drogas, da Primeira Infância, de Articulação Política, de Relações Internacionais e Interinstitucionais, de Apoio à Governança das Regionais, bem como de Programas Integrados.\n§ 2º O Superintendente da Autarquia Municipal de Trânsito e Cidadania, o Superintendente da Autarquia de Urbanismo e Paisagismo de Fortaleza e os titulares das Coordenadorias Especiais de Políticas sobre Drogas, da Primeira Infância, de Articulação Política, de Relações Internacionais e Interinstitucionais, de Apoio à Governança das Regionais, de Programas Integrados, bem como os Secretários Regionais possuem remuneração equivalente à de Secretário Municipal.\" (NR)\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Fica extinto 01 (um) cargo de Superintendente de Autarquia (S-2) e fica criado 01 (um) cargo de Superintendente da Autarquia de Urbanismo e Paisagismo de Fortaleza (S-1), constantes do Anexo I-A da Lei Complementar n.º 176, de 19 de dezembro de 2014.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Ficam extintos 13 (treze) cargos de Direção de Nível Superior 3 (DNS-3) e 09 (nove) cargos de Direção de Assessoramento Superior 1 (DAS-1), bem como ficam criados 02 (dois) cargos de Direção de Nível Superior 1 (DNS-1) e 15 (quinze) cargos de Direção de Nível Superior 2 (DNS-2), constantes do Anexo II da Lei Complementar n.º 176, de 19 de dezembro de 2014.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º O Anexo I-A e o Anexo II da Lei Complementar n.º 176, de 19 de dezembro de 2014, passa a vigorar na forma prevista no Anexo Único desta Lei Complementar.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. O Poder Executivo fará publicar, no Diário Oficial do Município, no prazo de até 120 (cento e vinte) dias, a versão atualizada da Lei Complementar n.º 176, de 19 de dezembro de 2014, incluindo as alterações promovidas por esta Lei Complementar.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Esta Lei Complementar entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 26 DE MAIO DE 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 460, de 26 de maio de 2026; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-11658",
+   "short": "Lei 11658/2026",
+   "title": "Lei nº 11.658, de 20 de maio de 2026",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14436",
+   "first_law": "lei-2026-11658",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-20",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2026/14436/11.658_plo_0231-26.pdf",
+     "sha256": "b7770d9ed8826eb591d2d1bc3909051b880e121d52608c594d5fea557476aae0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.658, DE 20 DE MAIO DE 2026 Desafeta imóvel público municipal, autoriza o Chefe do Poder Executivo municipal a conceder o uso da área à Escola de Trabalho Oficina do Senhor e dá outras providências.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica desafetado como bem de uso comum do povo, passando a integrar o patrimônio do Município de Fortaleza como área institucional, trecho do imóvel situado na Rua Bento Albuquerque com a Rua José Borba Vasconcelos, no Bairro Cocó, oriundo do Loteamento Moderna Aldeota (retificação da urbanização dos terrenos de propriedade da Cia. Imobiliária Antônio Diogo), cadastrado na Secretaria Municipal de Planejamento, Orçamento e Gestão - Sepog -, sob o número 139_II, tombamento n.º T0000000000000000686, possuindo os seguintes limites e dimensões: terreno de formato irregular situado na Rua Bento Albuquerque, n.º 1975, no Bairro Cocó, totalizando área de 2.400,00m², perímetro de 220,00m e área construída de 800,16m², com os seguintes limites e dimensões: ao norte, por onde mede 30,00m em um segmento de reta com início no vértice P1 (X: 558632.0294; Y:\n9585869.3421), com ângulo interno de 90°00'00\" e término no vértice P2, no sentido noroeste-sudeste, e limita-se com a Rua Gilberto Studart; a leste, por onde mede 80,00m em um segmento de reta com início no vértice P2 (X: 558660.5862; Y:\n9585860.1492), com ângulo interno de 90°00'00\" e término no vértice P3, no sentido nordeste-sudoeste, e limita-se com a área remanescente da praça pública; ao sul, por onde mede 30,00m em um segmento de reta com início no vértice P3 (X:\n558636.0718; Y: 9585783.9977), com ângulo interno de 90°00'00\" e término no vértice P4, no sentido sudeste-noroeste, e limita-se com a Rua Bento Albuquerque; a oeste, por onde mede 80,00m em um segmento de reta com início no vértice P4 (X:\n558607.5150; Y: 9585793.1906), com ângulo interno de 90°00'00\" e término no vértice P1, no sentido sudoeste-nordeste, e limita-se com a Rua José Borba Vasconcelos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica o Chefe do Poder Executivo municipal autorizado a conceder o uso do imóvel especificado no art. 1º desta Lei, mediante celebração de contrato de concessão de uso, à Escola de Trabalho Oficina do Senhor, com CNPJ n.º 07.434.087/0001-54, com sede no mesmo endereço do imóvel concedido.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A concessão de uso do imóvel descrito no art. 1º desta Lei destinar-se-á ao funcionamento de uma instituição sem fins lucrativos para a promoção de cursos profissionalizantes cujo público-alvo são os adolescentes e os jovens principalmente, com atividades inovadoras e capazes de proporcionar um caminho profissional de geração de emprego e renda.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A concessão de uso autorizada por esta Lei será outorgada pelo prazo de 10 (dez) anos, contados da data de assinatura do instrumento da respectiva outorga, renovável por iguais períodos consecutivos, desde que permaneçam os objetivos mencionados no art. 3º desta Lei, bem como a conveniência e o interesse público.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 20 DE MAIO DE 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.658, de 20 de maio de 2026; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-11657",
+   "short": "Lei 11657/2026",
+   "title": "Lei nº 11.657, de 20 de maio de 2026",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14435",
+   "first_law": "lei-2026-11657",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-20",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2026/14435/11.657_plo_0652-21.pdf",
+     "sha256": "54ac48a4fc2a32c131ce92ecd3a3207c69461d56445901a345cc4e92019bf4ae",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.657, DE 20 DE MAIO DE 2026 Institui a Semana Municipal de Conscientização Sobre o Transtorno do Déficit de Atenção com Hiperatividade (TDAH) no Calendário Oficial de Eventos do Município de Fortaleza e dá outras providências.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída a Semana Municipal de Conscientização Sobre o Transtorno do Déficit de Atenção com Hiperatividade (TDAH) no Calendário Oficial de Eventos do Município de Fortaleza.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os objetivos desta Lei são:\nI - conscientização acerca do Transtorno do Déficit de Atenção com Hiperatividade (TDAH), através da propagação da informação;\nII - reconhecimento dos sintomas pela população;\nIII - fomento ao diagnóstico precoce do TDAH.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As escolas da rede pública de ensino municipal poderão ser inseridas nas ações que integrarão a Semana Municipal de que trata esta Lei, na propagação de ambientes de estudos acerca do tema e na participação das demais atividades realizadas.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A Semana Municipal de Conscientização Sobre o Transtorno do Déficit de Atenção com Hiperatividade (TDAH) passa a integrar o Calendário Oficial de Eventos do Município.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As despesas com a execução desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas, se necessário.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 20 DE MAIO DE 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.657, de 20 de maio de 2026; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-11656",
+   "short": "Lei 11656/2026",
+   "title": "Lei nº 11.656, de 14 de maio de 2026",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14458",
+   "first_law": "lei-2026-11656",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-14",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2026/14458/11656_plo_0226-25.pdf",
+     "sha256": "21464320ad9b73adcc763c43dc6cf8e20de5ede1a6f5f0d203d862bcdb50d0c2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.656, DE 14 DE MAIO DE 2026 Cria o Selo Mais Mulheres na Cultura no âmbito do Município de Fortaleza e dá outras providências.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica criado o Selo Mais Mulheres na Cultura, distinção a ser concedida anualmente a eventos, festivais, marcas, festas e casas de shows no Município de Fortaleza que promovam a equidade de gênero em suas equipes.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Selo Mais Mulheres na Cultura será atribuído aos eventos que cumprirem obrigatoriamente os seguintes requisitos:\nI - divulgação, interna e externa, de ações afirmativas e informativas que contemplem temas voltados aos direitos da mulher, principalmente sobre a Lei federal n.º 11.340/06 e alterações posteriores e demais dispositivos legais que tratem da temática;\nII - manutenção do ambiente de trabalho com ênfase em princípios como saúde, integridades física e emocional e dignidade da mulher;\nIII - apoio irrestrito às mulheres integrantes do seu quadro de pessoal que forem vítimas de qualquer tipo de assédio, violência psicológica ou física ou tiverem os seus direitos violados no local de trabalho;\nIV - desenvolvimento de ações, projetos, palestras ou programas de prevenção e combate ao assédio, à violência e à violação de direitos contra a mulher.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Para fins de valorização e promoção de boas práticas, os eventos poderão, ainda, adotar medidas complementares, tais como:\nI - celebração de parcerias com órgãos ou instituições que tenham vistas à defesa dos direitos da mulher, nos casos em que couber;\nII - garantia de acessibilidade e condições adequadas de trabalho às mulheres com deficiência ou em situação de vulnerabilidade social;\nIII - incentivo à oferta de cursos de capacitação e de emprego para mulheres vítimas de violência;\nIV - promoção de ações internas de acolhimento a mulheres vítimas de violência doméstica ou sexual;\nV - promoção de ações que divulguem a garantia do pleno direito às licenças maternidade e amamentação;\nVI - incentivo à valorização das mulheres no mercado de trabalho, promovendo a igualdade de gênero, buscando estabelecer 50% (cinquenta por cento) de mulheres contratadas para as equipes e assegurando igualdade remuneratória sempre que houver equiparação em termos de escolaridade, função e jornada de trabalho.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Selo Mais Mulheres na Cultura terá validade anual, podendo ser renovado, por igual período, no término de sua vigência, desde que atendidos os requisitos referidos no art. 2º desta Lei.\nParágrafo único. VETADO.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Fica o Poder Executivo municipal autorizado a realizar a publicidade a respeito das empresas contempladas com o Selo Mais Mulheres na Cultura.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º VETADO.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei entra em vigor na data de sua publicação.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 14 DE MAIO DE 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.656, de 14 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-11655",
+   "short": "Lei 11655/2026",
+   "title": "Lei nº 11.655, de 13 de maio de 2026",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14422",
+   "first_law": "lei-2026-11655",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-14",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2026/14422/11.655_plo_0735-2025.pdf",
+     "sha256": "850dd77058b4f99fd032bf4f80b1be990f4cc73ea90ecf6b7fe916491fcbb8c2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.655, DE 13 DE MAIO DE 2026 Institui, no Calendário Oficial do Município de Fortaleza, o dia 3 de julho como data oficial comemorativa do aniversário do Bairro Manuel Sátiro.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no Calendário Oficial do Município de Fortaleza, o dia 3 de julho como data oficial comemorativa do aniversário do Bairro Manuel Sátiro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 13 DE MAIO DE 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.655, de 13 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-11654",
+   "short": "Lei 11654/2026",
+   "title": "Lei nº 11.654, de 13 de maio de 2026",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14421",
+   "first_law": "lei-2026-11654",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-13",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2026/14421/11.654_plo_0013-2026.pdf",
+     "sha256": "7fc12454b8835e32c11e7c5b4b6dab1f205abd27e9b4067b8dc2bc1fe55fdd43",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.654, DE 13 DE MAIO DE 2026 Fica instituído, no Calendário Oficial de Eventos do Município, o Dia do Conselheiro de Saúde, a ser comemorado, anualmente, no dia 25 de abril, e dá outras providências.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no Calendário Oficial de Eventos do Município, o Dia do Conselheiro de Saúde, a ser comemorado, anualmente, no dia 25 de abril.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Dia do Conselheiro de Saúde tem como objetivos:\nI - valorizar e reconhecer a atuação dos conselheiros e das conselheiras de saúde no fortalecimento do Sistema Único de Saúde (SUS);\nII - destacar a importância do controle social e da participação popular na formulação, na fiscalização e no acompanhamento das políticas públicas de saúde;\nIII - incentivar a conscientização da população sobre o papel dos conselhos de saúde como instâncias democráticas e deliberativas;\nIV - reconhecer o trabalho voluntário e o compromisso dos conselheiros na defesa do direito constitucional à saúde;\nV - promover o diálogo entre sociedade civil, trabalhadores da saúde, gestores e prestadores de serviços;\nVI - estimular ações educativas voltadas à cidadania, à transparência e à gestão participativa no âmbito da saúde pública;\nVII - valorizar iniciativas, projetos e boas práticas desenvolvidas pelos conselhos de saúde no Município;\nVIII - fortalecer a articulação entre o poder público e os conselhos de saúde, visando à melhoria da qualidade da atenção à saúde da população.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Dia do Conselheiro de Saúde será dedicado à realização de atividades educativas, palestras, seminários, debates, encontros e demais ações voltadas à valorização do controle social e à promoção da saúde pública.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Poder Executivo poderá, em parceria com entidades governamentais e não governamentais, conselhos de saúde, instituições de ensino e organizações da sociedade civil, promover ações e campanhas alusivas à data.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 13 DE MAIO DE 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.654, de 13 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-11653",
+   "short": "Lei 11653/2026",
+   "title": "Lei nº 11.653, de 8 de maio de 2026",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14420",
+   "first_law": "lei-2026-11653",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-08",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2026/14420/11.653_plo_0183-2026.pdf",
+     "sha256": "9cb78628be956eceb00a0570a7c6e59af1eb790d72b068ad55c161dad2553bf2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.653, DE 08 DE MAIO DE 2026 Autoriza o Chefe do Poder Executivo municipal a conceder o uso de área localizada na Rua Maestro Néo Miranda com a Rua Ademar Paula, no Bairro Boa Vista/Castelão, oriunda do Loteamento Castelão III, à Mitra Arquidiocesana de Fortaleza e dá outras providências.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica autorizada a concessão de uso de bem imóvel dominial do Município de Fortaleza, oriundo de parte da área institucional do Loteamento Castelão III, com as benfeitorias nele construídas, constituído por um terreno de formato irregular situado na Rua Maestro Néo Miranda com a Rua Ademar Paula, no Bairro Boa Vista/Castelão, registrado sob matrícula n.º 57.081 do 2º CRI, oriundo do Loteamento Castelão III, totalizando uma área de 1.215,03m², com os seguintes limites e dimensões: ao norte, por onde mede 26,69m em um segmento de reta com início no vértice P1 (X: 553529.3446; Y: 9579835.9678), com ângulo interno de 92°11'09\" e término no vértice P2, no sentido noroeste-sudeste, e limita-se com a Área Verde remanescente; a leste, por onde mede 33,85m em um segmento de reta com início no vértice P2 (X: 553553.6445; Y: 9579818.9040), com ângulo interno de 87°48'50\" e término no vértice P3, no sentido nordeste-sudoeste, e limita-se com a Quadra XXXIII do Loteamento Esplanada Castelão; ao sul, por onde mede 33,40m em um segmento de reta com início no vértice P3 (X: 553533.1500; Y: 9579791.9654), com ângulo interno de 117°20'00\" e término no vértice P2, no sentido nordeste-sudoeste, e limita-se com a Rua Ademar Paula; a oeste, por onde mede 48,05m em um segmento de reta com início no vértice P4 (X: 553500.2504; Y: 9579797.7250), com ângulo interno de 62°40'01\" e término no vértice P1, no sentido sudoeste-nordeste, e limita-se com a Rua Maestro Néo Miranda.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica o Chefe do Poder Executivo municipal autorizado a conceder o uso da área especificada no art. 1º desta Lei, mediante celebração de contrato de concessão de uso, à Mitra Arquidiocesana de Fortaleza, entidade sem fins lucrativos, inscrita no CNPJ sob o n.º 07.210.925/0001-06, com sede nesta capital, na Av. Dom Manuel, n.º 03, no Bairro Centro.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A concessão de uso da área descrita no art. 1º desta Lei destinar-se-á à implantação de templo religioso para fins de assistência religiosa e social.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A concessão de uso autorizada por esta Lei será outorgada pelo prazo de 10 (dez) anos, contados da data de assinatura do instrumento da respectiva outorga, renovável por iguais períodos consecutivos, desde que permaneçam os objetivos mencionados no art. 3º desta Lei, bem como a conveniência e o interesse públicos.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 08 DE MAIO DE 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.653, de 8 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-11652",
+   "short": "Lei 11652/2026",
+   "title": "Lei nº 11.652, de 29 de abril de 2026",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14419",
+   "first_law": "lei-2026-11652",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-29",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2026/14419/11.652_plo_0195-2026.pdf",
+     "sha256": "4d08ba5492693acc0fefd248e47cb708a089229eed8714e2fea0664fde3e9029",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.652, DE 29 DE ABRIL DE 2026 Desafeta bem de uso comum do povo, autoriza sua alienação pelo Poder Executivo e dá outras providências.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica desafetado de sua destinação original como Área Verde, bem de uso comum do povo, passando a integrar o patrimônio municipal disponível, totalizando uma área de 1.235,22m² e um perímetro de 140,62m, um terreno com formato irregular situado na Rua 814, n.º 182, no Bairro Conjunto Ceará I, oriundo do Loteamento Conjunto Ceará - 3ª Etapa -, registrado sob matrícula do Loteamento n.º 6.325 do 3º CRI desta Capital, com os seguintes limites e dimensões, conforme Anexo Único: ao norte, por onde mede 36,00m em um segmento de reta, com início no ponto P1 (X: 544392.5073; Y: 9583519.4614), com um ângulo interno de 90°9'15\" e término no ponto P2, no sentido sudoeste-nordeste, e limita-se com os lotes 01 e 30 da quadra 199 do Loteamento Conjunto Ceará - 3ª Etapa; a leste, por onde mede 34,60m em um segmento de reta, com início no ponto P2 (X: 544425.3241; Y: 9583534.2619), com um ângulo interno de 88°45'59\" e término no ponto P3, no sentido noroeste-sudeste, e limita-se com a Rua 814; ao sul, por onde mede 35,95m em um segmento de reta, com início no ponto P3 (X: 544439.4185; Y: 9583502.6675), com um ângulo interno de 89°24'7\" e término no ponto P4, no sentido nordeste-sudoeste, e limita-se com a Área Verde oriunda do Loteamento Conjunto Ceará - 3ª Etapa; a oeste, por onde mede 34,07m em um segmento de reta, com início no ponto P4 (X: 544406.4321;\nY: 9583488.3631), com um ângulo interno de 90°40'39\" e término no ponto P1, segue no sentido sudeste-noroeste e limita-se com a Área Verde oriunda do Loteamento Conjunto Ceará - 3ª Etapa - e com a Rua 816.\nParágrafo único. É assegurado ao atual ocupante o direito à aquisição do imóvel por ele ocupado e desafetado na forma do caput deste artigo, desde que formalizada a respectiva manifestação expressa de interesse, no prazo de 30 (trinta) dias, contados a partir do recebimento de notificação para esse fim, situação em que será inexigível a licitação.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica o Chefe do Poder Executivo autorizado a alienar o bem público descrito no art. 1º desta Lei ao ocupante, por inexigibilidade de licitação, pelo valor de mercado avaliado em R$ 194.114,82 (cento e noventa e quatro mil cento e quatorze reais e oitenta e dois centavos), consoante Laudo Técnico n.º 120/2023, elaborado pela Coordenadoria de Gerenciamento de Programas e Projetos da Secretaria Municipal de Infraestrutura (Seinf).\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O valor constante no laudo técnico de que trata o art. 2º desta Lei é referente a março de 2023 e deverá ser atualizado pelo Índice Nacional de Preços ao Consumidor Amplo Especial (IPCA-E) até o mês do efetivo pagamento.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O valor oriundo da alienação descrita no art. 2° desta Lei deverá ser destinado ao Fundo Municipal Imobiliário (Fimob), instituído pela Lei municipal n.º 10.953, de 6 de novembro de 2019.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Qualquer transação jurídica a envolver o bem desafetado não trará quaisquer ônus financeiros ao Município de Fortaleza, sendo que todos os custos com escrituração, registro, retificações e demais ações correlatas para sua regularização correrão por conta do adquirente e pactuante com o Município de Fortaleza.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 29 DE ABRIL DE 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.652, de 29 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-11651",
+   "short": "Lei 11651/2026",
+   "title": "Lei nº 11.651, de 28 de abril de 2026",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14405",
+   "first_law": "lei-2026-11651",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-29",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2026/14405/11651_plo_0184-2026.pdf",
+     "sha256": "9f9565248ddadfc0ff8f5bfd1fefe650cb448557a299a479c7eae6ef93ad4a33",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.651, DE 28 DE ABRIL DE 2026 Institui o Programa FortaLer - Fortaleza de Todos e Todas Alfabetizados - no âmbito da rede pública municipal de ensino de Fortaleza e dá outras providências.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no âmbito da rede pública municipal de ensino de Fortaleza, o Programa FortaLer - Fortaleza de Todos e Todas Alfabetizados -, com a finalidade de assegurar a alfabetização plena dos estudantes do 1º e do 2º ano do ensino fundamental, em consonância com os arts. 205 e 211 da Constituição federal, com o art. 32 da Lei n.º 9.394/1996 (Lei de Diretrizes e Bases da Educação Nacional), com a Resolução n.º 001/2009 do Conselho Municipal de Educação de Fortaleza e com as diretrizes do Compromisso Nacional Criança Alfabetizada - CNCA -, garantindo o direito à alfabetização na idade adequada.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Programa FortaLer - Fortaleza de Todos e Todas Alfabetizados - possui natureza pedagógica, estratégica e estruturante, orientando-se pelos seguintes objetivos:\nI - garantir o direito à alfabetização na idade adequada;\nII - qualificar e fortalecer as práticas pedagógicas de alfabetização;\nIII - reduzir desigualdades de aprendizagem;\nIV - apoiar técnica, pedagógica e estruturalmente as unidades escolares que ofertam o ciclo de alfabetização;\nV - promover ações integradas voltadas à melhoria do desempenho em leitura, escrita e letramento matemático;\nVI - contribuir para a melhoria dos indicadores educacionais nos anos iniciais do ensino fundamental, reconhecendo a alfabetização na idade adequada como fator determinante para o percurso escolar do estudante;\nVII - monitorar e acompanhar, de forma sistemática, o desenvolvimento das aprendizagens dos estudantes atendidos pelo Programa, mediante instrumentos de avaliação, aferição da fluência leitora e outros mecanismos pedagógicos compatíveis com os investimentos realizados nas unidades escolares.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As ações do Programa serão organizadas com base em diagnósticos educacionais, indicadores de aprendizagem e planejamento técnico da Secretaria Municipal da Educação - SME -, podendo contemplar, entre outras iniciativas:\nI - formação continuada e especializada de professores alfabetizadores e gestores;\nII - apoio pedagógico complementar aos estudantes do ciclo de alfabetização;\nIII - melhoria das condições físicas e ambientais das salas de alfabetização;\nIV - ampliação e qualificação dos recursos didáticos, tecnológicos e pedagógicos;\nV - desenvolvimento de metodologias ativas, inovadoras e personalizadas de ensino.\nParágrafo único. Para a consecução dos objetivos previstos neste artigo, fica a Secretaria Municipal da Educação autorizada a celebrar convênios, acordos de cooperação, termos de parceria e outros instrumentos congêneres com instituições públicas e instituições de ensino superior, observada a legislação vigente.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º No âmbito do Programa FortaLer - Fortaleza de Todos e Todas Alfabetizados -, fica o Poder Executivo autorizado a instituir incentivos, sob a forma de bolsas destinadas ao fortalecimento das ações de alfabetização previstas nesta Lei, compreendendo:\nI - bolsas de incentivo à formação, no valor total de R$ 6.000,00 (seis mil reais), destinadas a professores efetivos do 1º e do 2º ano dos anos iniciais do ensino fundamental, professores do Atendimento Educacional Especializado - AEE -, coordenadores pedagógicos do ciclo de alfabetização e profissionais da Secretaria Municipal de Educação - SME -, lotados na Sede e nos Distritos de Educação, para participação em cursos de especialização lato sensu, aperfeiçoamento ou capacitação na área de alfabetização, condicionadas à comprovação de participação nas atividades formativas.\nAs bolsas de incentivo previstas neste artigo destinam-se ao estímulo à formação continuada e à participação em ações estratégicas de alfabetização, não se incorporando à remuneração do servidor para quaisquer efeitos, não integrando a base de cálculo de férias ou de décimo terceiro salário, nem gerando reflexos previdenciários ou incorporação para fins de aposentadoria.\nA concessão das bolsas observará critérios objetivos e verificáveis, especialmente:\nI - participação em programas de formação continuada em alfabetização, promovidos ou reconhecidos pela Secretaria Municipal da Educação, ofertados por instituições de ensino superior públicas ou privadas credenciadas pelo Ministério da Educação - MEC -, escolas de governo, instituições formadoras vinculadas a órgãos públicos ou organismos nacionais e internacionais que atuem na área educacional;\nII - atuação em ações pedagógicas específicas voltadas ao fortalecimento da alfabetização nas unidades escolares da rede municipal;\nIII - participação nas atividades de acompanhamento pedagógico e monitoramento da aprendizagem dos estudantes, bem como na implementação de estratégias didáticas voltadas à melhoria dos resultados em alfabetização;\nIV - cumprimento das diretrizes pedagógicas e das metas educacionais estabelecidas no âmbito do Programa FortaLer;\nV - desenvolvimento, participação ou implementação de ações, práticas pedagógicas exitosas e metodologias inovadoras voltadas à alfabetização, incluindo projetos pedagógicos, experiências didáticas e estratégias de intervenção educacional, promovidas ou reconhecidas pela Secretaria Municipal da Educação, no âmbito da Secretaria Municipal da Educação ou das unidades escolares da rede pública municipal de ensino.\nEm nenhuma hipótese o valor percebido a título de bolsa de incentivo, somado à remuneração do servidor, poderá ultrapassar o teto remuneratório constitucional, nos termos do art. 37, inciso XI, da Constituição federal.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Ficam criadas, no âmbito do Programa FortaLer - Fortaleza de Todos e Todas Alfabetizados -, as figuras dos Agentes de Alfabetização e dos Agentes de Alfabetização Inclusivos, a serem exercidas exclusivamente sob a forma de serviço voluntário, com a finalidade de prestar apoio pedagógico às atividades desenvolvidas nas unidades escolares da rede pública municipal de ensino, sendo assegurado o ressarcimento de despesas com transporte e alimentação que comprovadamente forem realizados pelos agentes no desempenho de suas atividades até o valor máximo de R$ 1.500,00 (mil e quinhentos reais) para os Agentes de Alfabetização e o valor máximo de até R$ 1.700,00 (mil e setecentos reais) para os Agentes de Alfabetização Inclusivos, nos termos do regulamento do Programa.\nA atuação do Agente de Alfabetização e do Agente de Alfabetização Inclusivo reger-se-á pela Lei federal n.º 9.608/1998 e pela Lei municipal n.º 10.987/2020.\nA seleção, a atuação, as atribuições, a carga horária e as demais condições de participação do Agente de Alfabetização e do Agente de Alfabetização Inclusivo serão disciplinadas em regulamento próprio e em edital específico.\nA atuação do Agente de Alfabetização e do Agente de Alfabetização Inclusivo não gera vínculo empregatício, funcional ou previdenciário com o Município, nem qualquer obrigação de natureza trabalhista ou estatutária.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O Programa poderá contemplar investimentos em infraestrutura escolar voltados especificamente às turmas do 1º e do 2º ano do ensino fundamental, correspondentes ao ciclo de alfabetização, incluindo, entre outros:\nI - climatização dos ambientes de aprendizagem;\nII - aquisição de mobiliário adequado;\nIII - aquisição de equipamentos em geral, inclusive pedagógicos, tecnológicos e outros necessários ao processo de alfabetização;\nIV - aquisição de materiais didáticos;\nV - aquisição de acervo literário;\nVI - adequações físicas necessárias ao pleno desenvolvimento das atividades pedagógicas do ciclo de alfabetização.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º A Secretaria Municipal da Educação - SME - será responsável pelo planejamento, pela coordenação, pelo acompanhamento, pelo monitoramento e pela avaliação das ações do FortaLer - Fortaleza de Todos e Todas Alfabetizados -, com base em indicadores de aprendizagem, frequência escolar e evolução do desempenho dos estudantes.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º As ações do Programa poderão envolver, conforme regulamentação específica:\nI - concessão de apoio logístico, transporte e demais despesas necessárias à execução de atividades pedagógicas vinculadas ao Programa;\nII - realização de projetos, ações complementares e iniciativas inovadoras voltadas ao fortalecimento da alfabetização;\nIII - parcerias institucionais, observada a legislação aplicável.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Como ação complementar da política municipal de alfabetização, o Programa FortaLer - Fortaleza de Todos e Todas Alfabetizados - poderá contemplar estratégias de ampliação e fortalecimento da oferta da Educação de Jovens e Adultos - EJA -, destinadas à população que não as tenha desenvolvido na idade própria.\nAs turmas da Educação de Jovens e Adultos - EJA - poderão desenvolver atividades em espaços disponibilizados por empresas, associações e instituições congêneres sediadas no Município de Fortaleza, mediante prévio chamamento público ou outro instrumento jurídico formal cabível, observada a legislação aplicável.\nAs turmas implantadas nos termos deste artigo permanecerão vinculadas administrativamente à unidade escolar da rede pública municipal, cabendo à Secretaria Municipal da Educação a responsabilidade pedagógica, o acompanhamento, o registro acadêmico e a certificação, nos limites das ações de alfabetização previstas nesta Lei.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. As despesas decorrentes da execução desta Lei correrão à conta de dotações orçamentárias próprias da Secretaria Municipal da Educação, podendo ser utilizados recursos do Tesouro municipal, do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação - Fundeb - ou de outras fontes legalmente admitidas, observadas as normas orçamentárias e financeiras vigentes.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. O Poder Executivo poderá regulamentar esta Lei por meio de decreto, no que couber, inclusive quanto aos critérios de concessão de bolsas, à atuação dos Agentes de Alfabetização e à operacionalização das ações do Programa.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Esta Lei entra em vigor na data de sua publicação.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 28 DE ABRIL DE 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.651, de 28 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2026-00459",
+   "short": "LC 459/2026",
+   "title": "Lei Complementar nº 459, de 28 de abril de 2026",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14404",
+   "first_law": "lc-2026-00459",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-29",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2026/14404/459-2026_plc_0006-25.pdf",
+     "sha256": "7df6f83495f67eadd81f9740e8e5fb8627fe135b68c88e374107c3ab68c3fd0a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 459, DE 28 DE ABRIL DE 2026 Altera a redação do art. 75 da Lei Complementar n.º 169, de 12 de setembro de 2014, que cria o Programa Escola com Excelência em Desempenho, na forma que indica, e dá outras providências.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI COMPLEMENTAR:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica revogado o parágrafo único do art. 75 da Lei Complementar n.º 169, de 12 de setembro de 2014.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Ficam acrescidos os §§ 1º a 6º ao art. 75 da Lei Complementar n.º 169, de 12 de setembro de 2014, com a seguinte redação:\n\"Art. 75. .........................................................................................................\n§ 1º O Programa Escola com Excelência em Desempenho tem por objetivo premiar os profissionais da educação, assim considerados aqueles definidos no art. 61 da Lei de Diretrizes e Bases da Educação Nacional, lotados e em efetivo exercício nas unidades educacionais da rede pública municipal de ensino e nos Distritos de Educação, que alcançarem resultados de destaque de acordo com critérios estabelecidos em regulamentação própria.\n§ 2º A premiação visa reconhecer os esforços que resultem em:\nI - melhoria da qualidade e da equidade da oferta e do atendimento educacional;\nII - notórios resultados acadêmicos dos estudantes, tendo como referência avanço e/ou desempenho destacado em comparação com as demais escolas da rede municipal;\nIII - redução do percentual de estudantes nos padrões mais baixos de aprendizagem, com a consequente migração para os padrões desejáveis de desempenho, contribuindo para a redução das desigualdades educacionais.\n§ 3º Os profissionais da educação de que trata o § 1º deste artigo, lotados e em efetivo exercício nas unidades educacionais da rede municipal de ensino e nos Distritos de Educação, cujos resultados os habilitem à premiação no âmbito do Programa Escola com Excelência em Desempenho poderão receber valor de até R$ 5.000,00 (cinco mil reais), conforme critérios e condições estabelecidos em regulamento.\n§ 4º O valor integral previsto no § 3º será devido aos profissionais da educação referidos no § 1º deste artigo que possuam carga horária mínima de 40 (quarenta) horas semanais, em efetivo exercício na unidade educacional premiada no ano de referência considerado para fins de apuração dos resultados.\n§ 5º Os profissionais da educação referidos no § 1º deste artigo com carga horária inferior a 40 (quarenta) horas semanais, em efetivo exercício no ano de referência considerado para a apuração dos resultados, farão jus à premiação de forma proporcional à sua carga horária, tendo como base de cálculo o valor máximo previsto no § 3º deste artigo.\n§ 6º Os valores percebidos a título de premiação no âmbito do Programa Escola com Excelência em Desempenho não se incorporam à remuneração do servidor para quaisquer efeitos, observado, em qualquer hipótese, o limite remuneratório constitucional, nos termos do art. 37, inciso XI, da Constituição federal.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei Complementar entra em vigor na data de sua publicação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Revogam-se as disposições em contrário.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 28 DE ABRIL DE 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 459, de 28 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-11649",
+   "short": "Lei 11649/2026",
+   "title": "Lei nº 11.649, de 8 de abril de 2026",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14390",
+   "first_law": "lei-2026-11649",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-08",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2026/14390/lei_no_11.649_de_08_de_abril_de_2026_-_rfpl_0185-2026.pdf",
+     "sha256": "fa85b26e2528e21031b79f25f0fa28009d23730b5252283fc9e398cc02ee0cf4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.649, DE 08 DE ABRIL DE 2026 Institui, para o ano de 2026, o feriado municipal do Aniversário da Cidade de Fortaleza, em comemoração ao seu tricentenário, e dá outras providências.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica declarado feriado municipal o dia 13 de abril de 2026, data em que se comemora o aniversário da cidade, em caráter excepcional e exclusivo para o ano corrente, em virtude da celebração do seu tricentenário.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A instituição do feriado de que trata esta Lei não revoga o disposto na Lei municipal n.º 7.535, de 16 de junho de 1994, que estabelece o dia 13 de abril como data cívica do aniversário da cidade de Fortaleza.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 08 DE ABRIL DE 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.649, de 8 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-11648",
+   "short": "Lei 11648/2026",
+   "title": "Lei nº 11.648, de 8 de abril de 2026",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14393",
+   "first_law": "lei-2026-11648",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-08",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2026/14393/11648.pdf",
+     "sha256": "24b549b3e63fb8483afb48cc05c7ed7cb8c59ae03b23a912e6d6b5f785b96ce9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.648, DE 08 DE ABRIL DE 2026 Autoriza o Poder Executivo a contratar operação de crédito junto a instituições financeiras públicas ou privadas, com garantia da União, e dá outras providências.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a contratar operação de crédito junto a instituições financeiras públicas ou, por intermédio de processo específico de chamamento público, a instituições financeiras privadas, com a garantia da União, até o valor de R$ 850.000.000,00 (oitocentos e cinquenta milhões de reais), nos termos da Resolução CMN n.º 4.995, de 24 de março de 2022, e suas alterações, destinados à reestruturação e à recomposição do principal de parte da dívida interna do Município de Fortaleza, observada a legislação vigente, em especial, as disposições da Lei Complementar n.º 101, de 4 de maio de 2000.\nAs operações de crédito albergadas pelo caput deste artigo são:\nCredor Valor contratado (R$) Data de contratação Saldo devedor estimado (R$)\nI - Banco do Brasil S.A.\n250.000.000,00 17/06/2025 250.000.000,00\nII - Banco do Brasil S.A.\n45.169.067,91 08/12/2025 45.169.067,91\nIII - Banco do Brasil S.A.\n154.830.932,09 19/12/2025 154.830.932,09\nIV - Caixa Econômica Federal 100.000.000,00 30/12/2021 75.625.000,00\nV - Caixa Econômica Federal 250.000.000,00 27/06/2023 234.375.000,00\nVI - Caixa Econômica Federal 90.000.000,00 30/06/2025 90.000.000,00 Os recursos provenientes da operação de crédito autorizada serão obrigatoriamente aplicados na execução do objeto previsto no caput deste artigo, sendo vedada a aplicação de tais recursos em despesas correntes, em consonância com o § 1º do art. 35 da Lei Complementar n.º 101, de 4 de maio de 2000.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica o Poder Executivo autorizado a vincular, como contragarantia à garantia da União, à operação de crédito de que trata esta Lei, em caráter irrevogável e irretratável, a modo pro solvendo, as receitas discriminadas no § 4º do art. 167 da Constituição federal, no que couber, bem como outras garantias admitidas em direito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os recursos provenientes da operação de crédito a que se refere esta Lei deverão ser consignados como receita no orçamento ou em créditos adicionais, nos termos do inciso II do § 1º do art. 32 da Lei Complementar n.º 101, de 4 de maio de 2000, e dos arts. 42 e 43, inciso IV, da Lei n.º 4.320, de 17 de março de 1964.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Os orçamentos ou os créditos adicionais deverão consignar, anualmente, as dotações necessárias às amortizações e aos pagamentos dos encargos relativos aos contratos de financiamento a que se refere o art. 1º.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Fica o Chefe do Poder Executivo autorizado a abrir créditos adicionais destinados a fazer face aos pagamentos de obrigações decorrentes da operação de crédito ora autorizada.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Para pagamento do principal, dos juros, das tarifas bancárias e dos demais encargos financeiros e das despesas da operação de crédito, fica(m) a(s) instituição(ões) financeira(s) contratada(s) autorizada(s) a debitar da conta corrente de titularidade do Município de Fortaleza, a ser indicada no(s) contrato(s), em que são efetuados os créditos dos recursos do Município, ou qualquer(isquer) outra(s) conta(s), salvo a(s) de destinação específica, mantida(s) em sua agência de relacionamento, os montantes necessários às amortizações e ao pagamento final da dívida, nos prazos contratualmente estipulados.\nParágrafo único. Fica dispensada a emissão da nota de empenho para a realização das despesas a que se refere este artigo, nos termos do § 1º do art. 60 da Lei n.º 4.320, de 17 de março de 1964.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 08 DE ABRIL DE 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.648, de 8 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-11647",
+   "short": "Lei 11647/2026",
+   "title": "Lei nº 11.647, de 8 de abril de 2026",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14402",
+   "first_law": "lei-2026-11647",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-08",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2026/14402/11647_plo_0169-2026.pdf",
+     "sha256": "ea5eff1ef6da7ffc7724f6e37a4555f3d1f76c1f32a0e07a3965d197e1fc1d33",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.647, DE 08 DE ABRIL DE 2026 Autoriza o Poder Executivo a contratar operação de crédito com o Banco Nacional de Desenvolvimento Econômico e Social - BNDES - e dá outras providências.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a contratar operação de crédito junto ao Banco Nacional de Desenvolvimento Econômico e Social - BNDES -, até o valor de R$ 64.955.234,00 (sessenta e quatro milhões novecentos e cinquenta e cinco mil duzentos e trinta e quatro reais), no âmbito do Fundo Nacional de Investimento em Infraestrutura Social - FIIS -, destinada ao financiamento de investimentos na infraestrutura educacional no Município de Fortaleza, observada a legislação vigente, em especial, as disposições da Lei Complementar n.º 101, de 4 de maio de 2000.\nParágrafo único. A operação de crédito de que trata o caput integra o conjunto de ações voltadas à climatização de escolas e creches da rede municipal e à aquisição de ônibus escolares.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para pagamento do principal, dos juros, das tarifas bancárias, das comissões, da pena convencional, das multas, das despesas e dos demais encargos da operação de crédito, fica o Poder Executivo autorizado a vincular, como garantia, as cotas de repartição constitucional previstas nos arts. 158 e 159, inciso I, alíneas \"b\", \"d\", \"e\" e \"f\", da Constituição federal, complementadas pelas receitas tributárias estabelecidas no art. 156 da Constituição federal, nos termos do § 4º do art. 167, bem como outras garantias admitidas em direito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os recursos provenientes da operação de crédito a que se refere esta Lei deverão ser consignados como receita no orçamento ou em créditos adicionais, nos termos do inciso II do § 1º do art. 32 da Lei Complementar n.º 101, de 4 de maio de 2000.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Os orçamentos ou os créditos adicionais deverão consignar as dotações necessárias às amortizações e aos pagamentos dos encargos anuais relativos aos contratos de financiamento a que se refere o art. 1º desta Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Fica o Chefe do Poder Executivo autorizado a abrir créditos adicionais destinados a fazer face aos pagamentos das obrigações decorrentes da operação de crédito ora autorizada.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 08 DE ABRIL DE 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.647, de 8 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-11646",
+   "short": "Lei 11646/2026",
+   "title": "Lei nº 11.646, de 8 de abril de 2026",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14397",
+   "first_law": "lei-2026-11646",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-08",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2026/14397/lei_11646.pdf",
+     "sha256": "42ae8a2c75db83183f9191609ddde3e137a1348616d3c224abe9074b1c981484",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.646, DE 08 DE ABRIL DE 2026 Autoriza o Poder Executivo a contratar operação de crédito com o Banco Nacional de Desenvolvimento Econômico e Social - BNDES - e dá outras providências.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a contratar operação de crédito junto ao Banco Nacional de Desenvolvimento Econômico e Social - BNDES -, até o valor de R$ 190.595.404,60 (cento e noventa milhões quinhentos e noventa e cinco mil quatrocentos e quatro reais e sessenta centavos), no âmbito do Fundo Nacional de Investimento em Infraestrutura Social - FIIS -, destinada ao financiamento de investimentos na infraestrutura da rede pública municipal de saúde, observada a legislação vigente, em especial, as disposições da Lei Complementar n.º 101, de 4 de maio de 2000.\nParágrafo único. A operação de crédito de que trata o caput integra conjunto de ações voltadas à construção, à ampliação e à modernização de unidades de saúde, bem como à aquisição de equipamentos e às adequações de infraestrutura necessárias ao pleno funcionamento dos serviços de saúde do Município de Fortaleza.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para pagamento do principal, dos juros, das tarifas bancárias, das comissões, da pena convencional, das multas, das despesas e dos demais encargos da operação de crédito, fica o Poder Executivo autorizado a vincular, como garantia, as cotas de repartição constitucional previstas nos arts. 158 e 159, inciso I, alíneas \"b\", \"d\", \"e\" e \"f\", da Constituição federal, complementadas pelas receitas tributárias estabelecidas no art. 156 da Constituição federal, nos termos do § 4º do art. 167, bem como outras garantias admitidas em direito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os recursos provenientes da operação de crédito a que se refere esta Lei deverão ser consignados como receita no orçamento ou em créditos adicionais, nos termos do inciso II do § 1º do art. 32 da Lei Complementar n.º 101, de 4 de maio de 2000.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Os orçamentos ou os créditos adicionais deverão consignar as dotações necessárias às amortizações e aos pagamentos dos encargos anuais relativos aos contratos de financiamento a que se refere o art. 1º desta Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Fica o Chefe do Poder Executivo autorizado a abrir créditos adicionais destinados a fazer face aos pagamentos das obrigações decorrentes da operação de crédito ora autorizada.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 08 DE ABRIL DE 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.646, de 8 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-11645",
+   "short": "Lei 11645/2026",
+   "title": "Lei nº 11.645, de 8 de abril de 2026",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14396",
+   "first_law": "lei-2026-11645",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-08",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2026/14396/11645.pdf",
+     "sha256": "561853396dd5a9534e3a3e89a5133bcd7cee40b0dec0b8bbcb03866f80698773",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.645, DE 08 DE ABRIL DE 2026 Autoriza o Poder Executivo a contratar operação de crédito com o Banco do Brasil S.A. e dá outras providências.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a contratar operação de crédito junto ao Banco do Brasil S.A., até o valor de R$ 550.000.000,00 (quinhentos e cinquenta milhões de reais), nos termos da Resolução CMN n.º 4.995, de 24 de março de 2022, e suas alterações, destinados a despesas de capital, observada a legislação vigente, em especial, as disposições da Lei Complementar n.º 101, de 4 de maio de 2000.\nParágrafo único. Os recursos provenientes da operação de crédito autorizada serão obrigatoriamente aplicados na execução do objeto previsto no caput deste artigo, sendo vedada a aplicação de tais recursos em despesas correntes, em consonância com o § 1º do art. 35 da Lei Complementar n.º 101, de 4 de maio de 2000.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica o Poder Executivo autorizado a vincular, como contragarantia à garantia da União, à operação de crédito de que trata esta Lei, em caráter irrevogável e irretratável, a modo pro solvendo, as receitas discriminadas no § 4º do art. 167 da Constituição federal, no que couber, bem como outras garantias admitidas em direito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os recursos provenientes da operação de crédito a que se refere esta Lei deverão ser consignados como receita no orçamento ou em créditos adicionais, nos termos do inciso II do § 1º do art. 32 da Lei Complementar n.º 101, de 4 de maio de 2000, e dos arts. 42 e 43, inciso IV, da Lei n.º 4.320, de 17 de março de 1964.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Os orçamentos ou os créditos adicionais deverão consignar, anualmente, as dotações necessárias às amortizações e aos pagamentos dos encargos relativos aos contratos de financiamento a que se refere o art. 1º.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Fica o Chefe do Poder Executivo autorizado a abrir créditos adicionais destinados a fazer face aos pagamentos de obrigações decorrentes da operação de crédito ora autorizada.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Para pagamento do principal, dos juros, das tarifas bancárias e dos demais encargos financeiros e das despesas da operação de crédito, fica o Banco do Brasil S.A. autorizado a debitar da conta-corrente de titularidade do Município de Fortaleza, a ser indicada no contrato, em que são efetuados os créditos dos recursos do Município, ou qualquer(isquer) outra(s) conta(s), salvo a(s) de destinação específica, mantida em sua agência, os montantes necessários às amortizações e ao pagamento final da dívida, nos prazos contratualmente estipulados.\nParágrafo único. Fica dispensada a emissão da nota de empenho para a realização das despesas a que se refere este artigo, nos termos do § 1º do art. 60 da Lei n.º 4.320, de 17 de março de 1964.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 08 DE ABRIL DE 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.645, de 8 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-11644",
+   "short": "Lei 11644/2026",
+   "title": "Lei nº 11.644, de 8 de abril de 2026",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14395",
+   "first_law": "lei-2026-11644",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-08",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2026/14395/lei_11644.pdf",
+     "sha256": "01d9ec05cad9abfd53257dc8808e134bfb265e79fedaa33a1dc0220526bd12a5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.644, DE 08 DE ABRIL DE 2026 Autoriza o Poder Executivo a contratar operação de crédito externo com o Banco Internacional para Reconstrução e Desenvolvimento com a garantia da União e dá outras providências.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a contratar operação de crédito externo com o Banco Internacional para Reconstrução e Desenvolvimento, com a garantia da União, até o valor de US$ 150.000.000,00 (cento e cinquenta milhões de dólares dos Estados Unidos da América), destinados ao Programa de Infraestrutura Sustentável e Fortalecimento Turístico de Fortaleza, observada a legislação vigente, em especial as disposições da Lei Complementar n.º 101, de 4 de maio de 2000.\nParágrafo único. Os recursos provenientes da operação de crédito autorizada serão obrigatoriamente aplicados na execução do objeto previsto no caput deste artigo, sendo vedada a aplicação de tais recursos em despesas correntes, em consonância com o § 1º do art. 35 da Lei Complementar federal n.º 101, de 4 de maio de 2000.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica o Poder Executivo autorizado a vincular, como contragarantia à garantia da União, à operação de crédito de que trata esta Lei, em caráter irrevogável e irretratável, a modo pro solvendo, as receitas discriminadas no § 4º do art. 167 da Constituição federal, no que couber, bem como outras garantias admitidas em direito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os recursos provenientes da operação de crédito a que se refere esta Lei deverão ser consignados como receita no orçamento ou em créditos adicionais, nos termos do inciso II do § 1º do art. 32 da Lei Complementar n.º 101, de 4 de maio de 2000, e dos arts. 42 e 43, inciso IV, da Lei n.º 4.320, de 17 de março de1964.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Os orçamentos ou os créditos adicionais deverão consignar, anualmente, as dotações necessárias às amortizações e aos pagamentos dos encargos relativos aos contratos de financiamento a que se refere o art. 1º.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Fica o Chefe do Poder Executivo autorizado a abrir créditos adicionais destinados a fazer face aos pagamentos de obrigações decorrentes da operação de crédito ora autorizada.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 08 DE ABRIL DE 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.644, de 8 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-11643",
+   "short": "Lei 11643/2026",
+   "title": "Lei nº 11.643, de 7 de abril de 2026",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14392",
+   "first_law": "lei-2026-11643",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-08",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2026/14392/11.643_plo__0101-2026.pdf",
+     "sha256": "8e55cf577369df3e4d762c4f02091fb47cbf7efe52bfa3d2d16185a1918dd381",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.643, DE 07 DE ABRIL DE 2026 Desafeta bem imóvel público de uso especial, autoriza sua permuta e dá outras providências.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica desafetado de sua destinação original como área institucional, bem de uso especial, passando a integrar a categoria de bem dominical do patrimônio municipal, totalizando uma área de 11.951,78m² e um perímetro de 554,89m, um imóvel situado na Rua Doutor Thompson Bulcão, n.º 830, no Bairro Engenheiro Luciano Cavalcante, registrado sob a matrícula n.º 40.926 do 1º Cartório de Registro de Imóveis (CRI), com os seguintes limites e dimensões, conforme Anexo Único desta Lei: ao norte (fundos), por onde mede 223,31m em um segmento de reta com início no vértice P5 (X: 555893.8760; Y:\n9583575.8620), formando um ângulo interno de 86°40'39\", e término no vértice P2; segue no sentido noroeste-sudeste, limitando-se com o imóvel n.º 140 e parte do imóvel n.º 150, com frentes para a Rua Doutora Socorro Azevedo (Lei n.º 4.837/1997), e com o imóvel de n.º 1.033, com frente para a Avenida Rogaciano Leite (Lei n.º 3.819/1970); a leste (lado esquerdo), por onde mede 49,15m em um segmento de reta, com início no vértice P2 (X:\n556093.5600; Y: 9583475.8900), formando um ângulo interno de 95°18'00\", e término no vértice P3, no sentido nordeste-sudoeste, limitando-se com os imóveis n.º 144, 147, 151 e 153, com frentes para a Rua Manoel Cruz (Lei n.º 5.323/1980), e com o imóvel de n.º 335, com frente para a Rua Doutor Thompson Bulcão (Lei n.º 4.393/1974); ao sul (frente), por onde mede 224,67m em um segmento de reta com início no vértice P3 (X: 556075.7100;\nY: 9583430.0960), formando um ângulo interno de 86°55'30\", e término no vértice P6, no sentido sudeste-noroeste, e limita-se com a Rua Doutor Thompson Bulcão (Lei n.º 4.393/1974); a oeste (lado direito), por onde mede 57,76m em um segmento de reta com início no vértice P6 (X: 555871.0550; Y: 9583522.8020), formando um ângulo interno de 91°05'51\", e término no vértice P5, no sentido sudoeste-nordeste, e limita-se com a área desmembrada da matrícula n.º 40.926 do 1º CRI, atualmente correspondente ao terreno incorporado ao leito da Avenida Rogaciano Leite.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica o Chefe do Poder Executivo municipal autorizado a permutar o bem público descrito no art. 1º desta Lei, cujo valor de mercado foi avaliado em R$ 39.522.948,94 (trinta e nove milhões quinhentos e vinte e dois mil novecentos e quarenta e oito reais e noventa e quatro centavos), por meio de laudo técnico da Coordenadoria de Gerenciamento de Programas e Projetos da Secretaria Municipal de Infraestrutura (Cogepro/Seinf), pelos imóveis registrados sob as matrículas n.º 3.861 e n.º 83.890, ambas do 2º CRI, que possuem 603,52m² e 9.318,30m² de área de terreno, respectivamente, os quais possuem valor de mercado avaliado em R$ 40.098.543,71 (quarenta milhões noventa e oito mil quinhentos e quarenta e três reais e setenta e um centavos), conforme laudo técnico da Cogepro/Seinf.\nParágrafo Único. Não será devida nenhuma contrapartida financeira ou de qualquer outra espécie por quaisquer das partes, em virtude da permuta prevista neste artigo, independente dos valores avaliados.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os imóveis recebidos pelo Município em virtude da permuta serão afetados como bens de uso especial, destinados à instalação da nova sede da Câmara Municipal de Fortaleza.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A transferência da posse do imóvel desafetado descrito no art. 1º ocorrerá somente após a conclusão das obras e a efetiva mudança das atividades legislativas para o novo endereço, de forma a assegurar a continuidade dos serviços desenvolvidos pela Câmara Municipal de Fortaleza.\nFica assegurado à Câmara Municipal o uso gratuito do imóvel desafetado pelo prazo de 36 (trinta e seis) meses, contados da assinatura do termo de permuta, para a execução das obras necessárias na nova sede.\nUltrapassado o prazo previsto no § 1º sem a conclusão da mudança, poderá ser pactuada contrapartida financeira pelo uso do imóvel, a título de aluguel, até a efetiva desocupação.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A posse dos imóveis permutados constantes no art. 2º será transferida ao Município imediatamente após a assinatura do termo de permuta.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º As demais cláusulas e as condições da permuta deverão ser previstas no termo de permuta a ser assinado pelas partes envolvidas.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º As despesas decorrentes da regularização imobiliária, incluindo escrituração, registros e retificações, correrão por conta de cada permutante em relação ao imóvel que passar a integrar o seu respectivo patrimônio.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Esta Lei entra em vigor na data de sua publicação.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 07 DE ABRIL DE 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.643, de 7 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-11642",
+   "short": "Lei 11642/2026",
+   "title": "Lei nº 11.642, de 7 de abril de 2026",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14391",
+   "first_law": "lei-2026-11642",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-07",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2026/14391/11642.pdf",
+     "sha256": "40a6d19b2c97ce58147173744509473c2c360d6ece27347b048e1826ed021a3a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.642, DE 07 DE ABRIL DE 2026 Autoriza o Chefe do Poder Executivo municipal a conceder subsídio ao serviço de transporte público coletivo regular e complementar de passageiros, executado sob regime de concessão e permissão no Município de Fortaleza, na forma que indica.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo municipal, por meio da Secretaria Municipal de Conservação e Serviços Públicos (SCSP), autorizado a conceder subsídio ao serviço de transporte público coletivo regular e complementar de passageiros no Município de Fortaleza, para o exercício de 2026.\nParágrafo único. O subsídio de que trata o caput tem por finalidade assegurar a modicidade tarifária e a continuidade e a universalidade do serviço, bem como preservar o equilíbrio econômico-financeiro dos contratos de concessão e permissão.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O valor total do subsídio autorizado por esta Lei fica limitado a até R$ 192.000.000,00 (cento e noventa e dois milhões de reais), para o exercício de 2026, observada a Lei Orçamentária Anual (LOA), a Lei de Diretrizes Orçamentárias (LDO) e a legislação fiscal aplicável.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os recursos do subsídio destinados ao sistema de transporte público coletivo regular serão repassados diretamente às concessionárias ou aos consórcios operadores contratualmente responsáveis pela prestação do serviço, nos termos dos respectivos contratos e aditivos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Os recursos do subsídio destinados ao sistema de transporte público coletivo complementar serão repassados diretamente à permissionária ou às permissionárias contratualmente responsáveis pela prestação do serviço, nos termos dos respectivos contratos e aditivos.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Revogam-se as disposições em contrário.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 07 DE ABRIL DE 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.642, de 7 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-11641",
+   "short": "Lei 11641/2026",
+   "title": "Lei nº 11.641, de 30 de março de 2026",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14381",
+   "first_law": "lei-2026-11641",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-30",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2026/14381/11.641_plo__0190-2024.pdf",
+     "sha256": "68b3f34799ae46d0fb10c5a588eb1bfeb8a5a220d01cfb38275480d18f268748",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.641, DE 30 DE MARÇO DE 2026 Inclui no Calendário Oficial de Eventos do Município de Fortaleza o Campeonato Cearense de Taekwondo, realizado no mês de março.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído e integrado ao Calendário Oficial de Eventos do Município de Fortaleza o Campeonato Cearense de Taekwondo, realizado no mês de março.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 30 DE MARÇO DE 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.641, de 30 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-11640",
+   "short": "Lei 11640/2026",
+   "title": "Lei nº 11.640, de 30 de março de 2026",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14403",
+   "first_law": "lei-2026-11640",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-30",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2026/14403/11640_plo_01204-2024.pdf",
+     "sha256": "b2d2e6f2cfa73219c19a4d70b64c2106aa530330a1e4cca471327e81e42e696d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.640, DE 30 DE MARÇO DE 2026 Inclui no Calendário Oficial de Eventos do Município de Fortaleza o Campeonato Cearense de Pipa, realizado no mês de maio.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído e integrado ao Calendário Oficial de Eventos do Município de Fortaleza o Campeonato Cearense de Pipa, realizado no mês de maio.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 30 DE MARÇO DE 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.640, de 30 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-11639",
+   "short": "Lei 11639/2026",
+   "title": "Lei nº 11.639, de 30 de março de 2026",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14380",
+   "first_law": "lei-2026-11639",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-30",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2026/14380/11.639_plo__0189-2024.pdf",
+     "sha256": "eed93cda63982a669e9fdd9602f3b5ca86700e987bf7d032137d7dba9a52cbee",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.639, DE 30 DE MARÇO DE 2026 Inclui no Calendário Oficial de Eventos do Município de Fortaleza a Copa Cearense de Basquete, realizada no mês de julho.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída e integrada ao Calendário Oficial de Eventos do Município de Fortaleza a Copa Cearense de Basquete, realizada no mês de julho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 30 DE MARÇO DE 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.639, de 30 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-11638",
+   "short": "Lei 11638/2026",
+   "title": "Lei nº 11.638, de 16 de março de 2026",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14379",
+   "first_law": "lei-2026-11638",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-16",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2026/14379/11.638_plo__0086-2026.pdf",
+     "sha256": "706d09087c87487a3baebdc0f635c1e612c4a09874c8fd051d0751627a6cfc23",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.638, DE 16 DE MARÇO DE 2026 Dispõe sobre autorização para abertura de crédito adicional especial e dá outras providências.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Chefe do Poder Executivo autorizado a abrir à vigente Lei Orçamentária Anual (Lei n.º 11.615, de 23 de dezembro de 2025) crédito adicional especial até o limite de R$ 20.000.000,00 (vinte milhões de reais), com a finalidade de adequar a realização das despesas das unidades orçamentárias constantes do Quadro de Detalhamento da Despesa (QDD), divulgado pela Portaria da Sepog n.º 0264, de 24 de dezembro de 2025, mediante a criação de novos elementos de despesa no referido documento, conforme o estabelecido nos artigos 50 e 51 da Lei de Diretrizes Orçamentárias de 2026 - LDO 2026 (Lei n.º 11.554, de 15 de julho de 2025).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os recursos orçamentários necessários para o atendimento do disposto no artigo anterior serão oriundos das fontes estabelecidas no art. 43, §1º, incisos I a IV, da Lei federal n.º 4.320, de 17 de março de 1964.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Durante a execução orçamentária, o crédito aberto poderá ser alterado, observada a autorização contida no art. 7º, inciso I, da Lei n.º 11.615, de 23 de dezembro de 2025.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 16 DE MARÇO DE 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.638, de 16 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-11637",
+   "short": "Lei 11637/2026",
+   "title": "Lei nº 11.637, de 16 de março de 2026",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14376",
+   "first_law": "lei-2026-11637",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-16",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2026/14376/11.637_plo__0085-2026.pdf",
+     "sha256": "7af03ab5e661dd814fcc02483d050f87c9e3e7dd29804d661db951f0489874fe",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.637, DE 16 DE MARÇO DE 2026 Autoriza ao Poder Executivo a abertura de crédito adicional especial para promover alteração de subfunção orçamentária na Lei Orçamentária Anual (LOA) do exercício de 2026 e dá outras providências.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Chefe do Poder Executivo autorizado a abrir à vigente Lei Orçamentária Anual - Lei n.º 11.615, de 23 de dezembro de 2025 - crédito adicional especial, para ajuste da subfunção orçamentária vinculada à ação de remuneração de pessoal e encargos sociais do Programa Vigilância à Saúde, constante dos orçamentos consignados à Secretaria Municipal da Saúde - Fundo Municipal de Saúde -, conforme Anexo I.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os recursos orçamentários necessários para a transposição disposta no artigo anterior serão supridos de acordo com o estabelecido no art. 43, § 1º, inciso III, da Lei federal n.º 4.320, de 17 de março de 1964, respeitando o limite da disponibilidade orçamentária atual da dotação a ser alterada descrita no Anexo II.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Fica o Poder Executivo autorizado a promover os ajustes técnicos necessários nos sistemas orçamentários, contábeis e de execução financeira, inclusive nos demonstrativos e anexos da Lei Orçamentária Anual, visando à plena conformidade da classificação funcional da despesa com a Portaria SOF n.º 42, de 14 de abril de 1999, e as demais normas aplicáveis.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Durante a execução orçamentária, o crédito aberto poderá ser alterado, observada a autorização contida no art. 7º, inciso I, da Lei n.º 11.615, de 23 de dezembro de 2025.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 16 DE MARÇO DE 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.637, de 16 de março de 2026; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-11636",
+   "short": "Lei 11636/2026",
+   "title": "Lei nº 11.636, de 10 de março de 2026",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14374",
+   "first_law": "lei-2026-11636",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-10",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2026/14374/11.636_plo_0049-26.pdf",
+     "sha256": "5b579d8b32785e19b105b9caecd5bdda016d1b9a97d89327b2c8d37926393f14",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.636, DE 10 DE MARÇO DE 2026 Desafetas imóveis públicos, bens de uso comum do povo, em situação de ocupação consolidada, autoriza sua alienação pelo Poder Executivo e atualiza os limites do Parque Arquiteto Otacílio Teixeira Neto, conhecido como Parque Bisão.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica desafetado de sua destinação original como bem de uso comum do povo, passando a integrar o patrimônio municipal disponível, um terreno com formato irregular situado no Bairro Mucuripe, totalizando uma área de 338,00 m², de acordo com a Escritura de Doação, Livro 45º, fls. 110 e 111, do 8º Tabelionato de Notas e Protesto de Títulos (Cartório Aguiar), distando 38,20m no sentido norte-sul da Avenida Beira Mar, com os seguintes limites e dimensões, conforme Anexo I desta Lei: ao norte, por onde mede 26,20m em um segmento de reta, com início no vértice P1 (X:\n557427.0658; Y: 9588436.4342), com ângulo de 86°37'00\" e término no vértice P2, no sentido sudoeste-nordeste, e limita-se com o Condomínio Veleiro, matrícula n.º 29.670 do 4º CRI; a leste, por onde mede 12,30m em um segmento de reta, com início no vértice P2 (X: 557453.0462; Y: 9588439.7890), com ângulo de 97°18'40\" e término no vértice P3, no sentido noroeste-sudeste, e limita-se com o trecho do parque ocupado pelo Condomínio Ocean Palace; ao sul, por onde mede 27,00m em um segmento de reta, com início no vértice P3 (X: 557456.1610; Y: 9588427.8899), com ângulo de 84°33'02\" e término no vértice P4, no sentido nordeste-sudoeste, e limita-se com o trecho do parque ocupado pelo Condomínio Veleiro; a oeste, por onde mede 13,10m em um segmento de reta, com início no vértice P4 (X: 557429.5074; Y: 9588423.5636), com ângulo de 91°31'19\" e término no vértice P1, no sentido sudeste-noroeste, e limita-se com o Condomínio Golden Fortaleza.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica desafetado de sua destinação original como bem de uso comum do povo, passando a integrar o patrimônio municipal disponível, um terreno com formato irregular situado no Bairro Mucuripe, totalizando uma área de 38,32 m², distando 51,30m no sentido norte-sul da Avenida Beira Mar, com os seguintes limites e dimensões, conforme Anexo I desta Lei: ao norte, por onde mede 30,04m em dois segmentos de reta; o primeiro com início no vértice V1 (X: 557429.5074; Y:\n9588423.5636), com ângulo de 90°15'29\" e término no vértice V2, medindo 27,00m, segue no sentido sudoeste-nordeste e limita-se com o terreno doado ao Município ocupado pelo Condomínio Veleiro; o segundo segmento tem início no vértice V2 (X:\n557456.1610; Y: 9588427.8899), com ângulo de 275°26'58\" e término no vértice V3, medindo 3,04m, no sentido sudeste-noroeste, e limita-se com o terreno doado ao Município ocupado pelo Condomínio Veleiro; a leste, por onde mede 3,53m em um segmento de reta, com início no vértice V3 (X: 557455.3901; Y: 9588430.8350), com ângulo de 04°00'40\" e término no vértice V4, no sentido noroeste-sudeste, e limita-se com o trecho do parque ocupado pelo Condomínio Ocean Palace; ao sul, por onde mede 27,41m em três segmentos de reta; o primeiro com início no vértice V4 (X:\n557456.5221; Y: 9588427.4867), com ângulo de 88°39'00\" e término no vértice V5, medindo 10,27m, segue no sentido nordeste-sudoeste e limita-se com o Parque Riacho Maceió; o segundo segmento tem início no vértice V5 (X: 557446.7144; Y:\n9588424.4237), com ângulo de 168°47'57\" e término no vértice V6, medindo 8,98m, no sentido nordeste-sudoeste, e limita-se com o Parque Riacho Maceió; o terceiro segmento tem início no vértice V6 (X: 557437.7810; Y: 9588423.4622), com ângulo de 177°56'56\" e término no vértice V7, medindo 8,16m, no sentido nordeste-sudoeste, e limita-se com o Parque Riacho Maceió; a oeste, por onde mede 1,28m em um segmento de reta, com início no vértice V7 (X: 557429.7067; Y: 9588422.2995), com ângulo de 90°46'03\" e término no vértice V1, no sentido sudeste-noroeste, e limita-se com o Condomínio Golden Fortaleza.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Fica desafetado de sua destinação original como bem de uso comum do povo, passando a integrar o patrimônio municipal disponível, um terreno com formato irregular situado na Rua Senador Machado, hoje Parque Riacho Maceió, no Bairro Mucuripe, totalizando uma área de 214,24 m², registrado sob a matrícula n.º 16.662 do 4º Cartório de Registro de Imóveis, com os seguintes limites e dimensões, conforme Anexo II desta Lei: ao norte, por onde mede 9,07m em um segmento de reta com início no vértice P7 (X: 557457.6941; Y: 9588440.3125), com ângulo interno de 78°49'07\" e término no vértice P8, no sentido sudoeste-nordeste, e limita-se com o Condomínio Veleiro, registrado sob a matrícula n.º 29.670 do 4° CRI; a leste, por onde mede 35,75m em um segmento de reta com início no vértice P8 (X: 557466.6577; Y:\n9588441.6979), com ângulo interno de 92°40'34\" e término no vértice P3, no sentido noroeste-sudeste, e limita-se com o Condomínio Ocean Palace, registrado sob a matrícula n.º 16.130 do 4º CRI; ao sul, por onde mede 3,86m em um segmento de reta com início no vértice P3 (X: 557473.7622; Y: 9588406.6609), com ângulo interno de 77°47'09\" e término no vértice P2, no sentido sudeste-noroeste, e limita-se com o Parque Riacho Maceió, antes Rua Senador Machado; a oeste, por onde mede 35,75m em um segmento de reta com início no vértice P2 (X: 557469.9022; Y: 9588406.7116), com ângulo interno de 110°43'10\" e término no vértice P7, no sentido sudeste-noroeste, e limita-se com o terreno adquirido pelo Condomínio Ocean Palace.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Fica desafetado de sua destinação original como bem de uso comum do povo, passando a integrar o patrimônio municipal disponível, um terreno com formato irregular situado na Rua Senador Machado, hoje Parque Riacho Maceió, no Bairro Mucuripe, totalizando uma área de 230,87 m² e um perímetro de 65,30m, com os seguintes limites e dimensões, conforme Anexo II desta Lei: ao norte, por onde mede 21,65m em três segmentos de reta; o primeiro segmento medindo 6,13m com início no vértice P1 (X: 557463.8173; Y: 9588405.9441), com ângulo interno de 79°31'49\" e término no vértice P2, no sentido sudoeste-nordeste, e limita-se com o terreno adquirido pelo Condomínio Ocean Palace; o segundo segmento medindo 3,86m com início no vértice P2 (X: 557469.9022; Y: 9588406.7116), com ângulo interno de 172°03'33\" e término no vértice P3, no sentido noroeste-sudeste, e limita-se com o terreno doado à Prefeitura de Fortaleza, registrado sob a matrícula n.º 16.662 do 4º CRI; o terceiro segmento medindo 11,66m com início no vértice P3 (X: 557473.7622;\nY: 9588406.6609), com ângulo interno de 186°36'37\" e término no vértice P4, no sentido sudoeste-nordeste, e limita-se com o Condomínio Ocean Palace, registrado sob a matrícula n.º 16.130 do 4º CRI; a leste, por onde mede 9,29m em um segmento de reta com início no vértice P4 (X: 557485.3624; Y: 9588407.8511), com ângulo interno de 107°12'07\" e término no vértice P5, no sentido noroeste-sudeste, e limita-se com o terreno de propriedade de Albatroz Administração e Participações Ltda.; ao sul, por onde mede 22,04m em um segmento de reta com início no vértice P5 (X:\n557489.0011; Y: 9588399.3038), com ângulo interno de 80°19'21\" e término no vértice P6, no sentido nordeste-sudoeste, e limita-se com o Parque Riacho Maceió; a oeste, por onde mede 12,32m em um segmento de reta com início no vértice P6 (X:\n557467.5554; Y: 9588394.2016), com ângulo interno de 94°16'33\" e término no vértice P1, no sentido sudeste-noroeste, e limita-se com o Parque Riacho Maceió.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º É assegurado aos atuais ocupantes o direito de preferência para a aquisição dos imóveis por eles ocupados e desafetados na forma dos artigos 1º, 2º, 3º e 4º desta Lei, desde que formalizada manifestação expressa de interesse, no prazo de 30 (trinta) dias, contados a partir do recebimento de notificação para esse fim, situação em que será inexigível a licitação.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Fica o Chefe do Poder Executivo municipal autorizado a alienar os bens públicos descritos nos artigos 1º, 2º, 3º e 4º desta Lei, por valor fixado com base em laudos técnicos elaborados pela Coordenadoria de Gerenciamento de Programas e Projetos da Secretaria Municipal de Infraestrutura (Seinf), os quais deverão ser reajustados após 12 (doze) meses da data de sua emissão ou de sua última atualização, no ato do pagamento.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Os recursos oriundos da alienação autorizada no artigo 6º desta Lei deverão ser destinados ao Fundo Municipal Imobiliário (Fimob), instituído pela Lei municipal n.º 10.953, de 6 de novembro de 2019.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Qualquer transação jurídica envolvendo os bens desafetados não acarretará ônus financeiro ao Município de Fortaleza, sendo de responsabilidade do adquirente todos os custos relativos à escrituração, ao registro, às retificações e às demais providências necessárias à regularização.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Fica atualizada a poligonal do Parque Arquiteto Otacílio Teixeira Lima Neto, conhecido como Parque Bisão, antes denominado Parque Foz Riacho Maceió, delimitado pela Lei n.º 8.503, de 26 de dezembro de 2000, conforme memorial descritivo e croqui de localização, objeto dos Anexos III e IV desta Lei.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 10 DE MARÇO DE 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.636, de 10 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-11632",
+   "short": "Lei 11632/2026",
+   "title": "Lei nº 11.632, de 11 de fevereiro de 2026",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14355",
+   "first_law": "lei-2026-11632",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-02-11",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2026/14355/11632.pdf",
+     "sha256": "3d2c9ab198b7fc0232b861fedaefd00d3ea74915d635964d6c418ea04f561958",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.632, DE 11 DE FEVEREIRO DE 2026 Promove o reajuste dos vencimentos-base dos profissionais do magistério e dos servidores ocupantes dos cargos de Assistente da Educação Infantil e Secretário de Unidade Escolar do Núcleo de Atividades de Apoio à Docência do Município de Fortaleza, na forma que indica.\nFAÇO SABER QUE A CÂMARA MUNICIPAL APROVA E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Os vencimentos-base dos cargos dos servidores que integram o Núcleo de Atividades Específicas da Educação e dos servidores ocupantes dos cargos de Assistente da Educação Infantil e Secretário de Unidade Escolar do Núcleo de Atividades de Apoio à Docência do Plano de Cargos, Carreiras e Salários, do Ambiente de Especialidade Educação, instituído pela Lei nº 9.249, de 10 de julho de 2007,considerando as tabelas vigentes em dezembro de 2025, ficam reajustados em 5,4% (cinco inteiros e quatro décimos por cento), retroativos a 1º de janeiro de 2026.\n§ 1º O percentual previsto no caput corresponde ao reajuste do piso salarial profissional nacional do profissional do magistério público da educação básica para o ano de 2026, nos termos da Medida Provisória nº 1.334/2026, editada com fundamento na Lei Federal nº 11.738, de 16 de julho de 2008.\n§ 2º As tabelas de vencimentos-base dos cargos referidos neste artigo serão as constantes no Anexo Único desta Lei.\n§ 3º No reajuste previsto nesta Lei considera-se incluída a revisão geral que venha a ser concedida no exercício de 2026.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O reajuste previsto no art. 1º desta Lei aplica-se ao vencimento-base dos servidores aposentados e pensionistas do Núcleo de Atividades Específicas da Educação e dos servidores ocupantes dos cargos de Assistente da Educação Infantil e Secretário de Unidade Escolar do Núcleo de Atividades de Apoio à Docência do Plano de Cargos, Carreira e Salários, do Ambiente de Especialidade Educação, instituído pela Lei nº 9.249, de 10 de julho de 2007, alcançados pelo art. 7º da Emenda Constitucional nº 41, de 19 de dezembro de 2003, e pela Emenda Constitucional nº 47, de 5 de julho de 2005.\nParágrafo único. O reajuste previsto no art. 1º desta Lei aplica-se à remuneração dos professores e dos ocupantes do cargo de Assistente da educação Infantil contratados temporariamente, nos termos da Lei Complementar nº 158, de 19 de dezembro de 2013.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas decorrentes da aplicação desta Lei correrão por conta das dotações orçamentárias próprias da Secretaria Municipal da Educação, alocadas no Fundo Municipal de Educação.\nParágrafo único. As despesas decorrentes da aplicação desta Lei aos proventos de aposentados e pensionistas correrão por conta de dotações orçamentárias próprias do Instituto de Previdência do Município (IPM).\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Auxílio de Dedicação Integral (ADI), previsto no art. 82 da Lei Complementar nº 169, de 12 de setembro de 2014, fica fixado no valor de R$ 18,48 (dezoito reais e quarenta e oito centavos), a partir de 1º de janeiro de 2026.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 11 DE FEVEREIRO DE 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.632, de 11 de fevereiro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-11620",
+   "short": "Lei 11620/2026",
+   "title": "Lei nº 11.620, de 7 de janeiro de 2026",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14338",
+   "first_law": "lei-2026-11620",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-01-07",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2026/14338/11.620_plo_0288-25.pdf",
+     "sha256": "346c5c1cc06e89b8672c15f4d308a800dcacfa573ad06f15c87c959ca6546959",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.620, DE 07 DE JANEIRO DE 2026 Institui a Política Municipal de Economia Criativa no Município de Fortaleza e atribui à Secretaria Municipal de Desenvolvimento Econômico sua implementação e fomento.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída a Política Municipal de Economia Criativa, vinculada à Secretaria Municipal de Desenvolvimento Econômico (SDE), com os seguintes objetivos:\nI - incentivar atividades econômicas baseadas em criatividade, cultura, tecnologia e inovação;\nII - promover o desenvolvimento sustentável, a inclusão social e a geração de emprego e renda;\nIII - fortalecer cadeias produtivas locais ligadas ao patrimônio cultural, às artes, à mídia e às criações funcionais;\nIV - simplificar processos para instalação e funcionamento de empreendimentos criativos;\nV - fomentar a articulação entre setores público e privado e sociedade civil.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º São diretrizes da Política Municipal de Economia Criativa:\nI - apoio a micro e pequenos empreendimentos criativos, com ênfase em periferias e grupos sub-representados;\nII - criação de espaços culturais públicos (pontos de cultura, hubs de inovação) e estímulo à ocupação de praças, teatros e centros comunitários;\nIII - promoção de editais, linhas de crédito e fundos de investimento para projetos criativos;\nIV - integração da economia criativa com as políticas de turismo, educação e tecnologia;\nV - realização de feiras, festivais e seminários para divulgação de produtos e serviços criativos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º VETADO.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Para fins desta Lei, entende-se por:\nI - economia criativa: atividades que utilizam criatividade, cultura e conhecimento como insumos primários para geração de valor econômico e social;\nII - economia compartilhada: uso coletivo de recursos, espaços e serviços, visando à otimização e à redução de custos;\nIII - arranjos produtivos locais (APLs): redes de empreendimentos criativos vinculados à identidade cultural de Fortaleza.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A implementação desta Lei será financiada por:\nI - dotações orçamentárias próprias;\nII - recursos de fundos municipais, estaduais e federais;\nIII - parcerias com iniciativa privada e organismos internacionais.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 07 DE JANEIRO DE 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.620, de 7 de janeiro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-11616",
+   "short": "Lei 11616/2025",
+   "title": "Lei nº 11.616, de 29 de dezembro de 2025",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14335",
+   "first_law": "lei-2025-11616",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-12-29",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2025/14335/11.616_plo_0753-25.pdf",
+     "sha256": "f2c3a6e45c0c7784ac177a915f5955b889a3d6ce2e187b1b757168b34bbb3695",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.616, DE 29 DE DEZEMBRO DE 2025 Dispõe sobre a concessão de incentivo por parte do Poder Executivo Municipal aos servidores públicos municipais das categorias de médicos, enfermeiros, técnicos de enfermagem e motoristas socorristas, assim como aos ocupantes de cargos de provimento em comissão que desempenhem especificamente a função de coordenação operacional, durante o evento do Réveillon de Fortaleza 2025/2026, e dá outras providências.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica autorizada a concessão de Gratificação por Encargo de Serviço Especial, de caráter transitório e propter laborem, aos servidores públicos do Município de Fortaleza ou a este cedidos, compreendendo as categorias de médicos, enfermeiros, técnicos de enfermagem e motoristas socorristas, assim como aos ocupantes de cargos de provimento em comissão que desempenhem especificamente a função de coordenação operacional, em exercício nas unidades da Secretaria Municipal da Saúde de Fortaleza (SMS), obedecendo-se às disposições contidas no plano de cargos, carreiras e salários municipais a que estejam vinculados, em exercício de funções nos postos médicos avançados (PMAs), na Unidade de Suporte Básico (USB) e na Unidade de Suporte Avançado (USA) durante o evento do Réveillon de Fortaleza 2025/2026, compreendido entre as 12h do dia 30 de dezembro de 2025 e as 12h do dia 1º de janeiro de 2026.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O pagamento do incentivo dar-se-á por hora trabalhada.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O pagamento do incentivo será realizado por meio de recursos oriundos do Tesouro municipal, considerando os valores descritos no Anexo Único desta Lei.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O pagamento do incentivo não se incorpora à remuneração do servidor para qualquer efeito e não poderá ser utilizado como base de cálculo para quaisquer outras vantagens, inclusive para fins de cálculo de proventos de aposentadoria e pensões.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 29 DE DEZEMBRO DE 2025.\nEvandro Sá Barreto Leitão Prefeito Municipal de Fortaleza ANEXO ÚNICO DA LEI Nº 11.616, DE 29 DE DEZEMBRO DE 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.616, de 29 de dezembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-00456",
+   "short": "LC 456/2025",
+   "title": "Lei Complementar nº 456, de 22 de dezembro de 2025",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14334",
+   "first_law": "lc-2025-00456",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-12-22",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2025/14334/lc_456.pdf",
+     "sha256": "3512b623692533bb85f32dc562e1ff688fd97b479fc8163103b6b02536e461bf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 456, DE 22 DE DEZEMBRO DE 2025 Promove a reestruturação administrativa da Escola do Parlamento - EPFor -, criada pela Lei Complementar n.º 322/2022, e da Coordenadoria de Informação e Dados - Coid -, criada pela Lei Complementar n.º 143/2013, e dá outras providências.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI COMPLEMENTAR:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Esta Lei Complementar promove a reestruturação administrativa da Escola do Parlamento - EPFor -, criada pela Lei Complementar n.º 322/2022, e da Coordenadoria de Informação e Dados - Coid -, criada pela Lei Complementar n.º 143/2013, bem como promove outros ajustes administrativos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DA REESTRUTURAÇÃO DA ESCOLA DO PARLAMENTO - EPFOR\nArt. 2º Ficam incluídos os incisos XII e XIII no art. 2º da Lei Complementar n.º 322/2022, com as seguintes redações:\n\"Art. 2º ...........................................................................................................\n.......................................................................................................................\nXII - promover capacitação em áreas estratégicas de tecnologia, com ênfase em programação e inteligência artificial;\nXIII - desenvolver atividades educacionais que incorporem princípios de responsabilidade social e sustentabilidade.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Ficam alterados os incisos I, II, III e IV do art. 5º da Lei Complementar n.º 322/2022, que passam a vigorar com as seguintes redações:\n\"Art. 5º ...........................................................................................................\n.......................................................................................................................\nI - Graduado: R$ 95,00 (noventa e cinco reais);\nII - Especialista: R$ 130,00 (cento e trinta reais);\nIII - Mestre: R$ 160,00 (cento e sessenta reais);\nIV - Doutor: R$ 195,00 (cento e noventa e cinco reais).\"\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Ficam incluídos o art. 11-A e 12-A na Lei Complementar n.º 322/2022, com as seguintes redações:\n\"Art. 11-A. A Escola do Parlamento é dirigida por uma Coordenadoria constituída com a seguinte estrutura administrativa:\nI - Supervisão Acadêmica, composta por:\na) Diretoria de Formação Cidadã;\nb) Diretoria de Formação Profissional;\nc) Diretoria de Formação Tecnológica;\nd) Diretoria de Ensino a Distância;\ne) Diretoria de Responsabilidade Social;\nf) Diretoria de Extensão.\nII - Supervisão Administrativa.\n.......................................................................................................................\n"
+      },
+      "art-0012-a": {
+       "label": "Art. 12-A",
+       "kind": "article",
+       "text": "Art. 12-A. Para suprir as necessidades da nova estrutura administrativa da Escola do Parlamento, nos termos do art. 11-A, ficam criados 1 (um) cargo de Supervisor Administrativo, simbologia DGA-3; 1 (um) cargo de Diretor de Formação Tecnológica, simbologia AT-1; 1 (um) cargo de Diretor de Ensino a Distância, simbologia AT-1; 1 (um) cargo de Diretor de Responsabilidade Social, simbologia AT-1; 1 (um) cargo de Diretor de Extensão, simbologia AT-1; 4 (quatro) cargos de Assessor Técnico, simbologia AT-2; e 4 (quatro) cargos de Assessor Técnico, simbologia AT-4.\"\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "## CAPÍTULO II DA REDENOMINAÇÃO E DA REESTRUTURAÇÃO DA COORDENADORIA DE INFORMAÇÃO E DADOS - COID\n## Art. 5º A Coordenadoria de Informação de Dados - Coid -, criada pela Lei Complementar n.º 143/2013, passa a ser denominada Coordenadoria de Tecnologia da Informação - CTI.\n## Art. 6º Ficam alterados o caput, o § 1º e o § 2º do art. 1º da Lei Complementar n.º 143/2013, que passam a vigorar com a seguinte redação:\n## \"Art. 1º Fica criada a Coordenadoria de Tecnologia da Informação - CTI -, com a atribuição de propor e acompanhar políticas e diretrizes na área de Tecnologia da Informação - TI -, com vistas à modernização administrativa, planejando, coordenando, concebendo e implementando projetos e ações conducentes ao desenvolvimento de soluções dela decorrentes, além de planejar, organizar, executar e supervisionar as atividades administrativas necessárias ao seu funcionamento.\n## § 1º Fica criado o cargo de Coordenador de Tecnologia da Informação - CTI -, ao qual compete dirigir os trabalhos da Coordenadoria, e que terá como auxiliares:\n## I - 1 (um) Subcoordenador de Soluções para a Área Legislativa;\n## II - 1 (um) Subcoordenador de Soluções para a Área Administrativa;\n## III - 1 (um) Subcoordenador de Desenvolvimento de Sistemas;\n## IV - 1 (um) Subcoordenador de Segurança da Informação;\n## V - 3 (três) membros para cada Subcoordenadoria.\n## § 2º O Coordenador de Tecnologia da Informação - CTI - será remunerado pelo nível DGA-2, os Subcoordenadores, pelo nível DGA-3 e os membros, pelo nível DAL-1.\"\n## Art. 7º O Departamento de Processamento de Dados - Deprod -, órgão de direção superior de natureza administrativa atualmente subordinado à Diretoria-Geral - Diger -, passa a ser denominado como Departamento de Infraestrutura e Suporte - Deinfras -, doravante subordinado à Coordenadoria de Tecnologia da Informação - CTI.\n## § 1º A Divisão de Informática - Dinfo - e a Divisão de Administração de Rede - Diar -, órgãos de direção intermediária atualmente subordinados ao Departamento de Processamento de Dados - Deprod -, passam a ser denominadas, respectivamente, como Divisão de Infraestrutura - Dinfra - e Divisão de Suporte - Disup -, doravante subordinados ao Departamento de Infraestrutura e Suporte - Deinfras.\n## § 2º O cargo de Diretor de Processamento de Dados (direção superior de natureza administrativa) e os cargos de Chefe da Divisão de Informática e Chefe da Divisão de Administração de Rede (direção intermediária) passam a ser denominados, respectivamente, como Diretor do Departamento de Infraestrutura e Suporte, Chefe da Divisão de Infraestrutura e Chefe da Divisão de Suporte.\n## CAPÍTULO III DAS DISPOSIÇÕES FINAIS\n## Art. 8º Fica alterado o inciso I do § 6º do art. 1º da Lei Complementar n.º 370/2023, que passa a vigorar com a seguinte redação:\n## \"Art. 1º ..........................................................................................................\n## .......................................................................................................................\n## § 6º ................................................................................................................\n## I - a critério da Administração, atuar em substituição ao agente de contratação, em licitações que envolvam bens ou serviços especiais, exercendo as mesmas atribuições previstas no § 4º;\"\n## Art. 9º Fica alterado o § 3º do art. 4º da Lei Complementar n.º 370/2023, que passa a vigorar com a seguinte redação:\n## \"Art. 4º (...)\n## § 3º Cada equipe de trabalho será constituída de servidores com habilidades ou conhecimentos necessários para o exercício das respectivas funções, designados por ato da Presidência.\"\n## Art. 10. Fica alterado o inciso VII do art. 4º da Lei Complementar n.º 198/2015, que passa a vigorar com a seguinte redação:\n## \"Art. 4º ..........................................................................................................\n## .......................................................................................................................\n## VII - 1 (um) cargo de Chefe do Programa Nossa Casa é de Todos, simbologia AT-1;\"\n## Parágrafo único. Para suprir as necessidades de assessoramento do Programa Nossa Casa é de Todos, criado pela Resolução n.º 1.688/2025, ficam criados 2 (dois) cargos de Assessor Técnico, simbologia AT-2, e 2 (dois) cargos de Assessor Técnico, simbologia AT-4.\n## Art. 11. Ficam inseridos os incisos XVII, XVIII e XIX no art. 4º da Lei Complementar n.º 198/2015, com as seguintes redações, considerando-se criados os respectivos cargos:\n## \"Art. 4º ..........................................................................................................\n## .......................................................................................................................\n## XVII - 1 (um) cargo de Assessor de Políticas de Inclusão, simbologia AT-1;\n## XVIII - 1 (um) cargo de Assessor de Políticas de Sustentabilidade, simbologia AT-1;\n## XIX - 1 (um) cargo de Assessor de Políticas de Desenvolvimento Humano, simbologia AT-1.\"\n## Art. 12. Fica inserida no Anexo I da Lei n.º 8.413/1999 a seguinte estrutura:\n## \"4. Direção do Observatório do IPAB 4.1 Diretor do Observatório do IPAB\".\n## Parágrafo único. Fica criado e inserido no Anexo II da Lei n.º 8.413/1999 1 (um) cargo de Diretor do Observatório do IPAB, simbologia DGA-3.\nArt. 13. Ficam criados o Departamento de Comissões Permanentes - DECP - e o Departamento de Comissões Temporárias - DECT -, órgãos de direção superior de natureza legislativa subordinados à Coordenadoria das Comissões Técnicas.\nParágrafo único. Ficam criados os seguintes cargos em comissão de direção superior de natureza legislativa:\nI - Diretor do Departamento de Comissões Permanentes, simbologia GPS-1, ao qual compete prestar apoio administrativo e assessoramento técnico às comissões permanentes da Câmara, bem como controlar a tramitação das propostas submetidas ao exame de tais comissões;\nII - Diretor do Departamento de Comissões Temporárias, simbologia GPS-1, ao qual compete prestar apoio administrativo e assessoramento técnico às comissões temporárias da Câmara, bem como controlar a tramitação das propostas submetidas ao exame de tais comissões.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. Ficam criadas a Divisão de Estudos e Pesquisas - DEP - e a Divisão de Apoio Gerencial - DAG -, órgãos de direção intermediária subordinados ao Departamento de Consultoria Técnica.\nParágrafo único. Ficam criados os seguintes cargos em comissão de direção intermediária:\nI - Chefe da Divisão de Estudos e Pesquisas, simbologia GPS-2, ao qual compete gerenciar a elaboração de análises e estudos técnicos, a publicação de textos para discussão contendo o resultado dos trabalhos, sem prejuízo de outras formas de divulgação, bem como executar e coordenar debates, seminários e eventos técnico-acadêmicos, de forma que todas essas competências, no âmbito da Consultoria Técnica, contribuam para a formulação, a implementação e a avaliação da legislação e das políticas públicas discutidas na Câmara;\nII - Chefe da Divisão de Apoio Gerencial, simbologia GPS-2, ao qual compete gerenciar o recebimento, a distribuição e a tramitação interna das demandas de trabalho de consultoria, registrar as solicitações de trabalho nos sistemas de controle, bem como exercer outras atividades correlatas.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. Ficam criados o Departamento de Processos Judiciais - Deproj - e o Departamento de Processos Administrativos - Deproa -, órgãos de direção superior de natureza administrativa subordinados à Procuradoria Jurídica.\nParágrafo único. Ficam criados os seguintes cargos em comissão de direção superior de natureza legislativa:\nI - Diretor do Departamento de Processos Judiciais, simbologia GPS-1, ao qual compete prestar assessoramento à Procuradoria Jurídica no tocante ao acompanhamento processual e ao peticionamento junto ao Poder Judiciário, ao Ministério Público e ao Tribunal de Contas, bem como realizar os demais atos necessários ao bom andamento na condução dos processos judiciais que afetem a Câmara;\nII - Diretor do Departamento de Processos Administrativos, simbologia GPS-1, ao qual compete prestar assessoramento à Procuradoria Jurídica no tocante ao acompanhamento de processos administrativos (atos, pareceres, informações etc.), bem como realizar os atos necessários ao bom andamento na condução dos processos administrativos que afetem a Câmara.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. Ficam alterados o caput e o § 1º do art. 8º da Lei n.º 9.953/2012, que passam a vigorar com as seguintes redações:\n\"Art. 8º Serão preenchidos por servidores de carreira, na forma do art. 37, inciso V, da Constituição federal, no mínimo, 20% (vinte por cento) dos cargos de provimento em comissão integrantes da estrutura administrativa da Câmara Municipal de Fortaleza.\n§1º O percentual definido no caput deste artigo não se aplica aos assessores parlamentares dos Vereadores, na forma definida em resolução.\"\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. Para consolidar as alterações aqui promovidas, o Anexo I - Estruturação Administrativa, da Lei n.º 9.953/2012, passa a vigorar com a redação que consta no Anexo Único desta Lei Complementar.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18. Ficam revogadas as disposições em contrário, em especial o § 2º do art.\n28-A da Lei n.º 9.953/2012.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "Art. 19. Esta Lei Complementar entra em vigor na data de sua publicação.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 22 DE DEZEMBRO DE 2025.\nEvandro Sá Barreto Leitão Prefeito Municipal de Fortaleza ANEXO ÚNICO DA LEI COMPLEMENTAR Nº 456 DE 22 DE DEZEMBRO DE 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 456, de 22 de dezembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}

@@ -1,0 +1,1564 @@
+{
+ "country": {
+  "code": "BR-CE-FORTALEZA",
+  "name": "Fortaleza",
+  "slug": "brazil-fortaleza-city",
+  "lang": "pt",
+  "tz": "America/Fortaleza",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Fortaleza (SAPL)",
+   "email": "sapl@fortaleza.ce.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Fortaleza, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.fortaleza.ce.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Fortaleza, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-05",
+   "licence": "Texts: Câmara Municipal de Fortaleza, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.fortaleza.ce.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "22 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2026-11690": {
+   "label": "Lei nº 11.690, de 16 de setembro de 2026",
+   "title": "Inclui no Calendário oficial de eventos do Município de Fortaleza o Círio de Nossa Senhora de Nazaré",
+   "kind": "law",
+   "enacted": "2026-09-16",
+   "published": "2026-09-17",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14506",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-11679": {
+   "label": "Lei nº 11.679, de 23 de julho de 2026",
+   "title": "Altera a Lei municipal n.º 9.501, de 1º de outubro de 2009, que institui o Conselho Municipal de Política Cultural - CMPC -, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-07-23",
+   "published": "2026-07-23",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14468",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-11678": {
+   "label": "Lei nº 11.678, de 23 de julho de 2026",
+   "title": "DECLARA PATRIMÔNIO HISTÓRICO-CULTURAL DO MUNICÍPIO DE FORTALEZA AS BARRACAS E A ATIVIDADE DOS BARRAQUEIROS DA PRAIA DO FUTURO.",
+   "kind": "law",
+   "enacted": "2026-07-23",
+   "published": "2026-07-23",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14467",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-11677": {
+   "label": "Lei nº 11.677, de 21 de julho de 2026",
+   "title": "INSTITUI A CAMPANHA NÃO ESQUEÇA! OLHE DE NOVO: CRIANÇA NO CARRO!\" NO ÂMBITO DO MUNICÍPIO DE FORTALEZA E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2026-07-21",
+   "published": null,
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14463",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-11676": {
+   "label": "Lei nº 11.676, de 21 de julho de 2026",
+   "title": "DISPÕE SOBRE A INSTITUIÇÃO DA CAMPANHA \"ABRIL VERDE\" NO MUNICÍPIO DE FORTALEZA, VISANDO A CONSCIENTIZAÇÃO SOBRE A DOENÇA DE PARKINSON, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2026-07-21",
+   "published": "2026-07-21",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14466",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-11675": {
+   "label": "Lei nº 11.675, de 21 de julho de 2026",
+   "title": "INSTITUI O CORDÃO AVC ESTRELA COMO INSTRUMENTO DE FACILITAÇÃO DA IDENTIFICAÇÃO E APOIO PARA PESSOAS ACOMETIDAS POR ACIDENTE VASCULAR CEREBRAL (AVC) EM LOCAIS PÚBLICOS E PRIVADOS NO MUNICÍPIO DE FORTALEZA E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2026-07-21",
+   "published": "2026-07-21",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14465",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-11674": {
+   "label": "Lei nº 11.674, de 16 de julho de 2026",
+   "title": "Autoriza o Chefe do Poder Executivo a desafetar e a conceder o uso de imóvel público municipal, em favor da Mitra Arquidiocesana de Fortaleza",
+   "kind": "law",
+   "enacted": "2026-07-16",
+   "published": "2026-07-16",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14464",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-11672": {
+   "label": "Lei nº 11.672, de 10 de julho de 2026",
+   "title": "Prorroga, até 24 de junho de 2027, a vigência do Plano Municipal de Educação, instituído por meio da Lei n.º 10.371, de 24 de junho de 2015",
+   "kind": "law",
+   "enacted": "2026-07-10",
+   "published": "2026-07-10",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14454",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-11671": {
+   "label": "Lei nº 11.671, de 10 de julho de 2026",
+   "title": "Institui a Política Municipal de Promoção da Vida, Prevenção do Suicídio e da Autolesão, cria o Comitê Intersetorial de Prevenção do Suicídio e da Autolesão - CIPSA - e o Fórum Permanente de Cidadania Ativa e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-07-10",
+   "published": "2026-07-11",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14452",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-11670": {
+   "label": "Lei nº 11.670, de 2 de julho de 2026",
+   "title": "DECLARA DE UTILIDADE PÚBLICA A ENTIDADE PROJETO RENASCER.",
+   "kind": "law",
+   "enacted": "2026-07-02",
+   "published": "2026-07-02",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14449",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2026-00466": {
+   "label": "Lei Complementar nº 466, de 2 de julho de 2026",
+   "title": "Dispõe sobre a criação de cargos de provimento efetivo no quadro de pessoal do Município de Fortaleza e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-07-02",
+   "published": "2026-07-06",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14448",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2026-00464": {
+   "label": "Lei Complementar nº 464, de 26 de junho de 2026",
+   "title": "Dispõe, em caráter excepcional, sobre a gratuidade estudantil no transporte público coletivo por ônibus do Município de Fortaleza durante os meses de férias escolares e finais de semanas e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-06-26",
+   "published": "2026-06-26",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14447",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-11669": {
+   "label": "Lei nº 11.669, de 25 de junho de 2026",
+   "title": "Altera a composição da remuneração dos servidores da Câmara Municipal de Fortaleza, na forma que indica.",
+   "kind": "law",
+   "enacted": "2026-06-25",
+   "published": "2026-06-26",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14451",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2026-00463": {
+   "label": "Lei Complementar nº 463, de 25 de junho de 2026",
+   "title": "Dispõe sobre a extinção e a criação de cargos de direção no âmbito do Poder Executivo municipal e dá outras providências",
+   "kind": "law",
+   "enacted": "2026-06-25",
+   "published": "2026-06-25",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14446",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-11668": {
+   "label": "Lei nº 11.668, de 22 de junho de 2026",
+   "title": "Autoriza o Chefe do Poder Executivo a desafetar de área de via pública e Área Verde, afetar como Área Institucional os bens públicos municipais que especifica, para fins de concessão de uso em favor da Associação Face de Cristo, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-06-22",
+   "published": "2026-06-22",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14445",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-11666": {
+   "label": "Lei nº 11.666, de 3 de junho de 2026",
+   "title": "Institui a Política Municipal de Fomento, Difusão e Exibição do Cinema e do Audiovisual nas Escolas de Fortaleza e dá outras providências .",
+   "kind": "law",
+   "enacted": "2026-06-03",
+   "published": "2026-06-03",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14461",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-11665": {
+   "label": "Lei nº 11.665, de 3 de junho de 2026",
+   "title": "INSTITUI, NO CALENDÁRIO OFICIAL DE EVENTOS DO MUNICÍPIO DE FORTALEZA, O DIA DO ANIVERSÁRIO DO BAIRRO CONJUNTO PALMEIRAS.",
+   "kind": "law",
+   "enacted": "2026-06-03",
+   "published": "2026-06-03",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14462",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-11664": {
+   "label": "Lei nº 11.664, de 3 de junho de 2026",
+   "title": "INCLUI NO CALENDÁRIO OFICIAL DO MUNICÍPIO DE FORTALEZA O DIA DA MULHER COM DEFICIÊNCIA.",
+   "kind": "law",
+   "enacted": "2026-06-03",
+   "published": "2026-06-03",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14460",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-11663": {
+   "label": "Lei nº 11.663, de 3 de junho de 2026",
+   "title": "INSTITUI, NO ÂMBITO DO MUNICÍPIO DE FORTALEZA, O DIA MUNDIAL DA FAMÍLIA NO CALENDÁRIO OFICIAL DE EVENTOS DO MUNICÍPIO DE FORTALEZA, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2026-06-03",
+   "published": "2026-06-03",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14459",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-11662": {
+   "label": "Lei nº 11.662, de 3 de junho de 2026",
+   "title": "Concede o Título de Utilidade Pública Municipal à Fundação Cultural Nipônica Brasileira - FCNB, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-06-03",
+   "published": "2026-06-03",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14439",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-11661": {
+   "label": "Lei nº 11.661, de 3 de junho de 2026",
+   "title": "Fica estabelecida, no âmbito do Município de Fortaleza, a data oficial de Aniversário do Bairro Parque Presidente Vargas, a ser comemorado no dia 10 de agosto de cada ano, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-06-03",
+   "published": "2026-06-03",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14455",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-11660": {
+   "label": "Lei nº 11.660, de 3 de junho de 2026",
+   "title": "Institui o Dia Municipal do Movimento Mães que Oram Pelos Filhos, a ser celebrado anualmente no dia 30 de março, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-06-03",
+   "published": "2026-06-03",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14443",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2026-11690",
+   "short": "Lei 11690/2026",
+   "title": "Lei nº 11.690, de 16 de setembro de 2026",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14506",
+   "first_law": "lei-2026-11690",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-09-17",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2026/14506/11690_plo_0655-25.pdf",
+     "sha256": "09a3a2baffe4f76b5d8c8e0359be6779af3d29edb62218ac9ab94f802ec774b7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.690, DE 16 DE SETEMBRO DE 2026 Inclui no Calendário Oficial de Eventos do Município de Fortaleza o Círio de Nossa Senhora de Nazaré.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica reconhecido e instituído, no Calendário Oficial de Eventos do Município, o Círio de Nossa Senhora de Nazaré, realizado pela Paróquia Nossa Senhora de Nazaré, no Bairro Montese, em Fortaleza.\nParágrafo único. O evento de que trata o caput será realizado, anualmente, durante o novenário que antecede o terceiro domingo de outubro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º VETADO.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Fica o Poder Executivo autorizado a celebrar acordos e convênios com outros órgãos e com a iniciativa privada, tendo como objetivo a organização e a realização do evento de que trata esta Lei.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As despesas decorrentes da aplicação do que dispõe esta Lei correrão à conta de dotações orçamentárias próprias, ficando o Poder Executivo autorizado a abrir créditos suplementares, se necessário.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação, ficando revogadas as disposições em contrário.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 16 DE SETEMBRO DE 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.690, de 16 de setembro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-11679",
+   "short": "Lei 11679/2026",
+   "title": "Lei nº 11.679, de 23 de julho de 2026",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14468",
+   "first_law": "lei-2026-11679",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-07-23",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2026/14468/11679_plo_0383-26.pdf",
+     "sha256": "9d316c4c652d068cef8baee23942bed198207c14d490a8c4afadd37139c7a65a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.679, DE 23 DE JULHO DE 2026 Altera a Lei municipal n.º 9.501, de 1º de outubro de 2009, que institui o Conselho Municipal de Política Cultural - CMPC -, e dá outras providências.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O art. 1º da Lei n.º 9.501, de 1º de outubro de 2009, passa a vigorar com a seguinte redação:\n\"Art. 1° O Conselho Municipal de Política Cultural é órgão colegiado permanente, de caráter normativo, deliberativo, fiscalizador e consultivo, integrante do Sistema Municipal de Cultura, vinculado administrativa e financeiramente à Secretaria da Cultura de Fortaleza, que, na seara cultural, institucionaliza as relações entre a Administração Pública e os múltiplos setores da sociedade civil, com a finalidade de promover a gestão democrática e autônoma da cultura e pactuar políticas culturais que devem considerar a diversidade territorial e cultural no Município de Fortaleza, bem como fomentar a articulação governamental com os demais níveis federados.\nParágrafo único. A composição do Conselho Municipal de Política Cultural será paritária.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O art. 2º da Lei n.º 9.501, de 1º de outubro de 2009, passa a vigorar com as seguintes alterações:\nI - o inciso II passa a vigorar com a seguinte redação:\n\"II - participar da elaboração e aprovar o Plano Municipal de Cultura e suas diretrizes gerais, de duração plurianual, a partir das orientações e das diretrizes formuladas nas Conferências Municipais de Cultura de Fortaleza, em constante interação com os Planos Nacional e Estadual de Cultura, bem como acompanhar, monitorar e avaliar sua execução;\"\nII - o inciso XXI passa a vigorar com a seguinte redação:\n\"XXI - funcionar como última instância recursal administrativa nas decisões que envolvam projetos submetidos aos mecanismos do Sistema Municipal de Fomento à Cultura;\"\nIII - ficam acrescidos os incisos XXIV e XXV, com as seguintes redações:\n\"XXIV - manifestar-se sobre a aplicação de recursos provenientes de transferências da União ou do Estado do Ceará, em especial as transferências de fundos federais ao Fundo Municipal de Cultura, vinculado ao Sistema Nacional de Cultura;\nXXV - fiscalizar a aplicação dos recursos destinados à Secretaria Municipal da Cultura de Fortaleza que sejam objeto de transferências federativas das políticas culturais vinculadas ao Sistema Nacional de Cultura.\"\nIV - fica acrescido o § 4º, com a seguinte redação:\n\"§ 4º As atas das reuniões do CMPC serão submetidas ao Pleno para deliberação na sessão subsequente à anterior, devendo, após a aprovação, ser assinadas apenas pela Presidência e pela Secretaria-Geral.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O caput do art. 3º da Lei n.º 9.501, de 1º de outubro de 2009, passa a vigorar com a seguinte redação:\n\"Art. 3º O Conselho Municipal de Política Cultural compor-se-á de 60 (sessenta) membros titulares e seus respectivos suplentes, sendo sua composição paritária, assegurando a participação equilibrada entre representantes da sociedade civil e do poder público, garantida a igualdade de direitos e deveres entre todos os seus membros.\"\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O § 2º do art. 3º da Lei n.º 9.501, de 1º de outubro de 2009, passa a vigorar com a seguinte redação:\n\"§ 2º Nas faltas, nas ausências ou nos impedimentos do(a) Secretário(a) Municipal da Cultura, o(a) Secretário(a)-Executivo(a) o(a) substituirá, na qualidade de presidente.\"\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O § 3º do art. 3º da Lei n.º 9.501, de 1º de outubro de 2009, passa a vigorar com a seguinte redação:\n\"§ 3º O conselho elegerá, dentre seus membros, o(a) Secretário(a)-Geral e seu respectivo suplente, que substituirá o(a) Secretário(a)-Executivo(a) em suas faltas, ausências e impedimentos.\"\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O § 4º do art. 3º da Lei n.º 9.501, de 1º de outubro de 2009, passa a vigorar com a seguinte redação:\n\"§ 4º A perda do vínculo legal do representante designado por entidades nominadas na representação da sociedade civil na composição do CMPC implicará a extinção concomitante de seu mandato, ocasião em que o conselho solicitará nova designação para completar o período restante do mandato.\"\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Fica acrescido o § 5º ao art. 3º da Lei n.º 9.501, de 1º de outubro de 2009, com a seguinte redação:\n\"§ 5º Ouvido o Plenário, poderá ser concedida licença aos conselheiros ou aos seus suplentes, por prazo não superior a 2 (dois) meses, sem direito à renovação, ressalvados os casos de licença por motivo da própria saúde ou de membro da família, cujo período levará em consideração a necessidade e a gravidade da enfermidade.\"\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Ficam acrescidos os §§ 10 e 11 ao art. 3º da Lei n.º 9.501, de 1º de outubro de 2009, com as seguintes redações:\n\"§ 10. A perda do mandato dos membros do conselho ocorrerá nas seguintes hipóteses:\nI - renúncia expressa;\nII - incapacidade civil;\nIII - improbidade administrativa comprovada por meio de processo judicial com sentença transitada em julgado;\nIV - perda da condição de membro ou de associado das entidades a que se refere o § 4º deste artigo;\nV - faltas injustificadas ou sem pedido de licença a 2 (duas) reuniões ordinárias consecutivas ou 5 (cinco) intercaladas no decurso de 1 (um) ano;\nVI - condenação transitada em julgado e enquanto durarem seus efeitos, nas condições previstas na Lei federal n.º 7.716, de 5 de janeiro de 1989, e nas suas alterações, a qual define os crimes resultantes de preconceito de raça ou cor (Lei de Crimes Raciais), incluindo atos de homofobia e transfobia;\nVII - condenação transitada em julgado e enquanto durarem seus efeitos, nas condições previstas na Lei federal n.º 11.340, de 7 de agosto de 2006 (Lei Maria da Penha);\nVIII - em razão de exclusão, nos casos definidos no Regimento Interno;\nou\nIX - falecimento.\n§ 11. Na hipótese de perda do mandato, garantido o direito ao contraditório e à ampla defesa, os suplentes serão designados para cumprir o mandato pelo prazo remanescente.\"\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º O art. 4º da Lei n.º 9.501, de 1º de outubro de 2009, passa a vigorar com a seguinte redação:\n\"Art. 4º. ..........................................................................................................\n.......................................................................................................................\nI - o(a) Secretário(a) da Cultura de Fortaleza, que o preside;\nII - 4 (quatro) representantes da Secretaria da Cultura de Fortaleza, dentre os quais 1 (um) representará os equipamentos vinculados à Secretaria;\nIII - 1 (um) representante da Secretaria Municipal do Turismo de Fortaleza;\nIV - 1 (um) representante da Secretaria Municipal da Educação;\nV - 1 (um) representante da Secretaria Municipal da Juventude;\nVI - 1 (um) representante do Gabinete do Prefeito;\nVII - 1 (um) representante da Câmara Municipal de Fortaleza;\nVIII - 1 (um) representante da Universidade Estadual do Ceará - UECE;\nIX - 1 (um) representante da Universidade Federal do Ceará - UFC;\nX - 1 (um) representante do Instituto Federal de Educação, Ciência e Tecnologia do Ceará - IFCE;\nXI - 3 (três) representantes da Secretaria Municipal dos Direitos Humanos e Desenvolvimento Social - SDHDS -, sendo 1 (um) da Coordenadoria Especial de Políticas de Promoção da Igualdade Racial - Coppir - e 1 da Coordenadoria Especial da Diversidade Sexual - Codivs;\nXII - 1 (um) representante do Conselho Estadual de Política Cultural do Ceará;\nXIII - 2 (dois) representantes da Secretaria Municipal de Governo, sendo 1 (um) da Coordenadoria Especial de Apoio à Governança das Regionais;\nXIV - 1 (um) da Procuradoria-Geral do Município de Fortaleza - PGM;\nXV - 1 (um) da Secretaria do Planejamento, Orçamento e Gestão - Sepog;\nXVI - 1 (um) da Secretaria Municipal do Urbanismo e Meio Ambiente - Seuma;\nXVII - 1 (um) da Secretaria Municipal do Desenvolvimento Econômico - SDE;\nXVIII - 1 (um) da Secretaria Municipal das Finanças de Fortaleza;\nXIX - 1 (um) da Secretaria Municipal de Relações Comunitárias - SERC;\nXX - 1 (um) da Coordenadoria Especial da Primeira Infância - Cespi;\nXXI - 1 (um) da Fundação de Ciência, Tecnologia e Inovação de Fortaleza - Citinova;\nXXII - 1 (um) do Conselho Municipal de Preservação do Patrimônio Histórico-Cultural de Fortaleza - Comphic;\nXXIII - 1 (um) do Instituto do Patrimônio Histórico e Artístico Nacional - Iphan;\nXXIV - 1 (um) da Secretaria da Cultura do Estado do Ceará - Secultce.\n§ 1º Os representantes do poder público no Conselho Municipal de Política Cultural serão designados pelos seus respectivos órgãos ou entidades.\n§ 2º No caso de alteração na denominação dos órgãos e das entidades dos representantes do poder público, não haverá prejuízo para o exercício das funções do conselheiro.\n§ 3º Ocorrendo cisão ou fusão entre secretarias municipais, o assento será assumido pelo(s) órgão(s) responsável(eis) pela tutela da respectiva política pública.\"\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. O art. 5º da Lei n.º 9.501, de 1º de outubro de 2009, passa a vigorar com as seguintes alterações:\nI - o inciso III passa a vigorar com a seguinte redação:\nIII - 1 (um) representante dos Jogos e do Audiovisual;\nII - o inciso XI passa a vigorar com a seguinte redação:\nXI - 1 (um) representante do Conselho Municipal de Planejamento Participativo;\nIII - o inciso XII passa a vigorar com a seguinte redação:\nXII - 4 (quatro) representantes das regiões das Secretarias Executivas Regionais de Fortaleza, sendo que cada uma das vagas agrupará 3 (três) Regionais, nos termos do Regimento Interno;\nIV - o inciso XIII passa a vigorar com a seguinte redação:\nXIII - 1 (um) representante das organizações da sociedade civil qualificadas, no âmbito do Município de Fortaleza, como OS;\nV - o inciso XVIII passa a vigorar com a seguinte redação:\nXVIII - 1 (um) representante da Arte e da Cultura Digital;\nVI - ficam acrescidos os incisos XX a XXVI, com as seguintes redações:\nXX - 1 (um) representante da linguagem de Design;\nXXI - 1 (um) representante da linguagem de Performance;\nXXII - 1 (um) representante de áreas técnicas;\nXXIII - 1 (um) representante de artistas negros(as) e periféricos(as);\nXXIV - 1 (um) representante da linguagem de teatro de bonecos;\nXXV - 1 (um) representante da linguagem do hip-hop; e\nXXVI - 1 (um) representante dos contadores de história e dos mediadores de leitura.\nVII - o § 1º passa a vigorar com a seguinte redação:\n\"§ 1º Para os fins desta Lei, considerar-se-á apta a se candidatar às vagas dos incisos I a X e XVI a XXVI a pessoa física que possua comprovadamente atuação na seara cultural há, pelo menos, 1 (um) ano, no Município de Fortaleza, com atividades referentes ao respectivo segmento.\"\nVIII - o § 3º passa a vigorar com a seguinte redação:\n\"§ 3º O representante do inciso XIII será convidado e designado pela Secretaria da Cultura de Fortaleza dentre as organizações sociais com contrato de gestão vigente no Município de Fortaleza.\"\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. O art. 6º da Lei n.º 9.501, de 1º de outubro de 2009, passa a vigorar com a seguinte redação:\n\"Art. 6º Os representantes da sociedade civil serão escolhidos por meio de eleição direta, na forma do Regimento Interno, com exceção dos membros designados pelas entidades indicadas na composição do CMPC.\n§ 1º O disposto no presente artigo não se aplica à representação da Federação do Comércio do Estado do Ceará, da Ordem dos Advogados do Brasil - Secção Ceará, do Conselho Municipal de Planejamento Participativo e de outras entidades que, nos termos desta Lei, tenham assento por indicação direta, cujos conselheiros e respectivos suplentes serão designados pelas próprias instituições.\n§ 3º Em caso de vacância, não se contabilizará a vaga para a finalidade do art. 9º desta Lei, até que seja realizada nova eleição ou nova indicação, aplicando-se essa regra também aos representantes do poder público, aos quais será concedido prazo definido em regulamento para substituição.\n§ 4º Ao término do biênio do mandato dos conselheiros, o Chefe do Poder Executivo, ouvido o CMPC, poderá encaminhar à Câmara de Vereadores projeto de lei que altere a composição do conselho, de acordo com novas propostas de inclusão ou supressão de assentos dirigidas à Secretaria da Cultura de Fortaleza.\"\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. O § 2º do art. 13 da Lei n.º 9.501, de 1º de outubro de 2009, passa a vigorar com a seguinte redação:\n\"§ 2º O conselho poderá solicitar à Secretaria da Cultura de Fortaleza a contratação de consultores e especialistas para auxiliá-lo nas suas funções, conforme a legislação vigente aplicável às contratações públicas, bem como a cessão de servidores públicos de outros órgãos da Administração Pública municipal.\"\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. Esta Lei entra em vigor na data de sua publicação.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 23 DE JULHO DE 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.679, de 23 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-11678",
+   "short": "Lei 11678/2026",
+   "title": "Lei nº 11.678, de 23 de julho de 2026",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14467",
+   "first_law": "lei-2026-11678",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-07-23",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2026/14467/11678_plo_0125-25.pdf",
+     "sha256": "0b935cc0e4561d28dc126354a83a375d310396dc37e393eddaf5a6a70ad5f25d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.678, DE 23 DE JULHO DE 2026 Declara patrimônio histórico-cultural do Município de Fortaleza as barracas e a atividade dos barraqueiros da Praia do Futuro.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam declaradas como patrimônio histórico-cultural do Município de Fortaleza as barracas e a atividade dos barraqueiros da Praia do Futuro.\nParágrafo único. Compreendem-se como patrimônio cultural os bens de natureza material e imaterial, tomados individualmente ou em conjunto, portadores de referência à identidade, à ação e à memória dos diferentes grupos formadores da sociedade brasileira, em conformidade com o art. 216 da Constituição federal.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo municipal ficará autorizado a efetuar o registro do bem de que trata esta Lei, conforme o disciplinado pela Lei n.º 9.347, de 11 de março de 2008, a fim de que o órgão competente possa garantir-lhe o título de patrimônio histórico-cultural do Município de Fortaleza, assegurando-lhe as garantias legais.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O reconhecimento como patrimônio histórico-cultural previsto no art. 1º desta Lei considera a relevância cultural, social e econômica das barracas de praia da Praia do Futuro para a promoção da cultura e da culinária cearense, bem como para a geração de empregos e o fortalecimento do turismo e da economia do Município.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O poder público, em parceria com a comunidade local, deverá adotar medidas para preservação, valorização e salvaguarda do patrimônio histórico-cultural reconhecido nos termos do art. 1º desta Lei, incluídas:\nI - a sustentabilidade ambiental e a conscientização dos barraqueiros e dos frequentadores das barracas de praia com relação à importância da preservação do meio ambiente;\nII - a capacitação e a qualificação dos barraqueiros;\nIII - a garantia de infraestrutura e de condições adequadas ao funcionamento sustentável das barracas de praia.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Fica assegurada a participação ativa da comunidade local, dos barraqueiros e dos demais interessados na formulação de políticas públicas voltadas à preservação do patrimônio cultural reconhecido nos termos do art. 1º desta Lei.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 23 DE JULHO DE 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.678, de 23 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-11677",
+   "short": "Lei 11677/2026",
+   "title": "Lei nº 11.677, de 21 de julho de 2026",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14463",
+   "first_law": "lei-2026-11677",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-07-21",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2026/14463/11677_plo_0317-25.pdf",
+     "sha256": "c1d5aa1e674014222586f91d0715635fa9504147e6996620c136fb971ec6a7bf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.677, DE 21 DE JULHO DE 2026 Institui a Campanha Não Esqueça! Olhe de Novo: Criança no Carro! no âmbito do Município de Fortaleza e dá outras providências.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A referida Lei dispõe sobre instituir a Campanha Não Esqueça! Olhe de Novo: Criança no Carro! no âmbito do Município de Fortaleza.\nParágrafo único. A campanha mencionada no caput será promovida anualmente durante o mês de outubro, em referência às comemorações do Mês da Criança.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Campanha Não Esqueça! Olhe de Novo: Criança no Carro! terá como principal objetivo conscientizar a sociedade sobre os riscos e as sérias consequências de esquecer crianças no interior de veículos automotores, promovendo, assim, a vasta e irrestrita disseminação de informações acerca dos perigos que tal incidente acarreta.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As atividades da campanha a que se refere o art. 1º incluirão, entre outras iniciativas:\nI - distribuição de materiais informativos sobre os riscos e as formas de prevenção sobre o esquecimento de crianças em veículos;\nII - promoção de palestras informativas voltadas a pais, responsáveis, educadores e motoristas, com o intuito de orientá-los sobre a segurança infantil no trânsito;\nIII - divulgação e realização de anúncios, campanhas de conscientização e ações educativas nos meios de comunicação e nas redes sociais, além de ações informativas por meio de palestras, panfletos e outros meios, com o objetivo de orientar amplamente a população;\nIV - promoção de atividades educativas em escolas, praças e espaços públicos, com ênfase na adoção de práticas preventivas e no reforço de hábitos de verificação antes de deixar o veículo.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A Campanha Não Esqueça! Olhe de Novo: Criança no Carro! deverá destacar a importância de:\nI - verificar o interior do veículo ao sair, especialmente o banco traseiro, e redobrar a atenção quando houver crianças a bordo;\nII - estimular o uso de lembretes visuais e sonoros como forma de prevenir o esquecimento de crianças, promovendo práticas seguras no transporte de menores.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º VETADO.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Para os efeitos desta Lei, a campanha mencionada poderá ser acompanhada da atuação conjunta de diversos equipamentos públicos, com o objetivo de ampliar o alcance das ações informativas, preventivas e de apoio, voltadas ao fortalecimento da proteção integral da criança.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º A instituição, conforme previsto nesta Lei, poderá ser articulada com outras ações e programas desenvolvidos nas esferas municipal, estadual e federal para sua plena implementação.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º A instituição da campanha em questão possibilitará ao Município a celebração de instrumentos jurídicos de cooperação, com entidades públicas ou privadas, com o escopo de fortalecer e efetivar políticas públicas que versem sobre a matéria desta Lei.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Para contribuir com a boa implementação desta Lei, sugere-se que o Poder Executivo municipal defina, sempre que necessário, as regras e as orientações complementares.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Esta Lei entra em vigor na data de sua publicação.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 21 DE JULHO DE 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.677, de 21 de julho de 2026; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-11676",
+   "short": "Lei 11676/2026",
+   "title": "Lei nº 11.676, de 21 de julho de 2026",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14466",
+   "first_law": "lei-2026-11676",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-07-21",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2026/14466/11676_plo_0026-25.pdf",
+     "sha256": "ebd822cdf46026c9e3ab561854d4b3d717760952b9a89b6415ba8d3182133634",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.676, DE 21 DE JULHO DE 2026 Dispõe sobre a instituição da Campanha Abril Verde no Município de Fortaleza, visando à conscientização sobre a doença de Parkinson, e dá outras providências.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída, no âmbito do Município de Fortaleza, a Campanha Abril Verde, a ser realizada anualmente no mês de abril, com o objetivo de promover a conscientização, a prevenção e a informação sobre a doença de Parkinson.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Durante o período da Campanha, poderão ser realizadas ações e atividades como:\nI - palestras e debates sobre a doença de Parkinson;\nII - distribuição de materiais informativos sobre a doença e o seu tratamento;\nIII - incentivo à capacitação de profissionais da saúde sobre o tema;\nIV - campanhas publicitárias nos meios de comunicação para disseminação de informações;\nV - iluminação de prédios públicos com a cor verde, como forma simbólica de adesão à campanha.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A Campanha Abril Verde poderá ser promovida em parceria com:\nI - órgãos públicos municipais;\nII - instituições de saúde e organizações não governamentais;\nIII - associações representativas de pacientes com doença de Parkinson;\nIV - demais entidades interessadas.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas, se necessário.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 21 DE JULHO DE 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.676, de 21 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-11675",
+   "short": "Lei 11675/2026",
+   "title": "Lei nº 11.675, de 21 de julho de 2026",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14465",
+   "first_law": "lei-2026-11675",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-07-21",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2026/14465/11675_plo_0074-25.pdf",
+     "sha256": "073d0c18ca11942f5bfeaf1d21595daa557aeb926e1efcfde4141a8bafd2a6fa",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.675, DE 21 DE JULHO DE 2026 Institui o cordão AVC Estrela como instrumento de facilitação da identificação e apoio para pessoas acometidas por acidente vascular cerebral (AVC) em locais públicos e privados, no Município de Fortaleza, e dá outras providências.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o cordão AVC Estrela como instrumento de facilitação da identificação e apoio para pessoas acometidas por acidente vascular cerebral (AVC) em locais públicos ou privados, no âmbito do Município de Fortaleza.\nParágrafo único. O cordão AVC Estrela é um cordão estreito feito de material flexível, na cor azul, com detalhes visuais padronizados, como estrelas ou símbolos representativos, podendo ser acompanhado por um crachá contendo informações adicionais.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A utilização do cordão AVC Estrela tem como objetivos:\nI - sinalizar, de forma discreta, aos colaboradores de estabelecimentos públicos e privados as possíveis limitações motoras, auditivas ou visuais decorrentes de sequelas do AVC;\nII - reduzir situações de constrangimento relacionadas à condição do portador, considerando a variação e a intermitência das sequelas do AVC;\nIII - assegurar atendimento prioritário nos estabelecimentos;\nIV - facilitar a solicitação de auxílio para locomoção, sempre que necessário;\nV - garantir atenção especial em procedimentos de segurança dentro dos estabelecimentos;\nVI - contribuir para a recuperação da autoestima, da dignidade e da autonomia da pessoa acometida.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O uso do cordão AVC Estrela é voluntário e destinado exclusivamente a pessoas diagnosticadas com AVC, mediante apresentação de documentação médica comprobatória.\nParágrafo único. O uso do cordão AVC Estrela não substitui ou restringe direitos já assegurados aos portadores de AVC, sendo um recurso adicional de identificação para as finalidades descritas no art. 2º.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º É dever dos estabelecimentos públicos e privados capacitar seus colaboradores, diretos e terceirizados, para reconhecerem o uso do cordão AVC Estrela e garantirem o atendimento adequado, conforme previsto nesta Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º VETADO.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 21 DE JULHO DE 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.675, de 21 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-11674",
+   "short": "Lei 11674/2026",
+   "title": "Lei nº 11.674, de 16 de julho de 2026",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14464",
+   "first_law": "lei-2026-11674",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-07-16",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2026/14464/11674_plo_0376-25.pdf",
+     "sha256": "bfee0f7f5151557e1fe2aec080ce157132ceb8fe7f761d4c9c6ad0ff3525f62d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.674, DE 16 DE JULHO DE 2026 Autoriza o Chefe do Poder Executivo a desafetar e a conceder o uso de imóvel público municipal, em favor da Mitra Arquidiocesana de Fortaleza.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica desafetado do patrimônio público municipal, por interesse público, de seu destino originário como Área Verde, bem de uso comum do povo, passando a Área Institucional, um imóvel público cadastrado da Secretaria Municipal do Planejamento, Orçamento e Gestão (Sepog), sob o n.º 305_I, pertencente à circunscrição da SER I, e com número de tombamento 9000000305, localizado na Rua Pedro Sampaio, n.º 250, Bairro Jardim Guanabara, em Fortaleza-CE, com a seguinte descrição:\nI - descrição da área de praça a ser desafetada e concedida: terreno de formato regular, situado na Rua Pedro Sampaio, n.º 250, Bairro Jardim Guanabara, em Fortaleza-CE, totalizando uma área de 611,00m² e um perímetro de 99,00m, com os seguintes limites e dimensões: ao norte, por onde mede 26,00m em um segmento de reta, com início no vértice P6 (X: 545285.5841; Y: 9588289.8666), com ângulo interno de 90°0'0\" e término no vértice P5, no sentido noroeste-sudeste, e limita-se com a área de praça remanescente; a leste, por onde mede 23,50m em um segmento de reta, com início no vértice P5 (X: 545310.6034; Y: 9588282.7088), com ângulo interno de 90°0'0\" e término no vértice P4, no sentido nordeste-sudoeste, e limita-se com a área de praça remanescente; ao sul, por onde mede 26,00m em um segmento de reta, com início no vértice P4 (X: 545304.1103; Y: 9588260.1236), com ângulo interno de 90°0'0\" e término no vértice P7, no sentido sudeste-noroeste, e limita-se com a Rua Pedro Sampaio; a oeste, por onde mede 23,50m em um segmento de reta, com início no vértice P7 (X: 545279.1225; Y: 9588267.3074), com ângulo interno de 90°0'0\" e término no vértice P6, no sentido sudoeste-nordeste, e limita-se com a área de praça remanescente;\nII - descrição da área de praça remanescente: terreno de formato regular, situado no cruzamento entre a Rua Professora Maria Clara e a Rua Padre Teodoro, Bairro Jardim Guanabara, em Fortaleza-CE, totalizando uma área de 13.909,00m² e um perímetro de 619,00m, com os seguintes limites e dimensões: ao norte, por onde mede 220,00m em um segmento de reta, com início no vértice P1 (X: 545204.1823;\nY: 9588357.5253), com ângulo interno de 90°0'0\" e término no vértice P2, no sentido noroeste-sudeste, e limita-se com a Rua Professora Maria Clara; a leste, por onde mede 66,00m em um segmento de reta, com início no vértice P2 (X: 545415.6181; Y:\n9588296.7395), com ângulo interno de 90°0'0\" e término no vértice P3, no sentido nordeste-sudoeste, e limita-se com a Rua Padre Teodoro; ao sul, por onde mede 267,00m em cinco segmentos de reta: o primeiro medindo 97,05m, com início no vértice P3 (X: 545397.3823; Y: 9588233.3087), com ângulo interno de 90°0'0\" e término no vértice P4, no sentido sudeste-noroeste, e limita-se com a Rua Pedro Sampaio; o segundo medindo 23,50m, com início no vértice P4 (X: 545304.1103; Y:\n9588260.1236), com ângulo interno de 90°0'0\" e término no vértice P5, no sentido sudoeste-nordeste, e limita-se com a área de praça a ser desafetada e concedida; o terceiro medindo 26,00m, com início no vértice P5 (X: 545310.6034; Y:\n9588282.7088), com ângulo interno de 270°0'0\" e término no vértice P6, no sentido sudeste-noroeste, e limita-se com a área de praça a ser desafetada e concedida; o quarto medindo 23,50m, com início no vértice P6 (X: 545285.5841; Y: 9588289.8666), com ângulo interno de 270°0'0\" e término no vértice P7, no sentido nordeste-sudoeste, e limita-se com a área de praça a ser desafetada e concedida; o quinto medindo 96,95m, com início no vértice P7 (X: 545279.1225; Y: 9588267.3074), com ângulo interno de 90°0'0\" e término no vértice P8, no sentido sudeste-noroeste, e limita-se com a Rua Pedro Sampaio; a oeste, por onde mede 66,00m em um segmento de reta, com início no vértice P8 (X: 545185.9466; Y: 9588294.0946), com ângulo interno de 90°0'0\" e término no vértice P1, no sentido sudoeste-nordeste, e limita-se com a Rua George Cerqueira.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica o Chefe do Poder Executivo municipal autorizado a conceder o uso das áreas especificadas no art. 1º, inciso I, desta Lei, mediante celebração de contrato de concessão de uso à Mitra Arquidiocesana de Fortaleza - Paróquia São Pedro e São Paulo -, entidade sem fins lucrativos, inscrita no CNPJ sob o n.º 07.210.925/0011-88, filial, localizada na Rua Padre Teodoro, n.º 996, Bairro Jardim Guanabara, em Fortaleza-CE.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A concessão de uso das áreas referidas no art. 1º, inciso I, desta Lei destina-se à utilização pela Paróquia São Pedro e São Paulo para a continuidade do desenvolvimento de atividades religiosas, pastorais e assistenciais voltadas à comunidade local a serem realizadas.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A concessão de uso autorizada por esta Lei será outorgada pelo prazo de 10 (dez) anos, contados da data de assinatura do instrumento da respectiva outorga, renovável por iguais períodos consecutivos, desde que permaneçam os objetivos mencionados no art. 3º desta Lei, bem como a conveniência e o interesse públicos.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta concessão de uso tornar-se-á nula, independentemente de ato especial, em juízo ou fora dele, e sem direito da instituição concessionária a qualquer indenização ou retenção do imóvel, inclusive de edificações e benfeitorias realizadas, revertendo o bem ao patrimônio do Município de Fortaleza se ao empreendimento, no todo ou em parte, vier a ser dada finalidade diversa da prevista no art. 3º desta Lei.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Resolver-se-á a concessão de uso quando ocorrer uma das seguintes hipóteses:\nI - nos casos de desvio de finalidade;\nII - por transferência ou concessão a terceiros, a título gratuito ou oneroso;\nIII - quando ocorrer inadimplência de cláusula prevista no termo de concessão;\nIV - por expiração do prazo de vigência do instrumento da concessão;\nV - nos demais casos previstos em lei.\nParágrafo único. Ocorrida qualquer das hipóteses previstas no caput do presente artigo, a Administração Pública municipal notificará a interessada, dando-lhe um prazo de 30 (trinta) dias para desocupar o imóvel, independente de notificação judicial, sem direito de a instituição concessionária pleitear indenização ou retenção, devendo reverter em benefício do Município de Fortaleza todas as benfeitorias realizadas no imóvel concedido.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Ocorrendo a descontinuidade de uso, independentemente do motivo, não poderá ser cobrada do Município de Fortaleza nenhuma indenização pelas benfeitorias realizadas em consequência da concessão autorizada, nos termos desta Lei, não interessando quem as tenha feito ou financiado, se por dotação pública ou em parceria ou convênio com a iniciativa privada ou com moradores, sendo vedada ainda a retenção das benfeitorias existentes.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º É vedado o fracionamento do imóvel dado em concessão de uso sem prévia e expressa autorização do concedente.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 16 DE JULHO DE 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.674, de 16 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-11672",
+   "short": "Lei 11672/2026",
+   "title": "Lei nº 11.672, de 10 de julho de 2026",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14454",
+   "first_law": "lei-2026-11672",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-07-10",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2026/14454/11672_plo_0358-26.pdf",
+     "sha256": "fcc1a6185ae962c44951a7580764692fe8ac02e49d4b41a18c7edd7102926c1b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.672, DE 10 DE JULHO DE 2026 Prorroga, até 24 de junho de 2027, a vigência do Plano Municipal de Educação, instituído por meio da Lei n.º 10.371, de 24 de junho de 2015.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica prorrogada, até 24 de junho de 2027, a vigência do Plano Municipal de Educação de Fortaleza, instituído pela Lei n.º 10.371, de 24 de junho de 2015.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 10 DE JULHO DE 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.672, de 10 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-11671",
+   "short": "Lei 11671/2026",
+   "title": "Lei nº 11.671, de 10 de julho de 2026",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14452",
+   "first_law": "lei-2026-11671",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-07-11",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2026/14452/11671_plo_0357-26.pdf",
+     "sha256": "2c0b8b24fc4b2c48fd59eeabc45691eadfdb48b08d232c0f6211b9e5a50ed7ec",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.671, DE 10 DE JULHO DE 2026 Institui a Política Municipal de Promoção da Vida, Prevenção do Suicídio e da Autolesão, cria o Comitê Intersetorial de Prevenção do Suicídio e da Autolesão - CIPSA - e o Fórum Permanente de Cidadania Ativa e dá outras providências.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DA POLÍTICA MUNICIPAL E DAS SUAS DIRETRIZES\nArt. 1º Esta Lei institui a Política Municipal de Promoção da Vida, Prevenção do Suicídio e da Autolesão da cidade de Fortaleza, em consonância com a Lei federal n.º 13.819, de 26 de abril de 2019, que estabelece a Política Nacional de Prevenção da Automutilação e do Suicídio, com as diretrizes do Sistema Único de Saúde (SUS), com o Sistema Único de Assistência Social (SUAS) e com as orientações e os estudos da Organização Mundial da Saúde (OMS).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica instituída a Política Municipal de Promoção da Vida, Prevenção do Suicídio e da Autolesão da cidade de Fortaleza, como estratégia permanente do poder público para a prevenção desses eventos e para o tratamento das condicionantes a eles associadas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º São objetivos da Política Municipal de Promoção da Vida, Prevenção do Suicídio e da Autolesão:\nI - promover a saúde mental;\nII - prevenir a violência autoprovocada;\nIII - controlar os fatores determinantes e condicionantes da saúde mental;\nIV - garantir o acesso à atenção psicossocial das pessoas em sofrimento psíquico agudo ou crônico, especialmente daquelas com histórico de ideação suicida, automutilações e tentativa de suicídio;\nV - abordar adequadamente os familiares e as pessoas próximas das vítimas de suicídio e garantir-lhes assistência psicossocial;\nVI - informar e sensibilizar a sociedade sobre a importância e a relevância das lesões autoprovocadas como problemas de saúde pública passíveis de prevenção;\nVII - promover a articulação intersetorial para a prevenção do suicídio, envolvendo entidades de saúde, educação, comunicação, imprensa, polícia, entre outras;\nVIII - promover a notificação de eventos e o desenvolvimento e o aprimoramento de métodos de coleta e análise de dados sobre automutilações, tentativas de suicídio e suicídios consumados, envolvendo o Município e os estabelecimentos de saúde e de medicina legal, para subsidiar a formulação de políticas e as tomadas de decisão;\nIX - promover a educação permanente de gestores e de profissionais de saúde e áreas afins em todos os níveis de atenção quanto ao sofrimento psíquico e às lesões autoprovocadas;\nX - promover a identificação precoce de grupos em situação de maior vulnerabilidade psicossocial, garantindo-lhes atenção prioritária e fluxos assistenciais específicos;\nXI - estimular a criação de redes de apoio comunitário e territorial para a promoção da saúde mental e a prevenção do isolamento social;\nXII - garantir a transparência e a publicidade de dados epidemiológicos anonimizados, respeitando o sigilo das informações pessoais, para subsidiar o controle social e a pesquisa científica.\nA Política Nacional de Prevenção da Automutilação e do Suicídio, em seus aspectos gerais, norteará a Política Municipal de Promoção da Vida, Prevenção do Suicídio e da Autolesão.\nA Política Municipal de Promoção da Vida, Prevenção do Suicídio e da Autolesão da cidade de Fortaleza deverá assegurar, no curso das políticas e das ações previstas, recortes específicos direcionados à prevenção do suicídio dos integrantes das carreiras policiais previstas no § 3º do art. 27 da Constituição federal e dos órgãos referidos no inciso IV do caput do art. 51, e no inciso XIII do caput do art.\n9º da Lei n.º 13.675, de 11 de junho de 2018, n.º 14.531, de 2023.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A Política Municipal tem como princípio fundamental a valorização incondicional da vida humana e o fortalecimento da saúde mental como direito essencial, orientando-se pelos seguintes eixos:\nI - Promoção da Vida e do Bem-Estar: atuar proativamente no desenvolvimento de fatores de proteção e no aumento da resiliência psicossocial da população, combatendo o estigma e promovendo o desenvolvimento de habilidades socioemocionais;\nII - Cuidado Integral e Articulação da Rede de Atenção à Saúde (RAS): garantir o acesso rápido, humanizado e intersetorial ao cuidado, com foco na capacitação da porta de entrada e na eliminação da fragmentação do atendimento;\nIII - Vigilância, Dados e Mapeamento de Risco: assegurar a notificação compulsória, a análise epidemiológica e o mapeamento de risco para subsidiar a oferta ativa de cuidado e proteção aos indivíduos e às comunidades vulneráveis;\nIV - Posvenção e Suporte: garantir o acolhimento e o suporte psicossocial às famílias, aos amigos e aos profissionais impactados por um suicídio consumado.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A implementação da Política Municipal será realizada de forma intersetorial e continuada pela Administração Pública municipal, com a participação da sociedade civil e de instituições privadas, e em consonância com a Política Nacional de Prevenção da Automutilação e do Suicídio.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º A Política Municipal de Promoção da Vida, Prevenção do Suicídio e da Autolesão da cidade de Fortaleza será planejada e efetivada através do(s):\nI - Comitê Intersetorial de Prevenção do Suicídio e da Autolesão;\nII - Fórum Permanente de Cidadania Ativa;\nIII - órgãos executores.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O poder público poderá celebrar parcerias com empresas provedoras de conteúdo digital, mecanismos de pesquisa da internet, gerenciadores de mídias sociais, entre outros, para a divulgação dos serviços de atendimento a pessoas em sofrimento psíquico.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "## CAPÍTULO II DA GESTÃO COLABORATIVA\n## Seção I Do Comitê Intersetorial de Prevenção do Suicídio e da Autolesão\nArt. 8º Fica instituído o Comitê Intersetorial de Prevenção do Suicídio e da Autolesão (CIPSA), órgão de governança de caráter consultivo, propositivo, deliberativo e de coordenação intersetorial.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º O Comitê Intersetorial de Prevenção do Suicídio e da Autolesão (CIPSA) será coordenado pela Vice-Prefeita do Município de Fortaleza ou por servidor público municipal por ela designado e terá sua Secretaria Executiva vinculada ao Gabinete da Vice-Prefeita.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Compete ao Comitê Intersetorial de Prevenção do Suicídio e da Autolesão (CIPSA):\nI - articular, planejar e propor estratégias de implementação da Política Municipal, promovendo a cooperação e a sinergia entre órgãos, entidades municipais e estaduais e organizações da sociedade civil;\nII - monitorar e avaliar a implementação e o cumprimento das atribuições dos órgãos executores;\nIII - aprovar o Plano de Trabalho Anual da Política e elaborar o Relatório Anual de Gestão;\nIV - propor, revisar e ajustar as ações, as estratégias intersetoriais, os fluxos e os protocolos de atendimento;\nV - assegurar o acompanhamento e a revisão do Plano Municipal de Prevenção ao Suicídio e às Autolesões, das metas e dos indicadores municipais;\nVI - fomentar a tomada de decisão conjunta e pactuada entre os setores;\nVII - aprovar e acompanhar o cronograma de trabalho e o Plano de Comunicação e Mobilização Social;\nVIII - emitir notas técnicas e recomendações aos órgãos e às entidades municipais;\nIX - promover a interação com comitês de outras esferas de governo;\nX - deliberar sobre a criação de câmaras técnicas ou grupos de trabalho;\nXI - propor ao Chefe do Poder Executivo alterações legislativas visando fortalecer e aprimorar a Política Municipal de Promoção da Vida, Prevenção do Suicídio e da Autolesão da cidade de Fortaleza;\nXII - sugerir ou realizar seminários sobre a temática envolvendo as Secretarias de Saúde, Educação, Desenvolvimento Social, entre outras, e o público geral.\nParágrafo único. O Relatório Anual de Gestão elaborado pelo Comitê Intersetorial de Prevenção do Suicídio e da Autolesão (CIPSA) será disponibilizado em meio eletrônico de acesso público e encaminhado à Câmara Municipal de Fortaleza até o dia 31 de março do exercício subsequente ao de sua elaboração.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. O Comitê Intersetorial de Prevenção do Suicídio e da Autolesão (CIPSA) será composto pelos seguintes órgãos, com direito a voto:\nI - Gabinete da Vice-Prefeita;\nII - Secretaria Municipal da Saúde (SMS);\nIII - Secretaria Municipal da Educação (SME);\nIV - Secretaria dos Direitos Humanos e Desenvolvimento Social (SDHDS);\nV - Secretaria Municipal de Governo (Segov).\nA Coordenadoria-Geral do Comitê Intersetorial de Prevenção do Suicídio e da Autolesão (CIPSA) será exercida pela Vice-Prefeita do Município.\nO Secretário-Executivo de cada um dos órgãos citados será o membro representante e indicará um suplente para compor o Comitê Intersetorial de Prevenção do Suicídio e da Autolesão (CIPSA).\nOs membros serão designados por portaria da Coordenadoria-Geral do Comitê Intersetorial de Prevenção do Suicídio e da Autolesão (CIPSA), no prazo de até 15 (quinze) dias após a publicação desta Lei.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Serão convidados a participar do Comitê Intersetorial de Prevenção do Suicídio e da Autolesão (CIPSA), na qualidade de membros consultivos permanentes e sem direito a voto, representantes das instituições e das entidades listadas no Anexo Único desta Lei, visando garantir a diversidade de perspectivas, a expertise técnica e o engajamento comunitário.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. O Comitê Intersetorial de Prevenção do Suicídio e da Autolesão (CIPSA) reunir-se-á, ordinariamente, bimestralmente e, extraordinariamente, por convocação de sua Coordenadora ou por solicitação da maioria absoluta de seus membros.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "## Seção II Do Fórum Permanente de Cidadania Ativa\nArt. 14. Fica instituído o Fórum Permanente de Cidadania Ativa, como espaço consultivo, de mobilização social e de debate permanente para a promoção da vida e a conscientização e a articulação de esforços na prevenção do suicídio e da autolesão no Município de Fortaleza.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. Os objetivos estratégicos do Fórum Permanente de Cidadania Ativa são:\nI - promover a conscientização pública sobre a prevenção do suicídio e da autolesão, combatendo o estigma e o tabu associados ao tema;\nII - fomentar a participação social na formulação, no monitoramento e na avaliação das ações do Plano Municipal;\nIII - divulgar informações técnicas e científicas de qualidade, capacitando a comunidade e os profissionais da rede de apoio (escolas, igrejas, imprensa etc.);\nIV - reunir, sistematizar e difundir boas práticas e experiências exitosas em prevenção do suicídio e posvenção (apoio a enlutados);\nV - apresentar sugestões e recomendações ao Comitê Intersetorial e à gestão municipal para o aprimoramento contínuo das políticas públicas.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. A coordenação dos trabalhos do Fórum será exercida pelo órgão ou pelo membro designado pelo Comitê Intersetorial de Prevenção do Suicídio e da Autolesão (CIPSA), garantindo a ligação direta entre o debate social e a gestão municipal.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. Serão convidados a participar do Fórum Permanente de Cidadania Ativa atores sociais e institucionais que possam garantir a diversidade de perspectivas, a expertise técnica e o engajamento comunitário.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18. O funcionamento deve ser definido em regulamento interno elaborado pelo Comitê Intersetorial de Prevenção do Suicídio e da Autolesão (CIPSA), que detalhará a periodicidade das reuniões, a forma de convocação e todas as regras para o funcionamento e as participações no Fórum Permanente de Cidadania Ativa.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "## Seção III Das Atribuições dos Órgãos Executores\nArt. 19. A execução das ações e das metas da Política Municipal ficará sob a responsabilidade dos seguintes órgãos executores, em conformidade com os eixos e as diretrizes estabelecidas nesta Lei:\nI - Secretaria Municipal da Saúde (SMS);\nII - Secretaria Municipal da Educação (SME);\nIII - Secretaria Municipal dos Direitos Humanos e Desenvolvimento Social (SDHDS).\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "Art. 20. Compete à Secretaria Municipal da Saúde (SMS) a coordenação executiva das seguintes atribuições estratégicas, dentre outras:\nI - monitorar a execução do Plano Municipal de Prevenção ao Suicídio e à Autolesão, adotando as medidas necessárias na sua seara para o cumprimento das metas definidas;\nII - coordenar e executar as ações relacionadas ao cuidado integral e à articulação da RAS, garantindo o acesso, a qualidade e a integração do atendimento;\nIII - criar mecanismo de identificação e acompanhamento da pessoa com ideação suicida ou tentativa anterior, de forma a garantir atendimento prioritário e contínuo, inclusive dos casos encaminhados por outras secretarias, como a Secretaria da Educação (SME) e a Secretaria Municipal dos Direitos Humanos e Desenvolvimento Social (SDHDS);\nIV - coordenar e executar as ações relacionadas à vigilância, aos dados e ao mapeamento de risco, garantindo o fluxo de notificação, a análise epidemiológica e o monitoramento da posvenção;\nV - garantir a capacitação continuada dos profissionais de Atenção Primária à Saúde, Centro de Atenção Psicossocial (CAPS) e Urgência e Emergência para manejo de crise e detecção de risco;\nVI - assegurar o fluxo de posvenção, oferecendo acompanhamento psicológico aos enlutados por suicídio em articulação com a Rede de Atenção Básica.\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "Art. 21. Compete à Secretaria Municipal da Educação (SME) atuar nas ações relacionadas à prevenção primária e à identificação de risco em crianças, jovens e adultos, ficando responsável pelas seguintes atribuições estratégicas:\nI - monitorar a execução do Plano Municipal de Prevenção ao Suicídio e à Autolesão, adotando as medidas necessárias na sua seara para o cumprimento das metas definidas;\nII - coordenar ações de promoção da saúde mental, da educação e do combate ao estigma, no ambiente escolar;\nIII - implementar projetos de promoção das habilidades socioemocionais e de saúde mental nas unidades escolares;\nIV - garantir a capacitação de professores e gestores escolares para identificação de sinais de risco e acolhimento inicial;\nV - criar e divulgar um fluxo de encaminhamentos seguros e sigilosos de alunos e profissionais em sinais de riscos para atendimento prioritário e contínuo pela Rede de Atenção à Saúde (RAS);\nVI - propor fluxos, normas e diretrizes para o registro de notificações compulsórias sobre suicídio, tentativas e autolesão provenientes das instituições de ensino públicas e privadas para serem encaminhadas ao Conselho Tutelar;\nVII - divulgar amplamente as ações de prevenção do suicídio nas instituições da rede municipal de ensino, de maneira a disseminar informações que possibilitem a compreensão da ocorrência desses fenômenos para além dos fatores de ordem individual;\nVIII - elaborar, implementar e divulgar protocolos de prevenção, intervenção e posvenção destinados às unidades escolares da rede municipal de ensino, contemplando procedimentos de acolhimento, encaminhamento, acompanhamento e suporte psicossocial de estudantes, familiares e profissionais da educação diante de situações de autolesão, tentativa de suicídio ou suicídio consumado.\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "Art. 22. Compete à Secretaria Municipal dos Direitos Humanos e Desenvolvimento Social (SDHDS) atuar na intersecção entre o sofrimento psíquico e a vulnerabilidade social, ficando responsável pelas seguintes atribuições estratégicas:\nI - monitorar a execução do Plano Municipal de Prevenção ao Suicídio e Autolesão, adotando as medidas necessárias na sua seara para o cumprimento das metas definidas;\nII - propor ações de fortalecimento do sistema de garantia de direitos da pessoa humana, estimulando os setores governamentais da gestão municipal e as organizações da sociedade civil (OSCs) que atuam nas áreas da assistência social, dos direitos humanos e da pessoa idosa, sobre os determinantes sociais relacionados com o fenômeno do suicídio e da autolesão;\nIII - apoiar a mobilização da rede de ofertas socioassistenciais governamentais e não governamentais das três esferas de governo para a prevenção do suicídio e da autolesão;\nIV - divulgar os conteúdos de formação e capacitação integrados à Política Nacional de Educação Permanente do Sistema Único de Assistência Social acerca da temática da prevenção do suicídio e da autolesão;\nV - promover ações para a prevenção do suicídio e da autolesão, no âmbito de suas atribuições, que envolvam políticas públicas relacionadas com a prevenção do uso de álcool e outras drogas;\nVI - divulgar amplamente as ações de prevenção do suicídio e da autolesão, de maneira a disseminar informações que possibilitem a compreensão da ocorrência desses fenômenos para além dos fatores de ordem individual;\nVII - garantir a identificação ativa das vulnerabilidades, dos riscos sociais e das várias situações de violência: abuso, negligência, racismo e homofobia, que potencializam o risco, para encaminhamento ao RAS;\nVIII - propor fluxos, normas e diretrizes para serem implantados na rede socioassistencial: CRAS, CREAS, Casa da Igualdade Racial e Centro de Referência Janaína Dutra, para registro de notificações compulsórias sobre suicídio, tentativas e autolesão para serem encaminhados à Rede de Atenção à Saúde (RAS);\nIX - articular-se com o Conselho Tutelar para a proteção de crianças e adolescentes com risco de autolesão ou em crise e ideação suicida;\nX - criar e divulgar um fluxo de encaminhamentos seguros e sigilosos de pessoas em sinais de riscos, para atendimento na Rede de Atenção à Saúde (RAS).\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "Art. 23. Compete à Assessoria de Comunicação (Ascom) do Gabinete do Prefeito a execução das seguintes ações de comunicação e de combate ao estigma:\nI - desenvolver e veicular campanhas permanentes de conscientização sobre a busca por ajuda, focadas na promoção da vida e no combate ao estigma;\nII - elaborar e divulgar diretrizes de comunicação para a imprensa local sobre a cobertura de casos, seguindo as recomendações da Organização Mundial da Saúde (OMS) para evitar o efeito de contágio.\n"
+      },
+      "art-0024": {
+       "label": "Art. 24",
+       "kind": "article",
+       "text": "Art. 24. O poder público manterá serviço telefônico para recebimento de ligações destinado ao atendimento gratuito e sigiloso de pessoas em sofrimento psíquico.\nDeverão ser adotadas outras formas de comunicação, além da prevista no caput deste artigo, que facilitem o contato, observados os meios mais utilizados pela população.\nOs atendentes do serviço previsto no caput deste artigo deverão ter qualificação adequada, na forma de regulamento.\nO serviço previsto no caput deste artigo deverá ter ampla divulgação em estabelecimentos com alto fluxo de pessoas, assim como por meio de campanhas publicitárias.\n"
+      },
+      "art-0025": {
+       "label": "Art. 25",
+       "kind": "article",
+       "text": "## CAPÍTULO III DA NOTIFICAÇÃO COMPULSÓRIA\nArt. 25. A notificação compulsória de suspeita ou confirmação de violência autoprovocada, nos termos da Lei federal n.º 13.819, de 26 de abril de 2019, que estabelece a Política Nacional de Prevenção da Automutilação e do Suicídio, é obrigatória para:\nI - médicos e outros profissionais de saúde;\nII - estabelecimentos de saúde públicos e privados às autoridades sanitárias;\nIII - responsáveis por instituições de ensino públicas e privadas.\nPara os efeitos desta Lei, entende-se por violência autoprovocada:\nI - o suicídio consumado;\nII - a tentativa de suicídio;\nIII - o ato de automutilação, com ou sem ideação suicida.\nA notificação será realizada num prazo máximo de até 24 (vinte e quatro) horas após o atendimento ou conhecimento, observadas as normas estabelecidas pelo Ministério da Saúde.\n"
+      },
+      "art-0026": {
+       "label": "Art. 26",
+       "kind": "article",
+       "text": "Art. 26. As notificações compulsórias que envolvam crianças e adolescentes deverão ser informadas ao Conselho Tutelar, que, por sua vez, comunicará imediatamente à autoridade sanitária competente.\nParágrafo único. A forma de comunicação entre o Conselho Tutelar e a autoridade sanitária será disciplinada por regulamento, de forma a integrar suas ações nessa área.\n"
+      },
+      "art-0027": {
+       "label": "Art. 27",
+       "kind": "article",
+       "text": "Art. 27. Os conselhos de proteção, em especial de idosos e pessoas com deficiência, que tiverem conhecimento de casos de violência autoprovocada deverão comunicar imediatamente à autoridade sanitária competente.\n"
+      },
+      "art-0028": {
+       "label": "Art. 28",
+       "kind": "article",
+       "text": "Art. 28. Os estabelecimentos de saúde públicos e privados deverão informar e treinar os profissionais que atendem pacientes em seu recinto quanto aos procedimentos de notificação estabelecidos nesta Lei.\n"
+      },
+      "art-0029": {
+       "label": "Art. 29",
+       "kind": "article",
+       "text": "Art. 29. Toda e qualquer notificação compulsória prevista nesta Lei tem caráter sigiloso, e as autoridades que a tenham recebido ficam obrigadas a manter o sigilo, sob pena de responsabilidade civil e penal.\n"
+      },
+      "art-0030": {
+       "label": "Art. 30",
+       "kind": "article",
+       "text": "## CAPÍTULO IV DAS DISPOSIÇÕES FINAIS\nArt. 30. A participação no Comitê Intersetorial de Prevenção do Suicídio e da Autolesão (CIPSA) e no Fórum Permanente de Cidadania Ativa será considerada serviço público relevante e não será remunerada.\n"
+      },
+      "art-0031": {
+       "label": "Art. 31",
+       "kind": "article",
+       "text": "Art. 31. O Comitê Intersetorial de Prevenção do Suicídio e da Autolesão (CIPSA) elaborará seu regimento interno no prazo de 90 (noventa) dias a contar da data de sua instalação, quando também será definido o funcionamento do Fórum Permanente de Cidadania Ativa.\n"
+      },
+      "art-0032": {
+       "label": "Art. 32",
+       "kind": "article",
+       "text": "Art. 32. Os órgãos da Administração Pública municipal responsáveis pela execução da Política Municipal poderão firmar convênios, acordos e parcerias com organizações da sociedade civil e instituições privadas, observada a legislação pertinente.\n"
+      },
+      "art-0033": {
+       "label": "Art. 33",
+       "kind": "article",
+       "text": "Art. 33. Nos casos que envolverem investigação de suspeita de suicídio, a autoridade competente deverá comunicar à autoridade sanitária a conclusão do inquérito policial que apurou as circunstâncias da morte.\n"
+      },
+      "art-0034": {
+       "label": "Art. 34",
+       "kind": "article",
+       "text": "Art. 34. Esta Lei entrará em vigor na data de sua publicação.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 10 DE JULHO DE 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.671, de 10 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-11670",
+   "short": "Lei 11670/2026",
+   "title": "Lei nº 11.670, de 2 de julho de 2026",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14449",
+   "first_law": "lei-2026-11670",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-07-02",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2026/14449/11670_plo_0619-25.pdf",
+     "sha256": "bc1c1007f8480cd09d22c217e279140420b9f07722f58714b3c77dcf1ba5b1b5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.670, DE 02 DE JULHO DE 2026 Declara de utilidade pública a entidade Projeto Renascer.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica declarada de utilidade pública a entidade Projeto Renascer.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 02 DE JULHO DE 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.670, de 2 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2026-00466",
+   "short": "LC 466/2026",
+   "title": "Lei Complementar nº 466, de 2 de julho de 2026",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14448",
+   "first_law": "lc-2026-00466",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-07-06",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2026/14448/466-2026_plc_0020-26.pdf",
+     "sha256": "89664234f570fc6245ca866b4ef9d49cba554ea2de6d5ffcf2c8e3cb16469d88",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 466, DE 06 DE JULHO DE 2026 Dispõe sobre a criação de cargos de provimento efetivo no quadro de pessoal do Município de Fortaleza e dá outras providências.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI COMPLEMENTAR:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam criados, no quadro permanente de pessoal do Município de Fortaleza, 147 (cento e quarenta e sete) cargos de provimento efetivo, distribuídos conforme previsto no Anexo Único desta Lei Complementar.\nParágrafo único. Os cargos de que trata o Anexo Único desta Lei Complementar passam a integrar o Plano de Cargos, Carreiras e Salários (PCCS) dos servidores municipais da Saúde, instituído pela Lei n.º 9.265, de 11 de setembro de 2007.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os cargos de que trata o artigo anterior serão providos mediante prévia aprovação em concurso público, de acordo com o Estatuto dos Servidores Públicos do Município (Lei n.º 6.794, de 27 de dezembro de 1990), a fim de suprir as necessidades institucionais, respeitando o quantitativo da lotação global do quadro de pessoal, bem como a respectiva previsão orçamentária.\nParágrafo único. O provimento dos cargos a que se refere esta Lei Complementar dar-se-á sempre no padrão de vencimento inicial da carreira.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Competirá à Secretaria Municipal da Saúde (SMS) tomar as providências para a integração do servidor admitido, por meio de treinamento introdutório, dando-lhe conhecimento do ambiente de trabalho, dos direitos e dos deveres e das formas de promoção e progressão.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As despesas decorrentes desta Lei Complementar correrão por conta das dotações orçamentárias próprias da Secretaria Municipal da Saúde (SMS), suplementadas, se necessário.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei Complementar entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 06 DE JULHO DE 2026.\nEvandro Sá Barreto Leitão Prefeito Municipal de Fortaleza ANEXO ÚNICO A QUE SE REFERE A LEI COMPLEMENTAR N.º 466, DE 06 DE JULHO DE 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 466, de 2 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2026-00464",
+   "short": "LC 464/2026",
+   "title": "Lei Complementar nº 464, de 26 de junho de 2026",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14447",
+   "first_law": "lc-2026-00464",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-26",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2026/14447/464-2026_plc_0018-26.pdf",
+     "sha256": "1f9c13bee809c10988f976e9caa34ee7e8df229885838fbdf1caf34f959a26de",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 464, DE 26 DE JUNHO DE 2026 Dispõe, em caráter excepcional, sobre a gratuidade estudantil no transporte público coletivo por ônibus do Município de Fortaleza durante os meses de férias escolares e finais de semanas e dá outras providências.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI COMPLEMENTAR:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída, em caráter excepcional, a gratuidade estudantil no sistema de transporte público coletivo por ônibus do Município de Fortaleza durante os meses de férias escolares, os finais de semanas e os feriados, em complemento à Política Municipal de Passe Livre Estudantil, instituída pela Lei Complementar n.º 374, de 9 de novembro de 2023.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Farão jus ao benefício os estudantes regularmente matriculados em instituições públicas e privadas de ensino, nos níveis municipal, estadual e federal, localizadas no Município de Fortaleza, desde que portadores de carteira estudantil vigente emitida por entidade estudantil credenciada junto ao órgão gestor do transporte público municipal.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Durante o período previsto no art. 1º desta Lei Complementar, os estudantes beneficiários terão direito à gratuidade de duas viagens diárias, não cumulativas, do transporte público coletivo por ônibus, independentemente da existência de dias letivos estabelecidos na Lei Complementar n.º 374, de 9 de novembro de 2023.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Aplicam-se ao benefício instituído por esta Lei Complementar, no que couber, as disposições relativas à fiscalização, ao controle e às penalidades previstas nos arts. 8º e seguintes da Lei Complementar n.º 374, de 9 de novembro de 2023.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As despesas decorrentes da execução desta Lei Complementar correrão por conta da Dotação Orçamentária n.º 19101.26.453.0101.2027.0001, Elemento de Despesa n.º 339045, Fonte de Recursos n.º 1.500.0000.00.01 da Secretaria Municipal da Conservação e Serviços Públicos, podendo ser suplementadas, se necessário.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O Poder Executivo regulamentará esta Lei Complementar no que for necessário à sua execução.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei Complementar entra em vigor na data de sua publicação.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 26 DE JUNHO DE 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 464, de 26 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-11669",
+   "short": "Lei 11669/2026",
+   "title": "Lei nº 11.669, de 25 de junho de 2026",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14451",
+   "first_law": "lei-2026-11669",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-26",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2026/14451/11669_plo_0377-26.pdf",
+     "sha256": "586f7636842b482820efd835ceed3bc39c1535e338a8167a51be7d089a6ff108",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.669, DE 25 DE JUNHO DE 2026 Altera a composição da remuneração dos servidores da Câmara Municipal de Fortaleza, na forma que indica.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Esta Lei promove a extinção de gratificações atualmente percebidas pelos servidores da Câmara Municipal de Fortaleza, alterando a composição da sua remuneração.\nParágrafo único. Ficam extintas, para o quadro de pessoal da Câmara Municipal de Fortaleza, as seguintes gratificações:\nI - Gratificação por Ato Legal (GAL), prevista no art. 27 da Lei n.º 9.953, de 13 de dezembro de 2012;\nII - Gratificação de Atividade do Poder Legislativo (GAPL), prevista no art. 28-A da Lei n.º 9.953, de 13 de dezembro de 2012;\nIII - Gratificação de Nível Universitário, prevista no art. 5º da Lei nº 5.178, de 31 de agosto de 1979;\nIV - Gratificação de Insalubridade, prevista na Lei n.º 6.667, de 20 de junho de 1990.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Em obediência à garantia de irredutibilidade de vencimentos, prevista no art. 37, inciso XV, da Constituição federal, ficam alterados os Anexos VIII, IX, X e X-A da Lei n.º 9.953, de 13 de dezembro de 2012, que passam a vigorar com as novas tabelas de vencimento-base constantes, respectivamente, dos Anexos I, II, III e IV desta Lei.\nPara aplicação das tabelas a que se refere o caput, será considerada a situação funcional do servidor no mês anterior ao da publicação desta Lei, mantendo-se a classe e o padrão de referência em que se encontre, passando o servidor a perceber o vencimento-base correspondente na nova tabela.\nO disposto nesta Lei não abrange os vencimentos dos cargos de provimento em comissão da Câmara Municipal de Fortaleza.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Verificada a existência de eventual decesso remuneratório quando da aplicação das novas tabelas de vencimento-base, a diferença será devida e paga ao servidor a título de Vantagem Pessoal Reajustável (VPR).\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As novas tabelas de vencimento básico de que trata o art. 2º desta Lei são extensivas aos servidores aposentados e aos pensionistas da Câmara Municipal de Fortaleza somente quando detentores do direito à paridade remuneratória, assim entendidos aqueles que tenham sido aposentados na condição de titulares de cargo de provimento efetivo, observadas as regras de transição das Emendas Constitucionais n.º 41, de 19 de dezembro de 2003, e n.º 47, de 5 de julho de 2005, e mantidos, nos demais casos, os valores já concedidos.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias da Câmara Municipal de Fortaleza.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário, especialmente os arts. 27 e 28-A da Lei n.º 9.953, de 13 de dezembro de 2012, o art. 5º da Lei n.º 5.178, de 31 de agosto de 1979, e a Lei n.º 6.667, de 20 de junho de 1990.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.669, de 25 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2026-00463",
+   "short": "LC 463/2026",
+   "title": "Lei Complementar nº 463, de 25 de junho de 2026",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14446",
+   "first_law": "lc-2026-00463",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-25",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2026/14446/463-2026_plc_0017-26.pdf",
+     "sha256": "27e71d61e51632f2d0fef97b3098eb17aaa2a5c025ff5c09397e936d4a1966f5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 463, DE 25 DE JUNHO DE 2026 Dispõe sobre a extinção e a criação de cargos de direção no âmbito do Poder Executivo municipal e dá outras providências.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI COMPLEMENTAR:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam extintos 9 (nove) cargos de Direção de Nível Intermediário 1 (DNI-1) e 9 (nove) cargos de Direção de Assessoramento Superior 1 (DAS-1) constantes do Anexo II da Lei Complementar n.º 176, de 19 de dezembro de 2014.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Ficam criados 2 (dois) cargos de Direção de Nível Superior 2 (DNS-2) e 1 (um) cargo de Cientista-Chefe de Inteligência Artificial da Prefeitura de Fortaleza, com simbologia S-1, alterando-se respectivamente os quantitativos previstos nos Anexos I e II da Lei Complementar n.º 176, de 19 de dezembro de 2014.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Poder Executivo fará publicar, no Diário Oficial do Município, no prazo de até 120 (cento e vinte) dias, a versão atualizada da Lei Complementar n.º 176, de 19 de dezembro de 2014, incluindo as alterações promovidas por esta Lei Complementar.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei Complementar entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 25 DE JUNHO DE 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 463, de 25 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-11668",
+   "short": "Lei 11668/2026",
+   "title": "Lei nº 11.668, de 22 de junho de 2026",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14445",
+   "first_law": "lei-2026-11668",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-22",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2026/14445/11668_plo_0319-26.pdf",
+     "sha256": "f29e1cb61ed13b82e5c3bab87fb87c95b54ce51a01f1721967c669dee40913ef",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.668, DE 22 DE JUNHO DE 2026 Autoriza o Chefe do Poder Executivo a desafetar de área de via pública e Área Verde, afetar como Área Institucional os bens públicos municipais que especifica, para fins de concessão de uso em favor da Associação Face de Cristo, e dá outras providências.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam, por interesse público, desafetados do patrimônio público municipal de sua destinação originária, passando a serem afetados como Área Institucional, os bens públicos descritos a seguir:\nI - trecho de via pública não implantada constituída por um terreno de formato irregular situado no Bairro São João do Tauape oriundo do Loteamento Terreno Daniel Nogueira, registrado sob a matrícula do Loteamento n.º 71.499 do 1º CRI, totalizando uma área de 1.323,59m² e um perímetro de 215,89m, com os seguintes limites e dimensões: ao norte, por onde mede 14,03m em um segmento de reta, com início no vértice V1 (X: 555929.1930; Y: 9585164.3267), com ângulo interno de 93°50'03\" e término no vértice V2, no sentido sudoeste-nordeste, e limita-se com a Rua Dr.\nEdmilson Barros de Oliveira; a leste, por onde mede 92,17m em três segmentos de reta; o primeiro segmento medindo 73,72m, tendo início no vértice V2 (X:\n555942.7455; Y: 9585167.9608), com ângulo interno de 86°09'58\" e término no vértice V3, no sentido noroeste-sudeste, e limita-se com os Lotes 1 a 5 da Quadra C, oriunda do Loteamento Terreno Daniel Nogueira; o segundo segmento medindo 2,45m, tendo início no vértice V3 (X: 555957.0359; Y: 9585095.6347), com ângulo interno de 272°59'49\" e término no vértice V4, no sentido noroeste-sudeste, e limita-se com o Lote 5 da Quadra C, oriunda do Loteamento Terreno Daniel Nogueira; o terceiro segmento medindo 16,00m, tendo início no vértice V4 (X: 555959.4106; Y:\n9585096.2292), com ângulo interno de 89°04'45\" e término no vértice V5, no sentido noroeste-sudeste, e limita-se com o Lote 6 da Quadra C, oriunda do Loteamento Terreno Daniel Nogueira; ao sul, por onde mede 18,61m em um segmento de reta, com início no vértice V5 (X: 555963.0458; Y: 9585080.6475), com ângulo interno de 90°48'52\" e término no vértice V6, no sentido nordeste-sudoeste, e limita-se com a Área Verde oriunda do Loteamento Terreno Daniel Nogueira; a oeste, por onde mede 91,07m em três segmentos de reta; o primeiro segmento medindo 16,00m, tendo início no vértice V6 (X: 555944.9835; Y: 9585076.1619), com ângulo interno de 87°13'51\" e término no vértice V7, no sentido sudeste-noroeste, e limita-se com o Lote 6 da Quadra D, oriunda do Loteamento Terreno Daniel Nogueira; o segundo segmento medindo 1,60m, tendo início no vértice V7 (X: 555941.8810; Y: 9585091.8631), com ângulo interno de 92°42'33\" e término no vértice V8, no sentido sudoeste-nordeste, e limita-se com o Lote 5 da Quadra D, oriunda do Loteamento Terreno Daniel Nogueira; o terceiro segmento medindo 73,47m, tendo início no vértice V8 (X: 555943.4346; Y:\n9585092.2472), com ângulo interno de 267°17'25\" e término no vértice V1, no sentido sudeste-noroeste, e limita-se com os Lotes 1 a 5 da Quadra D, oriunda do Loteamento Terreno Daniel Nogueira;\nII - Área Verde constituída por um terreno de formato irregular situado na Rua Santa Terezinha do Menino Jesus e da Sagrada Face, situada no Bairro São João do Tauape, oriunda do Loteamento Parque Felina, registrado sob a matrícula do Loteamento n.º 17.101 do 1º CRI, totalizando uma área de 1.701,41m² e um perímetro de 188,54m, com os seguintes limites e dimensões: ao norte, por onde mede 69,83m em um segmento de reta, com início no vértice P1 (X: 555985.8300; Y: 9585111.1272), com ângulo interno de 90°15'53\" e término no vértice P2, no sentido sudoeste-nordeste, e limita-se com a via pública implantada; a leste, por onde mede 11,00m em um segmento de reta, com início no vértice P2 (X: 556053.0166; Y: 9585130.1495), com ângulo interno de 89°59'56\" e término no vértice P3, no sentido noroeste-sudeste, e limita-se com a Rua do Mangue; ao sul, por onde mede 73,99m em dois segmentos de reta; o primeiro segmento medindo 44,20m, tendo início no vértice P3 (X:\n556056.0117; Y: 9585119.5701), com ângulo interno de 112°53'59\" e término no vértice P4, no sentido nordeste-sudoeste, e limita-se com a Rua Santa Terezinha do Menino Jesus e da Sagrada Face; o segundo segmento medindo 29,79m, tendo início no vértice P4 (X: 556021.5229; Y: 9585091.9326), com ângulo interno de 167°49'34\" e término no vértice P5, no sentido nordeste-sudoeste, e limita-se com a Rua Santa Terezinha do Menino Jesus e da Sagrada Face; a oeste, por onde mede 33,71m em um segmento de reta, com início no vértice P5 (X: 555994.8702; Y: 9585078.6249), com ângulo interno de 79°00'38\" e término no vértice P1, no sentido sudeste-noroeste, e limita-se com a Comunidade Católica Face de Cristo;\nIII - Área Verde constituída por um terreno de formato irregular situado na Rua Santa Terezinha do Menino Jesus e da Sagrada Face, situada no Bairro São João do Tauape, oriunda do Loteamento Terreno Daniel Nogueira, registrado sob a matrícula individual de n.º 13.328 do 1º CRI, totalizando uma área de 694,36m² e um perímetro de 172,18m, com os seguintes limites e dimensões: ao norte, por onde mede 77,61m em um segmento de reta, com início no vértice P6 (X: 555916.3660; Y: 9585069.0005), com ângulo interno de 94°12'26\" e término no vértice P7, no sentido sudoeste-nordeste, e limita-se com a Comunidade Católica Face de Cristo; a leste, por onde mede 9,85m em um segmento de reta, com início no vértice P7 (X: 555991.6634; Y:\n9585087.8090), com ângulo interno de 90°49'40\" e término no vértice P8, no sentido sudoeste-nordeste, e limita-se com a Área Verde I oriunda do Loteamento Parque Felina; ao sul, por onde mede 78,38m em dois segmentos de reta, o primeiro segmento medindo 20,85m, tendo início no vértice P8 (X: 555994.1872; Y:\n9585078.2922), com ângulo interno de 91°06'16\" e término no vértice P9, no sentido nordeste-sudoeste, e limita-se com a Rua Santa Terezinha do Menino Jesus e da Sagrada Face; o segundo segmento medindo 57,53m, tendo início no vértice P9 (X:\n555974.1400; Y: 9585072.5600), com ângulo interno de 173°51'28\" e término no vértice P10, no sentido nordeste-sudoeste, e limita-se com a Rua Santa Terezinha do Menino Jesus e da Sagrada Face; a oeste, por onde mede 6,34m em um segmento de reta, com início no vértice P10 (X: 555917.4472; Y: 9585062.7522), com ângulo interno de 90°00'10\" e término no vértice P6, no sentido sudeste-noroeste, e limita-se com trecho com o imóvel de proprietário Monica Barras Gentil e trecho com a Comunidade Católica Face de Cristo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica o Chefe do Poder Executivo municipal autorizado a conceder o uso das áreas especificadas no art. 1º desta Lei, mediante celebração de contrato de concessão de uso, à Associação Face de Cristo, pessoa jurídica de direito privada inscrita no CNPJ sob o n.º 63.291.041/0001-02, sem fins lucrativos, de cunho religioso, reconhecida como de utilidade pública pela Lei municipal n.º 7.378, de 15 de julho de 1993, com sede nesta capital, na Rua Edmilson Barros de Oliveira, n.º 191, no Bairro São João do Tauape.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A concessão de uso das áreas públicas descritas no art. 1º desta Lei visa regularizar a ocupação de área de via pública (não implantada) pela Associação Face de Cristo, bem como possibilitar a ampliação da estrutura da entidade com a implantação de equipamentos de caráter religioso e de serviços que são oferecidos pela instituição no desempenho das suas atividades estatutárias, que são de cunho social, educacional e religioso, em prol da família cristã, promovendo a união cristã da família, o ensino e a divulgação da palavra de Deus, além de integrar a Pastoral Arquidiocesana, colaborando com todos os movimentos leigos que visam à família como unidade.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A concessão de uso autorizada por esta Lei será outorgada pelo prazo de 10 (dez) anos, contado da data de assinatura do instrumento da respectiva outorga, renovável por iguais períodos consecutivos, desde que haja interesse público na renovação da concessão e permaneçam os objetivos mencionados no art. 3º desta Lei.\nA concessionária deverá iniciar a implantação do equipamento religioso a que se destina até o prazo de 2 (dois) anos a contar da assinatura do instrumento de concessão, sem qualquer ônus para o Município de Fortaleza.\nCaso a implantação não seja iniciada em até 2 (dois) anos, o imóvel retornará automaticamente ao patrimônio do Município de Fortaleza.\nO Município de Fortaleza, proprietário das áreas públicas concedidas, manterá a sua posse indireta sobre o bem, podendo retornar à sua posse direta na hipótese de ocorrer a superveniência de interesse público, bem como o disposto nos artigos 5º e 6º desta Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta concessão de uso tornar-se-á nula, independentemente de ato especial, em juízo ou fora dele, e sem direito da instituição concessionária a qualquer indenização ou retenção do imóvel, inclusive de edificações e benfeitorias realizadas, revertendo o bem ao patrimônio do Município de Fortaleza, se ao empreendimento, no todo ou em parte, vier a ser dada finalidade diversa da prevista no art. 3º desta Lei.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Resolver-se-á a concessão de uso quando ocorrer quaisquer das seguintes hipóteses:\nI - nos casos de desvio de finalidade;\nII - por transferência ou cessão a terceiros, a título gratuito ou oneroso;\nIII - quando ocorrer inadimplência de cláusula prevista no termo de concessão;\nIV - por expiração do prazo de vigência do instrumento da concessão, sem renovação;\nV - no caso de alteração dos objetivos assistenciais da instituição cessionária;\nVI - quando, no tempo obrigatoriamente fixado nesta Lei, o concessionário não houver dado à área concedida a destinação prevista;\nVII - em caso de superveniência de interesse público;\nVIII - nos demais casos previstos em lei.\nParágrafo único. Ocorrida qualquer dessas hipóteses, a Administração municipal notificará a parte interessada, dando-lhe prazo de 30 (trinta) dias para desocupação do imóvel, independentemente de notificação judicial, sem direito de a instituição concessionária pleitear qualquer indenização ou retenção das benfeitorias existentes, independentemente de quem as tenha feito ou financiado, se por dotação pública ou em parceria ou convênio com a iniciativa privada ou com moradores, devendo reverter em benefício do Município de Fortaleza todas as benfeitorias realizadas no imóvel concedido.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Ocorrendo a descontinuidade de uso, independentemente do motivo, não poderá ser cobrada do Município de Fortaleza nenhuma indenização pelas benfeitorias realizadas em consequência da concessão autorizada nos termos desta Lei, não interessando quem as tenha feito ou financiado, se por dotação pública ou em parceria ou convênio com a iniciativa privada ou com moradores, sendo vedada ainda a retenção das benfeitorias existentes.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º É vedado o fracionamento do imóvel dado em concessão de uso sem prévia e expressa autorização do concedente.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Esta Lei entrará em vigor na data de sua publicação, revogando-se as disposições em contrário.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 22 DE JUNHO DE 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.668, de 22 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-11666",
+   "short": "Lei 11666/2026",
+   "title": "Lei nº 11.666, de 3 de junho de 2026",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14461",
+   "first_law": "lei-2026-11666",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-03",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2026/14461/11666_plo_0039-26.pdf",
+     "sha256": "ff3f80c0703ae4c3a7577daf68ea7ea0f34a593c0b4b45f48f2936a5a7acdb1d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.666, DE 03 DE JUNHO DE 2026 Institui a Política Municipal de Fomento, Difusão e Exibição do Cinema e do Audiovisual nas Escolas de Fortaleza e dá outras providências.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída a Política Municipal de Fomento, Difusão e Exibição do Cinema e do Audiovisual nas Escolas de Fortaleza, com os objetivos de:\nI - cumprir a Lei federal n.º 13.006/2014, que estabelece a exibição obrigatória de filmes de produção nacional por, no mínimo, 2 (duas) horas mensais, como componente curricular complementar integrado à proposta pedagógica da escola;\nII - promover a educação audiovisual e o desenvolvimento do senso crítico e estético dos estudantes;\nIII - incentivar a produção e a fruição de filmes e obras audiovisuais brasileiras independentes, com especial atenção às produções realizadas por pessoas negras e indígenas, bem como às produções locais e regionais;\nIV - valorizar o cinema e o audiovisual como ferramentas pedagógicas e componentes curriculares complementares, integrando-os à proposta pedagógica das escolas;\nV - ampliar o acesso dos estudantes e da comunidade escolar às obras cinematográficas e audiovisuais, combatendo quaisquer formas de discriminação de grupos historicamente minorizados;\nVI - estimular a distribuição e a circulação da produção audiovisual e do cinema infantil, priorizando as produções locais;\nVII - fomentar a formação de público para o cinema e o audiovisual brasileiro, com uma perspectiva interseccional que considere a diversidade de um modo geral;\nVIII - contribuir para uma educação antirracista e inclusiva, em alinhamento com as Diretrizes Curriculares Nacionais Para a Educação das Relações Étnico-Raciais e Para o Ensino de História e Cultura Afro-Brasileira e Africana.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para os fins desta Lei, considera-se:\nI - cinema e audiovisual nacional independente: filmes de longa, média e curta-metragem, de ficção, documentário, animação e experimentais, além de outras obras audiovisuais (como videoclipes, produções transmídia e multilinguagens), que sejam produzidos majoritariamente com recursos e talentos brasileiros e que atendam aos critérios de produção independente conforme a legislação vigente;\nII - educação audiovisual: processo pedagógico que utiliza o cinema e as outras mídias audiovisuais como ferramenta para o ensino e a aprendizagem, desenvolvendo habilidades de leitura, interpretação e produção de mensagens visuais, e que promove a discussão em torno das obras audiovisuais realizadas por pessoas negras e indígenas em toda sua pluralidade e suas distintas cosmovisões;\nIII - agentes culturais e educativos: profissionais qualificados para conduzir e orientar ações de exibição e discussão de filmes, com formação contínua que apresente intercâmbio de saberes com realizadores locais.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º VETADO.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º VETADO.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Poder Executivo regulamentará esta Lei no que couber.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 03 DE JUNHO DE 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.666, de 3 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-11665",
+   "short": "Lei 11665/2026",
+   "title": "Lei nº 11.665, de 3 de junho de 2026",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14462",
+   "first_law": "lei-2026-11665",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-03",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2026/14462/11665_plo_0127-26.pdf",
+     "sha256": "24e01371d90e0aeecbf8984b00b98c43ca466c24938e3f2cd30cc4bcd46d1a33",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.665, DE 03 DE JUNHO DE 2026 Institui, no Calendário Oficial de Eventos do Município de Fortaleza, o Dia do Aniversário do Bairro Conjunto Palmeiras.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no âmbito do Município de Fortaleza, o Dia do Aniversário do Bairro Conjunto Palmeiras, a ser comemorado anualmente no dia 14 de setembro, passando a integrar o Calendário Oficial de Eventos do Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A data tem por finalidade:\nI - valorizar a história de formação e desenvolvimento do Bairro Conjunto Palmeiras;\nII - reconhecer a trajetória de organização comunitária e a participação social de seus moradores;\nIII - incentivar a realização de atividades culturais, sociais, educacionais e comunitárias que fortaleçam a identidade e a memória coletiva do bairro.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º VETADO.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 03 DE JUNHO DE 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.665, de 3 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-11664",
+   "short": "Lei 11664/2026",
+   "title": "Lei nº 11.664, de 3 de junho de 2026",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14460",
+   "first_law": "lei-2026-11664",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-03",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2026/14460/11664_plo_0105-26.pdf",
+     "sha256": "01f1e43df8f46b76c87a4ff53ccc566a0bcfcf27ff91aee62728d410b921706b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.664, DE 03 DE JUNHO DE 2026 Inclui no Calendário Oficial do Município de Fortaleza o Dia da Mulher com Deficiência.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Inclui no Calendário Oficial do Município o Dia da Mulher com Deficiência, a ser comemorado a cada dia 18 de dezembro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º No Dia da Mulher com Deficiência poderão ser realizadas as seguintes atividades que visem a:\nI - reconhecer o trabalho desenvolvido pelas mulheres com deficiência no fomento à economia do Município, buscando a melhoria na distribuição de renda e na geração de inclusão social;\nII - ressaltar a importância da inclusão e o combate à discriminação contra mulheres com deficiência;\nIII - incentivar a criação, a manutenção e a consolidação de mercados destinados às mulheres com deficiência nas esferas pública e privada.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º VETADO.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º VETADO.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º VETADO.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 03 DE JUNHO DE 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.664, de 3 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-11663",
+   "short": "Lei 11663/2026",
+   "title": "Lei nº 11.663, de 3 de junho de 2026",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14459",
+   "first_law": "lei-2026-11663",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-03",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2026/14459/11663_plo_0705-25.pdf",
+     "sha256": "85f3b79f6cc0db61603ade3b61185e38903b7681df6dde8921365c6b0c68fa59",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.663, DE 03 DE JUNHO DE 2026 Institui, no âmbito do Município de Fortaleza, o Dia Mundial da Família no Calendário Oficial de Eventos do Município de Fortaleza e dá outras providências.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no âmbito do Município de Fortaleza, o Dia Mundial da Família, a ser comemorado anualmente no dia 15 de maio, em conformidade com a data reconhecida pela Organização das Nações Unidas (ONU).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Dia Mundial da Família passa a integrar o Calendário Oficial de Eventos do Município de Fortaleza.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º VETADO.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º VETADO.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º VETADO.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 03 DE JUNHO DE 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.663, de 3 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-11662",
+   "short": "Lei 11662/2026",
+   "title": "Lei nº 11.662, de 3 de junho de 2026",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14439",
+   "first_law": "lei-2026-11662",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-03",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2026/14439/11662_plo_0696-2025.pdf",
+     "sha256": "90d0faa5e5b9ce2d086977770d7093724f18033b543c9f60d29f604473b93335",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.662, DE 03 DE JUNHO DE 2026 Concede o título de utilidade pública municipal à Fundação Cultural Nipônica Brasileira - FCNB - e dá outras providências.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica concedido o título de utilidade pública municipal à Fundação Cultural Nipônica Brasileira - FCNB -, inscrita no CNPJ n.º 07.741.670/0001-08, com sede na Rodovia CE-040, n.º 5.811, km 06, Bloco C, Bairro Amador, Eusébio/CE, reconhecendo o relevante trabalho social, cultural e educacional desenvolvido pela entidade em prol da comunidade fortalezense e cearense.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A presente concessão é feita em conformidade com o disposto na Lei municipal n.º 7.370, de 18 de junho de 1993, e na Resolução n.º 1.670, de 21 de dezembro de 2020, observados os requisitos legais para o reconhecimento de utilidade pública municipal.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Revogam-se as disposições em contrário.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 03 DE JUNHO DE 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.662, de 3 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-11661",
+   "short": "Lei 11661/2026",
+   "title": "Lei nº 11.661, de 3 de junho de 2026",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14455",
+   "first_law": "lei-2026-11661",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-03",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2026/14455/11661_plo_0387-23.pdf",
+     "sha256": "a93d29df9861ca4627c74edea3c0978dc89a2fc589253a93ae1b14130ed7b5c3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.661, DE 03 DE JUNHO DE 2026 Fica estabelecida, no âmbito do Município de Fortaleza, a data oficial de Aniversário do Bairro Parque Presidente Vargas, a ser comemorado no dia 10 de agosto de cada ano, e dá outras providências.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica estabelecida, no âmbito do Município de Fortaleza, a data oficial de Aniversário do Bairro Parque Presidente Vargas, a ser comemorado no dia 10 de agosto de cada ano.\nParágrafo único. O Aniversário do Bairro Parque Presidente Vargas constará do Calendário Oficial de Eventos do Município de Fortaleza.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º VETADO.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 03 DE JUNHO DE 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.661, de 3 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-11660",
+   "short": "Lei 11660/2026",
+   "title": "Lei nº 11.660, de 3 de junho de 2026",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14443",
+   "first_law": "lei-2026-11660",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-03",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2026/14443/11660_plo_0562-2025.pdf",
+     "sha256": "2beb3ead8d0378e0c7f162c2173854869571f8cb28f84f1c624f37da80c938fe",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.660, DE 03 DE JUNHO DE 2026 Institui o Dia Municipal do Movimento Mães que Oram Pelos Filhos, a ser celebrado anualmente no dia 30 de março, e dá outras providências.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no Município de Fortaleza, o Dia Municipal do Movimento Mães que Oram Pelos Filhos, que será celebrado anualmente no dia 30 de março.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A data comemorativa ora instituída passará a constar no Calendário Oficial de Eventos do Município.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 03 DE JUNHO DE 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.660, de 3 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
