@@ -1,0 +1,1363 @@
+{
+ "country": {
+  "code": "BR-CE-FORTALEZA",
+  "name": "Fortaleza",
+  "slug": "brazil-fortaleza-city",
+  "lang": "pt",
+  "tz": "America/Fortaleza",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Fortaleza (SAPL)",
+   "email": "sapl@fortaleza.ce.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Fortaleza, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.fortaleza.ce.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Fortaleza, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Fortaleza, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.fortaleza.ce.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "13 acts in this part."
+  }
+ ],
+ "laws": {
+  "lc-2025-00447": {
+   "label": "Lei Complementar nº 447, de 24 de outubro de 2025",
+   "title": "DISPÕE SOBRE A INSTITUIÇÃO E DEFINIÇÃO DE NORMAS DE PARCELAMENTO, USO E OCUPAÇÃO DO SOLO DA ZONA ESPECIAL DE INTERESSE SOCIAL - ZEIS BOM JARDIM, EM CONFORMIDADE COM A LEI COMPLEMENTAR N. 062, DE 02 DE FEVEREIRO DE 2009 (PDPFor), E DÁ OUTRAS PROVIDÊNCIAS. ***",
+   "kind": "law",
+   "enacted": "2025-10-24",
+   "published": "2025-10-29",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14286",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-00440": {
+   "label": "Lei Complementar nº 440, de 24 de outubro de 2025",
+   "title": "DISPÕE SOBRE A INSTITUIÇÃO E DEFINIÇÃO DE NORMAS DE PARCELAMENTO, USO E OCUPAÇÃO DO SOLO DA ZONA ESPECIAL DE INTERESSE SOCIAL - PICI, EM CONFORMIDADE COM A LEI COMPLEMENTAR N. 062, DE 02 DE FEVEREIRO DE 2009 (PDPFor), E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2025-10-24",
+   "published": "2025-10-28",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14280",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-11595": {
+   "label": "Lei nº 11.595, de 23 de outubro de 2025",
+   "title": "Institui a Política Municipal de Mudança do Clima de Fortaleza (PMMC) e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-10-23",
+   "published": "2025-10-23",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14269",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-11593": {
+   "label": "Lei nº 11.593, de 21 de outubro de 2025",
+   "title": "DESAFETA BEM DE USO COMUM DO POVO, VIA PÚBLICA (NÃO IMPLANTADA), AUTORIZA SUA ALIENAÇÃO PELO PODER EXECUTIVO MUNICIPAL, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2025-10-21",
+   "published": "2025-10-23",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14268",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-11591": {
+   "label": "Lei nº 11.591, de 20 de outubro de 2025",
+   "title": "Dispõe sobre o pagamento de incentivo adicional (Cota Única) do componente de qualidade oriundo da Portaria GM/MS n.º 3.493, de 10 de abril de 2024, aos profissionais de eSF, eAP, eSB e E-multi da Atenção Primária à Saúde - APS, conforme Nota Informativa nº 4/2025 - CGESCO/DESCO/SAPS/MS, no âmbito do Sistema Único de Saúde - SUS, no Município de Fortaleza, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-10-20",
+   "published": "2025-10-20",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14261",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-11589": {
+   "label": "Lei nº 11.589, de 15 de outubro de 2025",
+   "title": "Dispõe sobre a concessão de isenção de ITBI de imóveis financiados junto à COHAB-CE.",
+   "kind": "law",
+   "enacted": "2025-10-15",
+   "published": "2025-10-15",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14253",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-11588": {
+   "label": "Lei nº 11.588, de 15 de outubro de 2025",
+   "title": "Dispõe sobre a concessão de isenção e de remissão de créditos tributários de IPTU de imóveis financiados junto à COHAB-CE.",
+   "kind": "law",
+   "enacted": "2025-10-15",
+   "published": "2025-10-15",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14260",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-11587": {
+   "label": "Lei nº 11.587, de 14 de outubro de 2025",
+   "title": "CONSIDERA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO INSTITUTO POVOS.",
+   "kind": "law",
+   "enacted": "2025-10-14",
+   "published": "2025-10-14",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14258",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-11586": {
+   "label": "Lei nº 11.586, de 14 de outubro de 2025",
+   "title": "DECLARA DE UTILIDADE PÚBLICA A ENTIDADE ASSOCIAÇÃO CEARENSE DAS INDÚSTRIAS DE ÁGUAS ADICIONADAS DE SAIS - ACEAGUA.",
+   "kind": "law",
+   "enacted": "2025-10-14",
+   "published": "2025-10-14",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14252",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-11585": {
+   "label": "Lei nº 11.585, de 14 de outubro de 2025",
+   "title": "INSTITUI O DIA MUNICIPAL DO ATLETA OLÍMPICO A SER CELEBRADO ANUALMENTE NO DIA 3 DE AGOSTO E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2025-10-14",
+   "published": "2025-10-14",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14257",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-11584": {
+   "label": "Lei nº 11.584, de 10 de outubro de 2025",
+   "title": "DISPÕE SOBRE A OBRIGATORIEDADE DE PERMANÊNCIA E ACESSO DO FISIOTERAPEUTA NAS MATERNIDADES, HOSPITAIS E INSTITUIÇÕES CONGÊNERES QUANDO CONTRATADOS (AS) PELA PRÓPRIA PACIENTE, DURANTE TODO O TRABALHO DE PRÉ-PARTO, PARTO E PÓS-PARTO IMEDIATO, NA FORMA QUE MENCIONA.",
+   "kind": "law",
+   "enacted": "2025-10-10",
+   "published": "2025-10-10",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14251",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-11583": {
+   "label": "Lei nº 11.583, de 10 de outubro de 2025",
+   "title": "INSTITUI O SELO \"AUTISTA A BORDO\" NO MUNICÍPIO DE FORTALEZA/CE, COM O OBJETIVO DE IDENTIFICAR VEÍCULOS QUE TRANSPORTAM PESSOAS COM TRANSTORNO DO ESPECTRO AUTISTA (TEA) E CONSCIENTIZAR A SOCIEDADE SOBRE A NECESSIDADE DE ATENÇÃO ESPECIAL EM SITUAÇÕES DE RISCO.",
+   "kind": "law",
+   "enacted": "2025-10-10",
+   "published": "2025-10-10",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14249",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-11582": {
+   "label": "Lei nº 11.582, de 10 de outubro de 2025",
+   "title": "DISPÕE SOBRE A REGULAMENTAÇÃO DA PRÁTICA ESPORTIVA DO PARKOUR, NO ÂMBITO DO MUNICÍPIO DE FORTALEZA, E DÁ OUTRAS PROVIDÊNCIAS",
+   "kind": "law",
+   "enacted": "2025-10-10",
+   "published": "2025-10-10",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14256",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lc-2025-00447",
+   "short": "LC 447/2025",
+   "title": "Lei Complementar nº 447, de 24 de outubro de 2025",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14286",
+   "first_law": "lc-2025-00447",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-10-29",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2025/14286/lc_447_plc_0037-20.pdf",
+     "sha256": "e05cdf6de96ff1b1f244bced6af4140f33092f59e91cdc0d41bdbbeaa0d38918",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 447, DE 24 DE OUTUBRO DE 2025 Dispõe sobre a instituição e a definição de normas de parcelamento, uso e ocupação do solo da Zona Especial de Interesse Social - Zeis Bom Jardim -, em conformidade com a Lei Complementar n.º 62, de 2 de fevereiro de 2009 (PDPFor), e dá outras providências.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI COMPLEMENTAR:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DISPOSIÇÕES GERAIS\nArt. 1º Consideram-se Zeis as porções do território, de propriedade pública ou privada, destinadas prioritariamente à promoção da regularização urbanística e fundiária dos assentamentos habitacionais predominantemente de baixa renda existentes e consolidados, conforme Lei Complementar n.º 62, de 2 de fevereiro de 2009, Lei Complementar n.º 236, de 11 de agosto de 2017, e Lei federal n.º 10.257, de 10 de julho de 2001, estando sujeitas a critérios especiais de edificação, parcelamento, uso e ocupação do solo dispostos nesta Lei Complementar.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º São diretrizes da política de habitação e regularização fundiária que orientam as Zonas Especiais de Interesse Social - Zeis 1:\nI - democratização do acesso à terra urbana e à moradia digna a todos os habitantes da cidade e, em especial, à população de baixa renda, com melhoria das condições de habitabilidade, acessibilidade, preservação ambiental, qualificação dos espaços urbanos e oferta de serviços públicos;\nII - articulação entre a política de habitação e regularização fundiária e as demais políticas setoriais na efetivação de políticas públicas inclusivas, com atenção especial aos grupos sociais vulneráveis;\nIII - cumprimento da função socioambiental da terra urbana de forma a produzir lotes urbanizados e novas habitações em locais adequados do ponto de vista urbanístico e ambiental, proporcionando a redução progressiva do déficit e da inadequação habitacional;\nIV - respeito às normas e aos princípios de proteção dos direitos humanos e fundamentais, em especial o direito social à moradia, garantindo a adequação cultural, social, econômica, ambiental e urbanística da política habitacional;\nV - indução da utilização do solo urbano não edificado, subutilizado ou não utilizado, a fim de garantir o cumprimento da função socioambiental da propriedade urbana;\nVI - estímulo à produção, por parte da iniciativa privada, de habitação voltada para o mercado popular, prioritariamente em zonas dotadas de infraestrutura;\nVII - diversificação das formas de acesso à Habitação de Interesse Social, prioritariamente em zonas dotadas de infraestrutura;\nVIII - estabelecimento de normas especiais de urbanização, edificação, uso e ocupação do solo para a eficaz implementação dos programas de regularização fundiária e urbanística de assentamentos constituídos por população de baixa renda;\nIX - estímulo ao desenvolvimento e à utilização de processos tecnológicos que garantam a melhoria da qualidade construtiva, a adequação ambiental, a acessibilidade e a redução dos custos da produção habitacional;\nX - inibição de novas ocupações irregulares nas áreas de preservação, recuperação e interesse ambiental, mediante a aplicação de normas e de instrumentos urbanísticos e de fiscalização;\nXI - implementação de programas integrados de recuperação urbano-ambiental das áreas não passíveis de urbanização e regularização fundiária;\nXII - consideração, para fins de realização do cadastro de programas e planos da política habitacional, do número de famílias, e não de imóveis, presentes nos assentamentos ocupados por população de baixa renda;\nXIII - consideração, nos programas habitacionais, do atendimento às famílias diagnosticadas como sendo moradoras de rua e das famílias que possuam pessoas com deficiência;\nXIV - estímulo à fiscalização no sistema habitacional em parceria com os próprios beneficiários;\nXV - garantia de alternativas habitacionais para a população removida das áreas de risco ou decorrentes de programas de recuperação e preservação ambiental e intervenções urbanísticas, com a participação das famílias na tomada de decisões e reassentamento prioritário em locais próximos às áreas de origem do assentamento;\nXVI - captação de recursos financeiros junto aos setores público e privado para o impulso da Política de Habitação e Regularização Fundiária;\nXVII - fortalecimento de processos democráticos na formulação, na implementação e no controle dos recursos públicos destinados à Política de Habitação e Regularização Fundiária, estabelecendo canais permanentes de participação das comunidades e da sociedade civil organizada nos processos de tomada de decisões;\nXVIII - articulação entre os diversos atores do setor público, em suas diversas esferas, o setor privado, as universidades, os movimentos sociais e a sociedade civil organizada, a fim de desenvolver alternativas sustentáveis de regularização fundiária e provisão habitacional.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A demarcação e a classificação desta Zeis Bom Jardim, no âmbito do Município de Fortaleza, são aquelas disciplinadas na Lei Complementar municipal n.º 76, de 18 de março de 2010, na Lei Complementar municipal n.º 62, de 2 de fevereiro de 2009 (Plano Diretor Participativo), e na Lei Complementar n.º 236, de 11 de agosto de 2017 (Parcelamento, Uso e Ocupação do Solo), e nas suas posteriores alterações.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As diretrizes e as conceituações referentes ao planejamento e à execução de programas que visem à construção de Habitação de Interesse Social - HIS - serão objeto de lei.\nParágrafo único. Fica autorizado, no âmbito da Zeis Bom Jardim, o desenvolvimento de Programas Habitacionais de Interesse Social - HIS - nas áreas não edificadas, não utilizadas ou subutilizadas, cujos critérios serão definidos em normativa específica a ser editada pelo Poder Executivo municipal, que, no caso de construção em Zeis, deverá considerar as especificidades de seu território.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "## CAPÍTULO II DOS PARÂMETROS URBANÍSTICOS\n## Seção I Das Disposições Preliminares\nArt. 5º O uso, o parcelamento e a ocupação do solo da área da Zona Especial de Interesse Social - Zeis Bom Jardim - obedecerão às normas e aos parâmetros estabelecidos nesta Lei Complementar, consoante previsto no art. 271 da Lei Complementar n.º 62, de 2 de fevereiro de 2009, e no art. 137 da Lei Complementar n.º 236, de 11 de agosto de 2017.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Fica assegurada a permanência das edificações que não se encontrem em conformidade com as normas estabelecidas nesta Lei Complementar e que tenham sido construídas até a data de sua publicação.\nParágrafo único. As edificações que não atendem aos parâmetros mínimos definidos por esta Lei Complementar devem receber melhorias habitacionais, com intervenções planejadas junto aos moradores, em processo participativo acompanhado pelo Conselho Gestor da Zeis Bom Jardim, com assistência técnica gratuita, conforme a Lei federal n.º 11.888, de 24 de dezembro de 2008, e de responsabilidade do poder público municipal.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O uso, o parcelamento e a ocupação do solo da área da Zeis Bom Jardim serão destinados prioritariamente à produção de Habitação de Interesse Social - HIS -, seja por iniciativa do poder público, seja de particulares, respeitando-se a ocupação consolidada pela população de baixa renda já existente no território.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º São partes integrantes desta Lei Complementar os seguintes anexos:\nI - Anexo 1: Mapa de Subzoneamento da Zeis Bom Jardim;\nII - Anexo 2: Mapa de Nomenclatura dos Setores e das Ruas Confinantes;\nIII - Anexo 3: Mapa de Imóveis Vazios e Subutilizados Acima de 400m2;\nIV - Anexo 4: Áreas e Dimensões Mínimas dos Compartimentos das Unidades Habitacionais.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º A definição de índices e parâmetros urbanísticos específicos para o parcelamento, a edificação, o uso e a ocupação do solo na Zeis Bom Jardim observa as seguintes diretrizes:\nI - garantia do direito à cidade, entendido como o direito à terra urbana, à moradia, ao saneamento ambiental, à infraestrutura urbana, ao transporte e aos serviços públicos, ao trabalho e ao lazer;\nII - gestão democrática por meio da participação da população e de associações representativas dos vários segmentos da comunidade na formulação, na execução e no acompanhamento de planos, programas e projetos para o território;\nIII - respeito à tipicidade e às características das formas de ocupação existentes, com a manutenção, sempre que possível, das edificações e do traçado urbano, quando da intervenção do poder público municipal;\nIV - ordenação e controle do uso do solo de forma a evitar a utilização inadequada dos imóveis urbanos, o parcelamento do solo, a edificação ou o uso inadequado em relação à infraestrutura, à retenção especulativa do imóvel urbano que resulte em sua subutilização ou não utilização e à poluição e/ou a degradação ambiental;\nV - o uso da propriedade urbana em prol do bem coletivo, da segurança, do bem-estar dos cidadãos e do equilíbrio ambiental.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. São objetivos desta Lei Complementar:\nI - determinar parâmetros urbanísticos especiais a serem aplicados na Zeis Bom Jardim, que incluem:\na) definições do índice de controle urbanístico para parcelamento, edificação, uso e ocupação do solo;\nb) definição do lote padrão, para os novos parcelamentos e as áreas mínimas e máximas de lotes;\nc) normas mínimas de construção das unidades habitacionais, para fins de moradia adequada;\nd) normas relativas ao remembramento de lote com proteção à habitação de interesse social;\ne) tipos de usos compatíveis dentro das Zeis, com proteção à Habitação de Interesse Social;\nf) definição de índices sobre uso de imóvel para fins comerciais, de acordo com as características da Zeis.\nII - promover e proteger a Habitação de Interesse Social na Zeis Bom Jardim;\nIII - proporcionar o direito à moradia adequada.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Para fins desta Lei Complementar, serão regulamentados os seguintes parâmetros urbanísticos para a área de ocupação consolidada da Zeis Bom Jardim:\nI - área máxima do lote;\nII - área mínima do lote;\nIII - gabarito;\nIV - testada mínima do lote;\nV - área livre mínima do lote.\nParágrafo único. Para fins de aplicação desta Lei Complementar, são adotadas as seguintes definições:\nI - área máxima do lote refere-se ao tamanho máximo em m2 (metro quadrado) que deve ser observado para fins de parcelamento do solo, desmembramento e remembramento de lotes dentro da Zeis Bom Jardim;\nII - área mínima do lote refere-se ao tamanho mínimo em m2 (metro quadrado) que deve ser observado para fins de parcelamento do solo, desmembramento e remembramento de lotes dentro da Zeis Bom Jardim;\nIII - gabarito é o limite máximo, expresso em pavimentos, estabelecido pela legislação urbanística para a altura das edificações de uma determinada área;\nIV - testada mínima do lote refere-se ao tamanho mínimo em metros de qualquer uma das faces do terreno voltada para o sistema viário já existente, projetado ou exigido em função do empreendimento a ser implantado;\nV - área livre do lote é a superfície do lote não ocupada pela edificação, considerando-se essa em sua projeção horizontal;\nVI - desmembramento é a subdivisão de gleba em lotes destinados à edificação, com aproveitamento do sistema viário existente, desde que não implique a abertura de novas vias e logradouros públicos nem o prolongamento, a modificação ou a ampliação dos já existentes;\nVII - remembramento é o agrupamento de lotes pertencentes a loteamentos para constituição de novos lotes.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. São definidas como Habitação de Interesse Social - HIS -, para os fins desta Lei Complementar, as iniciativas de construção de habitação, melhoria habitacional, regularização fundiária, urbanística e edilícia e oferta de infraestrutura básica dirigidas às famílias com faixa de renda entre 0 (zero) e 3 (três) salários mínimos vigentes no território municipal, produzidas pelo poder público, por associações habitacionais, por cooperativas habitacionais populares ou pela iniciativa privada destinadas prioritariamente ao reassentamento de famílias, necessário para a realização de intervenções de qualificação urbanística da Zeis Bom Jardim.\nParágrafo único. A demanda para HIS será definida pelo poder público municipal com a devida aprovação do Conselho Gestor da Zeis.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. Na Zona Especial de Interesse Social - Zeis Bom Jardim -, serão aplicados, principalmente, os seguintes instrumentos, dentre outros:\nI - parcelamento, edificação e utilização compulsórios;\nII - Imposto Predial e Territorial Urbano progressivo no tempo;\nIII - desapropriação para fins de reforma urbana;\nIV - consórcio imobiliário;\nV - direito de preempção;\nVI - direito de superfície;\nVII - zoneamento ambiental;\nVIII - transferência do direito de construir;\nIX - regularização fundiária;\nX - concessão especial de uso para fins de moradia;\nXI - concessão de direitos reais de uso;\nXII - usucapião especial de imóvel urbano;\nXIII - autorização de uso;\nXIV - cessão de posse;\nXV - assistência técnica e jurídica gratuita;\nXVI - legitimação fundiária;\nXVII - legitimação da posse;\nXVIII - demarcação urbanística.\nParágrafo único. Os instrumentos previstos nos incisos I, II, V e VIII do caput somente serão aplicados mediante prévia regulamentação por leis específicas baseadas no Plano Diretor Participativo, respeitadas as disposições da Lei federal n.º 10.257, de 10 de julho de 2001 (Estatuto da Cidade).\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. Para fins desta Lei Complementar, a Zeis Bom Jardim será subdividida nas seguintes categorias:\nI - Subzona 1 (SZ-1): caracterizada por núcleos habitacionais de interesse social precários do tipo mutirão ou favela, com concentração de lotes com área e testada menor que o restante da Zeis;\nII - Subzona 2 (SZ-2): caracterizada pela predominância da ocupação consolidada e intensa, com presença de lotes menores e mais ocupados, pela inexistência ou pela precariedade da infraestrutura e dos serviços urbanos e pela incidência de núcleos habitacionais de interesse social precários;\nIII - Subzona 3 (SZ-3): caracterizada pela presença de atributos ambientais relevantes que sofreram processo de degradação, pela inexistência ou pela precariedade da infraestrutura e dos serviços urbanos, principalmente de saneamento ambiental, pela carência de espaços públicos e pela incidência de núcleos habitacionais de interesse social precários;\nIV - Subzona 4 (SZ-4): caracterizada pela inexistência ou pela precariedade da infraestrutura e dos serviços urbanos, principalmente de saneamento ambiental, pela carência de equipamentos e pela incidência de núcleos habitacionais de interesse social precários, mas também pela predominância de lotes com dimensões maiores e espaços livres remanescentes de uso público ou privado;\nV - Subzona 5 (SZ-5): caracterizada pela incidência de loteamentos formais, pela ortogonalidade da malha e pela presença majoritária de lotes com dimensões maiores que o restante da Zeis, havendo, em geral, presença de imóveis não utilizados e/ou subutilizados e disponibilidade de serviços urbanos ou possibilidade de provimento desses serviços via rede geral, devido ao perfil viário relativamente amplo;\nVI - Subzona Ambiental (SZ-A): caracterizada por áreas não edificáveis que sofrem risco de alagamento. É destinada à preservação dos recursos hídricos e ao resguardo de áreas de infiltração e drenagem de águas pluviais.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. As novas edificações para fins de Habitação de Interesse Social na área da Zeis Bom Jardim estão dispensadas das exigências mínimas contidas na Lei Complementar n.º 236, de 11 de agosto de 2017, de:\nI - índice de aproveitamento;\nII - taxa de ocupação;\nIII - taxa de ocupação de subsolo;\nIV - recuo;\nV - fração do lote;\nVI - quantidade de vagas de estacionamento.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. Os projetos para regularização fundiária na Zeis Bom Jardim ficam dispensados das exigências urbanísticas para loteamento estabelecidas na legislação municipal, observando as normas e as diretrizes previstas no Plano Integrado de Regularização Fundiária da Zeis Bom Jardim.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. Os novos empreendimentos de Habitação de Interesse Social - HIS - a serem construídos na Subzona 1 devem obedecer às dimensões mínimas dos compartimentos internos das novas unidades habitacionais constantes no Anexo 4, integrante desta Lei Complementar.\nAs áreas mínima e máxima da unidade habitacional em novos empreendimentos de Habitação de Interesse Social são de, respectivamente, 40m² (quarenta metros quadrados) e 70m² (setenta metros quadrados), observando as dimensões mínimas dos compartimentos definidas no Anexo 4 desta Lei Complementar.\nPoderá ser adotada, para fins de iluminação e ventilação do banheiro, a construção de poços de iluminação com diâmetro mínimo de 0,6m (sessenta centímetros).\nOs sistemas de iluminação e ventilação não poderão interferir na rede de energia elétrica do logradouro.\nOs elementos construtivos da edificação não devem ultrapassar o alinhamento do lote.\nAs águas das chuvas captadas pelos telhados deverão ser conduzidas ao sistema de drenagem de águas pluviais, devendo haver implantação de tubulação de drenagem subterrânea ou apresentação de alternativas técnicas eficientes como, por exemplo, construção de reservatórios para reuso de água.\nAs unidades habitacionais destinadas às pessoas com deficiência motora serão projetadas atendendo à norma NBR 9050 da ABNT.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "## Seção II Dos parâmetros urbanísticos na Subzona 1 da Zeis Bom Jardim\nArt. 18. A Subzona 1 possui dois traçados na Zeis Bom Jardim, sendo o primeiro delimitado pela Rua Coronel Virgílio Nogueira, pela Rua Xavier da Silveira, pela Rua Zacarias Florindo e pela Rua Nova Conquista (setor Veneza/Daniel Castro); e o segundo, pela Rua José Maurício, pela Rua Cezarina Batista, pela Rua Alves Bezerra e pela Travessa Cezarina Batista II (setor Cezarina Batista).\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "Art. 19. O lote mínimo a ser considerado para a Subzona 1 da Zeis Bom Jardim é de 45m2 (quarenta e cinco metros quadrados).\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "Art. 20. Os imóveis deverão respeitar o gabarito máximo de 2 (dois) pavimentos, quais sejam, um térreo e um pavimento superior.\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "Art. 21. Os imóveis deverão respeitar a testada mínima de 3m (três metros), a fim de que se mantenham condições mínimas de habitabilidade.\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "Art. 22. Os imóveis deverão respeitar a área livre mínima de 5m2 (cinco metros quadrados), com intuito de garantir o escoamento de água e o bem-estar de seus residentes.\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "## Seção III Dos parâmetros urbanísticos na Subzona 2 da Zeis Bom Jardim\nArt. 23. A Subzona 2 abrange dois setores da Zeis Bom Jardim, sendo o primeiro delimitado pela Avenida Osório de Paiva, pela Rua Francisco Machado, pela Rua José Maurício e pela Rua Ipiranga (setor São Vicente Sul); e o segundo, pela Rua Nova Conquista, pela Rua Canal Leste, pela Rua Urucutuba e pela Rua Valdemar Paes (setor Pantanal).\n"
+      },
+      "art-0024": {
+       "label": "Art. 24",
+       "kind": "article",
+       "text": "Art. 24. O lote mínimo a ser considerado para a Subzona 2 da Zeis Bom Jardim é de 50m2 (cinquenta metros quadrados).\n"
+      },
+      "art-0025": {
+       "label": "Art. 25",
+       "kind": "article",
+       "text": "Art. 25. Os imóveis deverão respeitar o gabarito máximo de 3 (três) pavimentos, quais sejam, um térreo e até dois pavimentos superiores.\n"
+      },
+      "art-0026": {
+       "label": "Art. 26",
+       "kind": "article",
+       "text": "Art. 26. Os imóveis deverão respeitar a testada mínima de 4 (quatro) metros, a fim de que se mantenham condições mínimas de habitabilidade.\n"
+      },
+      "art-0027": {
+       "label": "Art. 27",
+       "kind": "article",
+       "text": "Art. 27. Os imóveis deverão respeitar a área livre mínima de 6m2 (seis metros quadrados), com intuito de garantir o escoamento de água e o bem-estar de seus residentes.\n"
+      },
+      "art-0028": {
+       "label": "Art. 28",
+       "kind": "article",
+       "text": "## Seção IV Dos parâmetros urbanísticos na Subzona 3 da Zeis Bom Jardim\nArt. 28. A Subzona 3 abrange dois setores da Zeis Bom Jardim, sendo o primeiro delimitado pela Rua General Rabelo, pela Rua Francisco Machado, pela Rua Maria Núbia Araújo Cavalcante e pela Rua Cristo Rei (setor Nova Canudos); e o segundo, pela Rua Urucutuba, pela Rua Verdes Mares, pela Rua Nova Friburgo, pela Rua Franciscano e pela Rua Maria Núbia Araújo Cavalcante (setor Ocupação da Paz).\n"
+      },
+      "art-0029": {
+       "label": "Art. 29",
+       "kind": "article",
+       "text": "Art. 29. O lote mínimo a ser considerado para a Subzona 3 da Zeis Bom Jardim é de 55m² (cinquenta e cinco metros quadrados).\n"
+      },
+      "art-0030": {
+       "label": "Art. 30",
+       "kind": "article",
+       "text": "Art. 30. Os imóveis deverão respeitar o gabarito máximo de 2 (dois) pavimentos, quais sejam, um térreo e um pavimento superior.\n"
+      },
+      "art-0031": {
+       "label": "Art. 31",
+       "kind": "article",
+       "text": "Art. 31. Os imóveis deverão respeitar a testada mínima de 4m (quatro metros), a fim de que se mantenham condições mínimas de habitabilidade.\n"
+      },
+      "art-0032": {
+       "label": "Art. 32",
+       "kind": "article",
+       "text": "Art. 32. Os imóveis deverão respeitar a área livre mínima de 10m2 (dez metros quadrados), com intuito de garantir o escoamento de água e o bem-estar de seus residentes.\n"
+      },
+      "art-0033": {
+       "label": "Art. 33",
+       "kind": "article",
+       "text": "## Seção V Dos parâmetros urbanísticos na Subzona 4 da Zeis Bom Jardim\nArt. 33. A Subzona 4 abrange dois setores da Zeis Bom Jardim, sendo o primeiro delimitado pela Rua Urucutuba, pela Rua Maria Núbia Araújo Cavalcante, pela Rua Ipiranga e pela Rua Coronel Virgílio Nogueira (setor Marrocos); e o segundo pela Rua Nova Conquista, pela Rua Maria Júlia Rocha, pela Rua Nova Friburgo e pela Rua Verdes Mares (setor Santo Amaro II).\n"
+      },
+      "art-0034": {
+       "label": "Art. 34",
+       "kind": "article",
+       "text": "Art. 34. O lote mínimo a ser considerado para as Zeis é de 60m2 (sessenta metros quadrados).\n"
+      },
+      "art-0035": {
+       "label": "Art. 35",
+       "kind": "article",
+       "text": "Art. 35. Os imóveis deverão respeitar o gabarito máximo de 2 (dois) pavimentos, qual seja, um térreo e um pavimento superior.\n"
+      },
+      "art-0036": {
+       "label": "Art. 36",
+       "kind": "article",
+       "text": "Art. 36. Os imóveis deverão respeitar a testada mínima de 4m (quatro metros), a fim de que se mantenham condições mínimas de habitabilidade.\n"
+      },
+      "art-0037": {
+       "label": "Art. 37",
+       "kind": "article",
+       "text": "Art. 37. Os imóveis deverão respeitar a área livre mínima de 10m2 (dez metros quadrados), com intuito de garantir o escoamento de água e o bem-estar de seus residentes.\n"
+      },
+      "art-0038": {
+       "label": "Art. 38",
+       "kind": "article",
+       "text": "## Seção VI Dos parâmetros urbanísticos na Subzona 5 da Zeis Bom Jardim\nArt. 38. A Subzona 5 abrange quatro setores da Zeis Bom Jardim, sendo o primeiro e o segundo delimitados pela Rua Coronel Virgílio Nogueira, pela Rua Bom Jesus, pela Rua Samaria, pela Rua Nova Conquista, pela Rua Canal Leste e pela Rua Urucutuba (setores Santa Cecília e NE); e os terceiro e quarto pela Rua General Osório de Paiva, pela Rua Francisco Machado, pela Rua General Rabelo, pela Rua Cristo Rei, pela Rua Maria Núbia Araújo Cavalcante, pela Rua Franciscano e pela Rua Nova Friburgo (setores Santo Amaro I e São Vicente Norte).\n"
+      },
+      "art-0039": {
+       "label": "Art. 39",
+       "kind": "article",
+       "text": "Art. 39. O lote mínimo a ser considerado para as Zeis é de 70m2 (setenta metros quadrados).\n"
+      },
+      "art-0040": {
+       "label": "Art. 40",
+       "kind": "article",
+       "text": "Art. 40. Os imóveis deverão respeitar o gabarito máximo de 3 (três) pavimentos, qual seja, um térreo e dois pavimentos superiores.\n"
+      },
+      "art-0041": {
+       "label": "Art. 41",
+       "kind": "article",
+       "text": "Art. 41. Os imóveis deverão respeitar a testada mínima de 4m (quatro metros), a fim de que se mantenham condições mínimas de habitabilidade.\n"
+      },
+      "art-0042": {
+       "label": "Art. 42",
+       "kind": "article",
+       "text": "Art. 42. Os imóveis deverão respeitar a área livre mínima de 10m2 (dez metros quadrados), com intuito de garantir o escoamento de água e o bem-estar de seus residentes.\n"
+      },
+      "art-0043": {
+       "label": "Art. 43",
+       "kind": "article",
+       "text": "## Seção VII Dos parâmetros urbanísticos na Subzona Ambiental da Zeis Bom Jardim\nArt. 43. A Subzona Ambiental está delimitada pela adaptação das Zonas de Preservação Ambiental da Zeis Bom Jardim às vias existentes, conforme o Anexo 1.\n"
+      },
+      "art-0044": {
+       "label": "Art. 44",
+       "kind": "article",
+       "text": "Art. 44. É vedado o loteamento na SZ-A, devendo ser mantida 100% da permeabilidade do solo.\n"
+      },
+      "art-0045": {
+       "label": "Art. 45",
+       "kind": "article",
+       "text": "## CAPÍTULO III DO REMEMBRAMENTO E DESMEMBRAMENTO DE LOTES\nArt. 45. Os lotes resultantes de desmembramento deverão obedecer aos parâmetros definidos nesta Lei Complementar.\n"
+      },
+      "art-0046": {
+       "label": "Art. 46",
+       "kind": "article",
+       "text": "Art. 46. Fica vedado o remembramento de lotes que resulte em área maior que 150m2 (cento e cinquenta metros quadrados) para o uso residencial unifamiliar.\nParágrafo único. Fica permitido o remembramento de lotes destinados a empreendimentos de Habitação de Interesse Social multifamiliares que resultem em área superior ao tamanho máximo do lote estabelecido nesta Lei Complementar em até 4 (quatro) vezes, desde que respeitados os tamanhos máximo e mínimo de cada unidade habitacional definidos nesta Lei Complementar.\n"
+      },
+      "art-0047": {
+       "label": "Art. 47",
+       "kind": "article",
+       "text": "## CAPÍTULO IV DOS OUTROS USOS COMPATÍVEIS COM HABITAÇÃO DE INTERESSE SOCIAL\nArt. 47. É permitido o uso misto na Zeis Bom Jardim, desde que associado ao uso de Habitação de Interesse Social.\nParágrafo único. Compreende-se como uso misto aquele constituído pelo uso residencial e não residencial não incômodo, na mesma edificação ou lote.\n"
+      },
+      "art-0048": {
+       "label": "Art. 48",
+       "kind": "article",
+       "text": "Art. 48. O uso misto poderá ser permitido para uso comercial e/ou de serviços para geração de trabalho e renda dos beneficiários, nas modalidades de:\nI - Comércio e Serviços (CS);\nII - Prestação de Serviços (PS);\nIII - Serviços de Alimentação e Lazer (SAL);\nIV - Serviços Pessoais (SP);\nV - Serviços de Oficinas e Especiais (SOE);\nVI - Serviços bancários e afins (SB);\nVII - Serviços de utilidade pública (SUP);\nVIII - Serviços de saúde (SS);\nIX - Serviço de educação (SE).\nParágrafo único. Em lotes de tamanho superior a 150m2 (cento e cinquenta metros quadrados), admite-se o uso misto até o limite máximo de 50% (cinquenta por cento) da área total do terreno para outros usos, desde que não incômodos ao uso de HIS.\n"
+      },
+      "art-0049": {
+       "label": "Art. 49",
+       "kind": "article",
+       "text": "Art. 49. Nos empreendimentos de HIS, será permitida a construção de unidades para uso comercial e/ou de serviços para geração de trabalho e renda dos beneficiários.\nParágrafo único. Nos empreendimentos de HIS, será admitido um percentual de, no máximo, 30% (trinta por cento) da área total do terreno para outros usos, desde que não incômodos ao uso de HIS.\n"
+      },
+      "art-0050": {
+       "label": "Art. 50",
+       "kind": "article",
+       "text": "Art. 50. Nas áreas atualmente ocupadas com uso não residencial, será permitido permanecer o mesmo uso.\nEste dispositivo não se aplica para os lotes não utilizados ou subutilizados.\nNo sentido de garantir que o território da Zeis seja destinado prioritariamente para o uso de Habitação de Interesse Social, projetos de outros usos compatíveis com Habitação de Interesse Social devem contar com a anuência do Conselho Gestor da Zeis.\n"
+      },
+      "art-0051": {
+       "label": "Art. 51",
+       "kind": "article",
+       "text": "## CAPÍTULO V DOS IMÓVEIS NÃO UTILIZADOS, SUBUTILIZADOS E PRODUÇÃO DE HABITAÇÃO DE INTERESSE SOCIAL\nArt. 51. Consideram-se imóveis não edificados ou subutilizados da Zeis aqueles cuja área seja igual ou superior a 400m2 (quatrocentos metros quadrados) e que estejam situados em área passível de ocupação, descritos no Anexo 3.\n"
+      },
+      "art-0052": {
+       "label": "Art. 52",
+       "kind": "article",
+       "text": "Art. 52. Nos imóveis vazios ou subutilizados, somente serão autorizados empreendimentos de HIS ou demais usos relacionados estabelecidos nesta Lei Complementar, desde que devidamente aprovados pelo Conselho Gestor da Zeis Bom Jardim.\nPara fins desta Lei Complementar, equipamentos de educação, cultura, saúde, assistência social, assim como demais equipamentos públicos necessários ao bem-estar da população moradora da Zeis, caracterizam-se como usos relacionados à Habitação de Interesse Social.\nO projeto de equipamentos relacionados à Habitação de Interesse Social a serem implantados na Zeis Bom Jardim deve obedecer aos parâmetros urbanísticos da zona em que está inserida a Zeis.\n"
+      },
+      "art-0053": {
+       "label": "Art. 53",
+       "kind": "article",
+       "text": "## CAPÍTULO VI DAS DISPOSIÇÕES FINAIS\nArt. 53. Intervenções urbanísticas que impliquem o reassentamento de uma ou mais famílias somente poderão ser realizadas respeitando normas gerais de proteção à dignidade humana, à proteção e à segurança das pessoas envolvidas, por meio de processo de solução negociada.\n"
+      },
+      "art-0054": {
+       "label": "Art. 54",
+       "kind": "article",
+       "text": "Art. 54. No caso de necessidade de reassentamento, acordada com a população envolvida e com a intermediação do Conselho Gestor e do fórum das Zeis, as novas unidades habitacionais devem ser construídas prioritariamente dentro da Subzona 5 e dos demais terrenos identificados no Anexo 3.\nParágrafo único. Em caso de impossibilidade do atendimento à proposição do caput desse artigo, para o reassentamento, deverão ser utilizados os terrenos vazios indicados no Plano Urbanístico da Zeis Bom Jardim.\n"
+      },
+      "art-0055": {
+       "label": "Art. 55",
+       "kind": "article",
+       "text": "Art. 55. Os demais parâmetros de uso, parcelamento e ocupação do solo não definidos nesta Lei Complementar obedecerão ao disposto no Plano Urbanístico da Zeis Bom Jardim, que subsidiará o plano de regularização fundiária.\n"
+      },
+      "art-0056": {
+       "label": "Art. 56",
+       "kind": "article",
+       "text": "Art. 56. Esta Lei Complementar entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 24 DE OUTUBRO DE 2025.\nEvandro Sá Barreto Leitão Prefeito Municipal de Fortaleza LEI COMPLEMENTAR Nº 447, DE 24 DE OUTUBRO DE 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 447, de 24 de outubro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-00440",
+   "short": "LC 440/2025",
+   "title": "Lei Complementar nº 440, de 24 de outubro de 2025",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14280",
+   "first_law": "lc-2025-00440",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-10-28",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2025/14280/lc_440_plc_0042-20.pdf",
+     "sha256": "b41da24a83c5ba47311b72c851f3996afb4cb62457b760ff9302ef0a6c6d9c0c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 440, DE 24 DE OUTUBRO DE 2025 Dispõe sobre a instituição e a definição de normas de parcelamento, uso e ocupação do solo da Zona Especial de Interesse Social - Zeis Pici, em conformidade com a Lei Complementar n.º 62, de 2 de fevereiro de 2009 (PDPFor), e dá outras providências.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI COMPLEMENTAR:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DISPOSIÇÕES GERAIS\nArt. 1º Consideram-se Zeis as porções do território, de propriedade pública ou privada, destinadas prioritariamente à promoção da regularização urbanística e fundiária dos assentamentos habitacionais predominantemente de baixa renda existentes e consolidados, conforme Lei Complementar n.º 62/2009, Lei Complementar n.º 236/2017 e Lei federal n.º 10.257/2001, estando sujeitas a critérios especiais de edificação, parcelamento, uso e ocupação do solo dispostos nesta Lei Complementar.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º São diretrizes da política de habitação e regularização fundiária que orientam as Zonas Especiais de Interesse Social - Zeis 1:\nI - democratização do acesso à terra urbana e à moradia digna a todos os habitantes da cidade e, em especial, à população de baixa renda, com melhoria das condições de habitabilidade, acessibilidade, preservação ambiental, qualificação dos espaços urbanos e oferta de serviços públicos;\nII - articulação entre a política de habitação e regularização fundiária e as demais políticas setoriais na efetivação de políticas públicas inclusivas, com atenção especial aos grupos sociais vulneráveis;\nIII - cumprimento da função socioambiental da terra urbana de forma a produzir lotes urbanizados e novas habitações em locais adequados do ponto de vista urbanístico e ambiental, proporcionando a redução progressiva do déficit e da inadequação habitacional;\nIV - respeito às normas e aos princípios de proteção dos direitos humanos e fundamentais, em especial o direito social à moradia, garantindo a adequação cultural, social, econômica, ambiental e urbanística da política habitacional;\nV - indução da utilização do solo urbano não edificado, subutilizado ou não utilizado, a fim de garantir o cumprimento da função socioambiental da propriedade urbana;\nVI - estímulo à produção, por parte da iniciativa privada, de habitação voltada para o mercado popular, prioritariamente em zonas dotadas de infraestrutura;\nVII - diversificação das formas de acesso à habitação de interesse social, prioritariamente em zonas dotadas de infraestrutura;\nVIII - estabelecimento de normas especiais de urbanização, edificação, uso e ocupação do solo, para a eficaz implementação dos programas de regularização fundiária e urbanística de assentamentos constituídos por população de baixa renda;\nIX - estímulo ao desenvolvimento e à utilização de processos tecnológicos que garantam a melhoria da qualidade construtiva, a adequação ambiental, a acessibilidade e a redução dos custos da produção habitacional;\nX - inibição de novas ocupações irregulares nas áreas de preservação, recuperação e interesse ambiental, mediante a aplicação de normas e de instrumentos urbanísticos e de fiscalização;\nXI - implementação de programas integrados de recuperação urbano-ambiental das áreas não passíveis de urbanização e regularização fundiária;\nXII - consideração, para fins de realização do cadastro de programas e planos da política habitacional, do número de famílias, e não de imóveis, presentes nos assentamentos ocupados por população de baixa renda;\nXIII - consideração, nos programas habitacionais, do atendimento às famílias diagnosticadas como sendo moradoras de rua e das famílias que possuam pessoas com deficiência;\nXIV - estímulo à fiscalização no sistema habitacional em parceria com os próprios beneficiários;\nXV - garantia de alternativas habitacionais para a população removida das áreas de risco ou decorrentes de programas de recuperação e preservação ambiental e intervenções urbanísticas, com a participação das famílias na tomada de decisões e reassentamento prioritário em locais próximos às áreas de origem do assentamento;\nXVI - captação de recursos financeiros junto aos setores público e privado para o impulso da Política de Habitação e Regularização Fundiária;\nXVII - fortalecimento de processos democráticos na formulação, na implementação e no controle dos recursos públicos destinados à Política de Habitação e Regularização Fundiária, estabelecendo canais permanentes de participação das comunidades e da sociedade civil organizada nos processos de tomada de decisões;\nXVIII - articulação entre os diversos atores do setor público em suas diversas esferas, o setor privado, as universidades, os movimentos sociais e a sociedade civil organizada, a fim de desenvolver alternativas sustentáveis de regularização fundiária e provisão habitacional.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A demarcação e a classificação desta Zeis Pici, no âmbito do Município de Fortaleza, são aquelas disciplinadas na Lei Complementar Municipal n.º 76/2010, Lei Complementar Municipal n.º 62/2009, do Plano Diretor Participativo, e na Lei Complementar n.º 236/2017, do Parcelamento, Uso e Ocupação do Solo, e suas posteriores alterações.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As diretrizes e conceituações referentes ao planejamento e à execução de programas que visem à construção de Habitação de Interesse Social - HIS e Habitação de Mercado Popular - HMP serão objeto de lei.\nParágrafo único. Fica autorizado, no âmbito da Zeis Pici, o desenvolvimento de Programas Habitacionais de Interesse Social - HIS e de Habitação de Mercado Popular - HMP nas áreas não edificadas, não utilizadas ou subutilizadas, cujos critérios serão definidos em normativa específica a ser editada pelo Poder Executivo Municipal, que, no caso de construção em Zeis, deverá considerar as especificidades de seu território.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "## CAPÍTULO II DOS PARÂMETROS URBANÍSTICOS\n## Seção I Das Disposições Preliminares\nArt. 5º O uso e a ocupação do solo da área da Zeis Pici - tipo 1 obedecerão às normas e aos parâmetros estabelecidos nesta Lei Complementar, consoante ao previsto na Lei Complementar n.º 62, de 2 de fevereiro de 2009, e na Lei Complementar n.º 236, de 11 de agosto de 2017.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Fica assegurada a permanência das edificações que não se encontrem em conformidade com as normas estabelecidas nesta Lei Complementar e que tenham sido construídas até a data de sua publicação.\nParágrafo único. As edificações que não atendem aos parâmetros mínimos definidos por esta Lei Complementar devem receber melhorias habitacionais, com intervenções planejadas junto aos moradores, em processo participativo acompanhado pelo Conselho Gestor da Zeis Pici, com assistência técnica gratuita, conforme a Lei federal n.º 11.888/2008, e de responsabilidade do poder público municipal.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O uso e a ocupação do solo da área da Zeis Pici serão destinados prioritariamente à produção de Habitação de Interesse Social (HIS), seja por iniciativa do poder público ou de particulares, respeitando-se a ocupação pela população de baixa renda já existente no território.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º São partes integrantes desta Lei Complementar os seguintes anexos:\nI - Anexo 1: Subzoneamento da Zeis Pici;\nII - Anexo 2: Áreas e dimensões mínimas dos compartimentos das unidades habitacionais.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º A definição de índices e parâmetros urbanísticos específicos para o parcelamento, a edificação, o uso e a ocupação do solo na Zeis Pici deve observar as seguintes diretrizes:\nI - garantia do direito à cidade, entendido como o direito à terra urbana, à moradia, ao saneamento ambiental, à infraestrutura urbana, ao transporte e aos serviços públicos, ao trabalho e ao lazer;\nII - gestão democrática por meio da participação da população e de associações representativas dos vários segmentos da comunidade na formulação, execução e acompanhamento de planos, programas e projetos para o território;\nIII - respeito ao território do Bairro Pici e às características das formas de ocupação existentes, com a manutenção, sempre que possível, das edificações e do traçado urbano, quando da intervenção do poder público municipal;\nIV - ordenação e controle do uso do solo de forma a evitar a utilização inadequada dos imóveis urbanos, parcelamento do solo, edificação ou uso inadequado em relação à infraestrutura, de forma a inibir a especulação imobiliária no território, evitando o processo de expulsão dos moradores e a subutilização ou não utilização do imóvel urbano e a poluição e/ou degradação ambiental;\nV - o uso da propriedade urbana em prol do bem coletivo, da segurança, do bem-estar dos cidadãos e do equilíbrio ambiental.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. São objetivos desta Lei Complementar:\nI - determinar parâmetros urbanísticos especiais a serem aplicados na Zeis Pici, que incluem:\na) definições do índice de controle urbanístico para parcelamento, edificação, uso e ocupação do solo;\nb) definição do lote padrão, para os novos parcelamentos, áreas mínimas e máximas de lotes;\nc) normas mínimas de construção das unidades habitacionais, para fins de moradia adequada;\nd) normas relativas ao remembramento de lote com proteção à habitação de interesse social;\ne) tipos de usos compatíveis dentro das Zeis, com proteção à habitação de interesse social;\nf) definição de índices sobre uso de imóvel para fins comerciais, de acordo com as características da Zeis.\nII - promover e proteger a habitação de interesse social na Zeis Pici;\nIII - proporcionar o direito à moradia adequada.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Para fins de aplicação desta Lei Complementar, são adotadas as seguintes definições:\nI - área máxima e mínima do lote refere-se ao tamanho máximo e mínimo do lote em m2 que deve ser observado para fins de parcelamento do solo, desmembramento e remembramento de lotes dentro da Zeis Pici;\nII - testada é qualquer uma das faces do terreno voltada para o sistema viário já existente, projetado ou exigido em função do empreendimento a ser implantado;\nIII - gabarito é o limite máximo, expresso em metros ou em pavimentos, estabelecido pela legislação urbanística para a altura das edificações de uma determinada área;\nIV - recuo é a distância medida entre o limite externo da projeção da edificação no plano horizontal e a divisa do lote;\nV - taxa de ocupação é o percentual utilizado pela edificação em relação à área total do terreno, considerando apenas sua projeção horizontal, não sendo computados nesta projeção os elementos componentes das fachadas;\nVI - taxa de permeabilidade é a relação entre a soma de todas as áreas permeáveis do lote ou gleba e a área total do lote ou gleba, permanecendo totalmente livre de qualquer edificação e a área total deles;\nVII - índice de aproveitamento máximo é o número que, multiplicado pela área do terreno, resulta na área máxima de construção computável;\nVIII - pavimento é o espaço da edificação, fechado ou vazado, compreendido entre dois pisos sucessivos ou entre um piso e a cobertura;\nIX - remembramento é o agrupamento de lotes pertencentes a loteamentos para constituição de novos lotes;\nX - desmembramento é a subdivisão de uma gleba em lotes destinados à edificação, com aproveitamento do sistema viário existente, desde que não implique a abertura de novas vias e logradouros públicos, nem prolongamento, modificação ou ampliação dos já existentes.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. É definida como Habitação de Interesse Social (HIS), para os fins desta Lei Complementar, as iniciativas de construção de habitação, melhoria habitacional, regularização fundiária, urbanística e edilícia e oferta de infraestrutura básica dirigidas às famílias com faixa de renda entre zero e 3 (três) salários mínimos vigentes no território municipal, produzidas pelo poder público, associações habitacionais, cooperativas habitacionais populares ou pela iniciativa privada destinada prioritariamente ao reassentamento de famílias necessário para a realização de intervenções de qualificação urbanística da Zeis Pici.\nParágrafo único. A demanda para HIS será definida pelo poder público municipal com a devida aprovação do Conselho Gestor da Zeis.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. Na Zona Especial de Interesse Social - Zeis Pici, serão aplicados, principalmente e dentre outros, os seguintes instrumentos:\nI - parcelamento, edificação e utilização compulsórios;\nII - Imposto Predial e Territorial Urbano progressivo no tempo;\nIII - desapropriação para fins de reforma urbana;\nIV - consórcio imobiliário;\nV - direito de preempção;\nVI - direito de superfície;\nVII - transferência do direito de construir;\nVIII - regularização fundiária;\nIX - concessão de direito especial para fins de moradia;\nX - concessão de direito real de uso;\nXI - legitimação da posse;\nXII - legitimação fundiária;\nXIII - demarcação urbanística;\nXIV - termo de ocupação;\nXV - cessão de uso.\nParágrafo único. Os instrumentos previstos nos incisos I, II, V e VII do caput somente serão aplicados mediante prévia regulamentação por leis especificas baseadas no Plano Diretor Participativo, respeitadas as disposições da Lei federal n.º 10.257/2001 (Estatuto da Cidade).\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. Para fins desta Lei Complementar, a Zeis Pici será subdividida nas seguintes categorias:\nI - Subzona 1 (SZ-1) - Área de ocupação consolidada: caracterizada pela alta densidade construtiva, predominância de uso habitacional, carência de espaços livres e insuficiência de serviços de infraestrutura;\nII - Subzona 2 (SZ-2) - Área de ocupação não consolidada: caracterizada pela baixa densidade populacional e construtiva, predominância de usos institucionais, serviços e concentração de terrenos vazios ou subutilizados, disponibilidade de espaços livres significativos e vocação para provisão de habitação de interesse social.\nParágrafo único. A delimitação espacial das subzonas encontra-se descrita no Anexo 1.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. Os projetos para regularização fundiária na Zeis Pici ficam dispensados das exigências urbanísticas para loteamento estabelecidas na legislação municipal, observando as normas e as diretrizes previstas no plano integrado de regularização fundiária da Zeis Pici.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "## Seção II Dos Parâmetros Urbanísticos na Subzona 1\nArt. 16. As novas edificações para fins de habitação de interesse social na Subzona 1 (SZ-1) - Área de Ocupação Consolidada da Zeis Pici estão dispensadas das exigências mínimas contidas na Lei Complementar n.º 236/2017 de:\nI - índice de aproveitamento;\nII - taxa de ocupação;\nIII - taxa de permeabilidade;\nIV - taxa de ocupação de subsolo;\nV - recuo;\nVI - quantidade de vagas de estacionamento.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. O lote a ser considerado na Subzona 1 - Área de Ocupação Consolidada da Zeis Pici deve atender aos seguintes parâmetros:\nI - área mínima de 35m²;\nII - testada mínima de 3,5m;\nIII - gabarito máximo das edificações de 3 pavimentos.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18. As edificações na Subzona 1 da Zeis Pici deverão respeitar o gabarito máximo de 3 pavimentos, quais sejam, um térreo e até 2 pavimentos superiores.\nParágrafo único. A construção de novos pavimentos deverá ser acompanhada por assistência técnica especializada, devendo a população de baixa renda solicitar assistência técnica gratuita, prevista na Lei federal n.º 11.888/2008, à Prefeitura Municipal de Fortaleza.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "## Seção III Dos Parâmetros Urbanísticos na Subzona 2\nArt. 19. As novas edificações para fins de habitação de interesse social na Subzona 2 (SZ-2) - Área de ocupação não consolidada da Zeis Pici deverão obedecer aos parâmetros de parcelamento, uso e ocupação do solo definidos nesta Lei Complementar.\nParágrafo único. Os projetos de HIS na Subzona 2 ficam dispensados das exigências mínimas de parcelamento, uso e ocupação do solo contidas na Lei Complementar n.º 236/2017.\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "Art. 20. Na Subzona 2 - na área de ocupação não consolidada, destina-se prioritariamente à produção de HIS por meio das tipologias unifamiliar e/ou multifamiliar, vertical ou horizontal, para o uso residencial e/ou misto, nos seguintes termos:\nI - tipologia unifamiliar correspondente à produção de uma unidade habitacional por lote;\nII - tipologia multifamiliar correspondente à produção de 2 (duas) ou mais unidades habitacionais por lote, podendo ser:\na) conjunto horizontal, formado por edificações agrupadas horizontalmente, total ou parcialmente, executadas com ou sem acesso comum à via de circulação;\nb) conjunto vertical, formado por 1 (uma) ou mais edificações verticais, com ou sem acesso comum à via de circulação.\nParágrafo único. Os empreendimentos habitacionais de interesse social acima de 300 (trezentas) unidades serão analisados como projeto especial, conforme art.\n75, Anexo 5, Tabela 5.1 (Subgrupo Residencial - R) da Lei Complementar n.º 13.044/2017 (Lei de Uso e Ocupação do Solo).\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "Art. 21. Os empreendimentos de HIS na Subzona 2 deverão atender aos seguintes parâmetros construtivos:\nI - área útil mínima e máxima da unidade habitacional unifamiliar de 35m2 a 70m²;\nII - área útil mínima da unidade habitacional multifamiliar de 48m2 a 70m2.\nAs áreas e as dimensões mínimas dos compartimentos das unidades habitacionais estão estabelecidas no Anexo 2 desta Lei Complementar.\nConsidera-se área útil somente a área coberta de uso privativo da unidade habitacional calculada de acordo com as normas técnicas da Associação Brasileira de Normas Técnicas (ABNT), não sendo considerada a área da vaga de estacionamento coberta, quando houver.\nAs unidades habitacionais destinadas às pessoas com deficiência motora serão projetadas atendendo a norma NBR 9050 da ABNT.\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "Art. 22. O sistema viário dos empreendimentos de HIS na Subzona 2 deverá obedecer aos seguintes parâmetros:\nI - quando vias de trânsito local, 8,20m (oito metros e vinte centímetros), com mobiliário (postes, bancos, canteiros etc.), observadas as dimensões mínimas de:\na) 1,20m (um metro e vinte centímetros) de largura para as calçadas sem mobiliário;\nb) 1,70m (um metro e setenta centímetros) de largura para as calçadas com mobiliário;\nc) 5,30m (cinco metros e trinta centímetros) para o leito carroçável.\nII - quando de veículos e pedestres, 6,5m (seis metros e cinquenta centímetros), observadas as dimensões mínimas de:\na) 1,20m (um metro e vinte centímetros) de largura para as calçadas de cada lado;\nb) 1,70m (um metro e setenta centímetros) de largura do lado que existir um poste de iluminação ou mobiliário urbano do tipo;\nc) 3,60m (três metros e sessenta centímetros) para o leito carroçável.\nIII - quando vias de pedestres ou mistas com acesso restrito de veículos aos lotes confrontantes e veículos de serviços, com largura mínima de 5,00m (cinco metros).\nAs vias mistas serão destinadas, preponderantemente, à circulação de pedestres, devendo ser projetadas de forma a permitir a circulação de veículos leves e de passageiros apenas para acesso aos lotes.\nAs vias de pedestres deverão ter traçado que permita que a distância máxima a ser percorrida entre qualquer edificação e uma via local, coletora ou arterial seja de 50,00m (cinquenta metros).\nAs vias de pedestres ou mistas poderão ser implantadas como calçadão, sem leito carroçável.\nOs passeios devem ter largura mínima de 1,20m (um metro e vinte centímetros) e 1,70m (um metro e setenta centímetros) quando implantado mobiliário urbano e poste de iluminação, excetuando-se o disposto no inciso III do caput deste artigo.\nPasseio externo (lindeiro às vias externas do conjunto) com largura mínima de 2,00m.\nEm todas as vias de que trata esse artigo, devem ser observadas as condições de acessibilidade para as pessoas com deficiência motora e visual, tais como rebaixamento de calçadas com seus correspondentes em todas as esquinas e nas unidades habitacionais destinadas a pessoas com deficiência.\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "## Subseção I Da Unidade Unifamiliar\nArt. 23. Ficam definidos os seguintes parâmetros urbanísticos para a implantação da tipologia residencial unifamiliar destinada à HIS em Zeis 3:\nI - taxa de ocupação: 80% (oitenta por cento);\nII - taxa de permeabilidade: 15% (quinze por cento);\nIII - índice de aproveitamento máximo: 1,8;\nIV - recuo obrigatório de frente: 1,5 metros;\nV - recuo obrigatório de fundo de 2 metros;\nVI - recuo lateral de 1,5 metros;\nVII - gabarito máximo permitido será de 2 (dois) pavimentos;\nVIII - área mínima do lote 72 m2.\nSerão dispensados os recuos laterais, salvo quando não houver possibilidade de ventilação e iluminação, ainda que zenital.\nPoderá ser adotada, para fins de iluminação e ventilação do banheiro, a construção de poços de iluminação com diâmetro mínimo de 0,60 m (sessenta centímetros).\nO sistema de iluminação e ventilação não poderá interferir na rede de energia elétrica do logradouro.\nOs elementos construtivos da edificação não devem ultrapassar o alinhamento do lote.\nAs águas das chuvas captadas pelos telhados deverão ser conduzidas ao sistema de drenagem de águas pluviais, devendo haver implantação de tubulação de drenagem subterrânea ou apresentação de alternativas técnicas eficientes, por exemplo, construção de reservatórios para reuso de água.\n"
+      },
+      "art-0024": {
+       "label": "Art. 24",
+       "kind": "article",
+       "text": "## Subseção II Do Conjunto Multifamiliar Horizontal\nArt. 24. Ficam definidos os seguintes parâmetros urbanísticos para o conjunto multifamiliar horizontal de uso residencial ou misto destinado à HIS em Zeis 3 (ver Anexo 1, Tabela 2):\nI - taxa de ocupação: 80% (oitenta por cento);\nII - taxa de permeabilidade: 30% (trinta por cento);\nIII - índice de aproveitamento máximo: 1,8;\nIV - gabarito máximo permitido será de 2 (dois) pavimentos;\nV - recuo obrigatório de fundo de 2m (dois metros);\nVI - recuo de frente de 3m (três metros);\nVII - recuo lateral de 3m (três metros);\nVIII - a distância entre blocos não poderá ser menor que 6,00m (seis metros), permitida a incorporação de passeio de pedestres entre eles.\nNos casos do inciso III, ficam os empreendedores dispensados de arcar com os ônus de outorga do direito de construir.\nO comprimento máximo dos blocos não poderá ultrapassar 30m (trinta metros), e a distância entre estes não poderá ser inferior a 6,00m (seis metros).\n"
+      },
+      "art-0025": {
+       "label": "Art. 25",
+       "kind": "article",
+       "text": "Art. 25. O conjunto multifamiliar horizontal com mais de 20 (vinte) unidades deverá prever espaços de uso comum descoberto com área equivalente a 10% (dez por cento) da área total do lote.\n"
+      },
+      "art-0026": {
+       "label": "Art. 26",
+       "kind": "article",
+       "text": "## Subseção III Do Conjunto Multifamiliar Vertical\nArt. 26. Ficam definidos os seguintes parâmetros urbanísticos para o uso residencial multifamiliar vertical (grupo de prédio de apartamentos) e misto destinado à HIS em Zeis 3:\nI - taxa de ocupação: 70% (setenta por cento);\nII - taxa de permeabilidade: 30% (trinta por cento);\nIII - índice de aproveitamento máximo: 1,8;\nIV - águas pluviais de telhado captadas e conduzidas ao sistema de drenagem de águas pluviais;\nV - gabarito máximo permitido será de 5 pavimentos ou altura máxima de 15 metros, excluindo a caixa d'água;\nVI - recuos de frente de 5m (cinco metros) e de fundo de 3m (três metros);\nVII - recuo lateral de 5m (cinco metros), permitida a incorporação de passeio de pedestres, entre blocos geminados, quando a extensão da edificação ultrapassar 30m (trinta metros);\nVIII - recuo lateral de 3m (três metros) entre blocos geminados, quando a extensão da edificação for menor ou igual a 30m (trinta metros).\n"
+      },
+      "art-0027": {
+       "label": "Art. 27",
+       "kind": "article",
+       "text": "Art. 27. O conjunto vertical deverá prever espaços de uso comum do condomínio, destinados a:\nI - espaço descoberto para lazer, entregue implantado e equipado, com área equivalente a 10% (dez por cento) da área total do lote;\nII - espaço coberto para uso comunitário, com área equivalente a 0,50m2 (meio metro quadrado) por unidade habitacional, observada a área mínima de 20,00m2 (vinte metros quadrados).\nParágrafo único. A área de lazer poderá ser subdividida em mais de 1 (um) perímetro, devendo cada parcela ter formato que permita a inserção de um círculo com raio de 3,00m (três metros).\n"
+      },
+      "art-0028": {
+       "label": "Art. 28",
+       "kind": "article",
+       "text": "Art. 28. Será admitida a supressão ou a redução do recuo de frente no conjunto vertical (grupo de prédio de apartamentos), desde que atendidas, concomitantemente, as seguintes condições:\nI - lote com frente para via coletora, local, mista ou de pedestres, existente ou projetada;\nII - águas pluviais de telhado captadas e conduzidas ao sistema de drenagem de águas pluviais;\nIII - edificação com altura máxima, contada a partir da cota de nível mais baixa no alinhamento da via de acesso até a laje de cobertura do último andar, igual a 1,5 (uma e meia) vezes a largura da via de acesso somada ao recuo de frente.\n"
+      },
+      "art-0029": {
+       "label": "Art. 29",
+       "kind": "article",
+       "text": "Art. 29. As edificações do conjunto vertical (grupo de prédio de apartamentos) deverão observar as condições de segurança estabelecidas pela legislação municipal.\n"
+      },
+      "art-0030": {
+       "label": "Art. 30",
+       "kind": "article",
+       "text": "## CAPÍTULO III DO REMEMBRAMENTO E DESMEMBRAMENTO DE LOTES\nArt. 30. O lote resultante de desmembramento deverá obedecer aos parâmetros definidos nesta Lei Complementar, considerando a subzona em que ele está inserido.\n"
+      },
+      "art-0031": {
+       "label": "Art. 31",
+       "kind": "article",
+       "text": "Art. 31. Fica vedado o remembramento de lotes que resulte em área maior que 150,00m2 (cento e cinquenta metros quadrados) para o uso residencial unifamiliar.\nParágrafo único. Fica permitido o remembramento de lotes destinados a empreendimentos de habitação de interesse social multifamiliares que resultem em área superior ao tamanho máximo do lote estabelecido nesta Lei Complementar em até 4 (quatro) vezes, desde que respeitados os tamanhos máximo e mínimo de cada unidade habitacional definidos nesta Lei Complementar.\n"
+      },
+      "art-0032": {
+       "label": "Art. 32",
+       "kind": "article",
+       "text": "## CAPÍTULO IV DOS OUTROS USOS COMPATÍVEIS COM HABITAÇÃO DE INTERESSE SOCIAL\nArt. 32. É permitido o uso misto na Zeis Pici, desde que associado ao uso de habitação de interesse social.\nParágrafo único. Compreende-se como uso misto aquele constituído pelo uso residencial e não residencial não incômodo, na mesma edificação ou lote.\n"
+      },
+      "art-0033": {
+       "label": "Art. 33",
+       "kind": "article",
+       "text": "Art. 33. O uso misto poderá ser permitido para uso comercial e/ou de serviços para geração de trabalho e renda dos beneficiários, nas modalidades de:\nI - Comércio e Serviços (CS);\nII - Prestação de Serviços (PS);\nIII - Serviços de Alimentação e Lazer (SAL);\nIV - Serviços Pessoais (SP);\nV - Serviços de Oficinas e Especiais (SOE);\nVI - Serviços bancários e afins (SB);\nVII - Serviços de utilidade pública (SUP);\nVIII - Serviços de saúde (SS);\nIX - Serviço de educação (SE).\nParágrafo único. Nos lotes de tamanho superior a 150m2, admite-se o uso misto até o limite máximo de 50% da área total do terreno para outros usos, desde que não incômodos ao uso de HIS.\n"
+      },
+      "art-0034": {
+       "label": "Art. 34",
+       "kind": "article",
+       "text": "Art. 34. Nos empreendimentos de HIS, será permitida a construção de unidades para uso comercial e/ou de serviços para geração de trabalho e renda dos beneficiários.\nParágrafo único. Nos empreendimentos de HIS, será admitido um percentual de, no máximo, 30% da área total do terreno para outros usos, desde que não incômodos ao uso de HIS.\n"
+      },
+      "art-0035": {
+       "label": "Art. 35",
+       "kind": "article",
+       "text": "Art. 35. Nas áreas atualmente ocupadas com uso não residencial, será permitido permanecer o mesmo uso.\nEsse dispositivo não se aplica para os lotes não utilizados ou subutilizados.\nNo sentido de garantir que o território da Zeis seja destinado prioritariamente para o uso de habitação de interesse social, projetos de outros usos compatíveis com habitação de interesse social devem contar com a anuência do Conselho Gestor da Zeis.\n"
+      },
+      "art-0036": {
+       "label": "Art. 36",
+       "kind": "article",
+       "text": "## CAPÍTULO V DOS IMÓVEIS NÃO UTILIZADOS, SUBUTILIZADOS E PRODUÇÃO DE HABITAÇÃO DE INTERESSE SOCIAL\nArt. 36. Consideram-se imóveis não edificados ou subutilizados da Zeis, aqueles cuja área seja igual ou superior a 400m2 (quatrocentos metros quadrados) situados na Zeis Pici.\n"
+      },
+      "art-0037": {
+       "label": "Art. 37",
+       "kind": "article",
+       "text": "Art. 37. Nos imóveis vazios ou subutilizados, somente serão autorizados empreendimentos de HIS ou demais usos relacionados estabelecidos nesta Lei Complementar, desde que devidamente aprovados pelo Conselho Gestor da Zeis do Pici.\nPara fins desta Lei Complementar, equipamentos de educação, cultura, saúde, assistência social, assim como demais equipamentos públicos necessários ao bem-estar da população moradora da Zeis, caracterizam-se como usos relacionados à habitação de interesse social.\nO projeto de equipamentos relacionados à habitação de interesse social a serem implantados na Zeis Pici deve obedecer aos parâmetros urbanísticos da Zona em que está inserida a Zeis.\n"
+      },
+      "art-0038": {
+       "label": "Art. 38",
+       "kind": "article",
+       "text": "## DISPOSIÇÕES FINAIS\nArt. 38. Intervenções urbanísticas que impliquem o reassentamento de uma ou mais famílias somente poderão ser realizadas respeitando normas gerais de proteção à dignidade humana, à proteção e à segurança das pessoas envolvidas, por meio de processo de solução negociada com a comunidade, com a presença e a mediação do Conselho Gestor e do Fórum das Zeis.\n"
+      },
+      "art-0039": {
+       "label": "Art. 39",
+       "kind": "article",
+       "text": "Art. 39. No caso de necessidade de reassentamento, acordada com a população envolvida e a mediação do Conselho Gestor e do Fórum das Zeis, as novas unidades habitacionais devem ser construídas nos terrenos vazios indicados no plano urbanístico da Zeis do Pici.\n"
+      },
+      "art-0040": {
+       "label": "Art. 40",
+       "kind": "article",
+       "text": "Art. 40. Os demais parâmetros de uso, parcelamento e ocupação do solo não definidos nesta Lei Complementar obedecerão ao disposto no plano urbanístico da Zeis do Pici, que subsidiará o plano de regularização fundiária.\n"
+      },
+      "art-0041": {
+       "label": "Art. 41",
+       "kind": "article",
+       "text": "Art. 41. Esta Lei Complementar entra em vigor na data da sua publicação, revogadas as disposições em contrário.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 24 DE OUTUBRO DE 2025.\nEvandro Sá Barreto Leitão Prefeito Municipal de Fortaleza ANEXO 1 DE QUE TRATA A LEI COMPLEMENTAR Nº 440, DE 24 DE OUTUBRO DE 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 440, de 24 de outubro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-11595",
+   "short": "Lei 11595/2025",
+   "title": "Lei nº 11.595, de 23 de outubro de 2025",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14269",
+   "first_law": "lei-2025-11595",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-10-23",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2025/14269/11.595_plo_0606-25.pdf",
+     "sha256": "d043e2e3502e7eb0705e814e5b57838067ac10491d2d1798bce4bb8c9bc632ef",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.595, DE 23 DE OUTUBRO DE 2025 Institui a Política Municipal de Mudança do Clima de Fortaleza (PMMC) e dá outras providências.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DAS DISPOSIÇÕES GERAIS\nArt. 1º Esta Lei institui a Política Municipal de Mudança do Clima de Fortaleza (PMMC) e estabelece seus princípios, objetivos, diretrizes, instrumentos, governança, mecanismos de monitoramento e recursos para financiamento climático, incluindo aqueles voltados à gestão integrada dos riscos e dos desastres associados a eventos climáticos extremos.\nParágrafo único. A Política Municipal de Mudança do Clima de Fortaleza (PMMC) orienta-se pela gestão democrática, pela promoção da justiça climática e pela incorporação transversal da variável climática e da análise de riscos associados nas demais políticas públicas municipais.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "## SEÇÃO I Dos Conceitos\nArt. 2º Para os fins desta Lei, adotam-se os seguintes conceitos:\nI - Mudança climática: alteração no clima atribuída direta ou indiretamente à atividade humana, que se soma à variabilidade natural observada ao longo de períodos comparáveis;\nII - Plano de Ação Climática (PAC): principal instrumento de referência para o planejamento e a gestão climática do Município, que orienta integradamente as ações de mitigação das emissões de GEE e de adaptação aos impactos das mudanças do clima. O PAC define objetivos, diretrizes, metas, indicadores e iniciativas alinhadas aos compromissos nacionais e internacionais assumidos por Fortaleza, servindo como base para a implementação e o monitoramento da política climática local;\nIII - Plano de Adaptação Climática de Fortaleza: plano relacionado às estratégias de adaptação climática no Município, que foi incorporado pelo PAC e pela Análise de Riscos e Vulnerabilidades Climáticas (ARVC). Identificava os cenários de risco e medidas específicas para reduzir os impactos negativos das mudanças do clima sobre o território, os ecossistemas e a população. Também tratava de medidas para se adaptar aos eventos adversos e extremos, visando aumentar a capacidade de resiliência em escala territorial da cidade;\nIV - Plano Municipal de Proteção e Defesa Civil (PMPDC): instrumento de planejamento, de natureza multissetorial e transversal, que consolida os princípios, as diretrizes e os objetivos para a gestão integrada de riscos e desastres no Município, articulando as políticas de proteção e defesa civil com as de ordenamento territorial, desenvolvimento urbano, saúde, meio ambiente e mudanças climáticas;\nV - Contribuição Nacionalmente Determinada (CND): metas voluntárias de redução de emissão de GEE assumidas pelo Brasil no âmbito da Convenção-Quadro das Nações Unidas Sobre Mudança do Clima (UNFCCC), com vistas à transição energética justa e ao alcance da neutralidade climática;\nVI - Análise de Riscos e Vulnerabilidades Climáticas (ARVC): processo de identificação e avaliação dos riscos e das vulnerabilidades de sistemas humanos e naturais aos impactos das mudanças climáticas, considerando ameaças, exposição e capacidade adaptativa, para subsidiar ações de adaptação e resiliência;\nVII - Adaptação às Mudanças Climáticas: iniciativas e medidas para reduzir a vulnerabilidade dos sistemas naturais e humanos frente aos efeitos atuais e esperados da mudança do clima;\nVIII - Medidas de Mitigação: mudanças e substituições tecnológicas que reduzam o uso de recursos e as emissões por unidade de produção, bem como a implementação de medidas que reduzam as emissões de gases de efeito estufa;\nIX - Populações Especialmente Vulnerabilizadas:\ngrupos sociais desproporcionalmente expostos aos riscos e aos impactos climáticos, como idosos, crianças, mulheres, população negra, povos e comunidades tradicionais, pessoas em situação de pobreza, residentes em áreas de risco e pessoas com deficiência;\nX - Justiça Climática: abordagem que busca a justa distribuição dos impactos das mudanças climáticas e da ação climática, promovendo a efetiva participação dos diversos grupos sociais, especialmente os mais vulneráveis, reconhecendo o processo de injustiça histórica que os levou à condição de serem mais afetados pelos impactos negativos tanto das alterações do clima quanto das ações que visam enfrentá-las;\nXI - Evento Climático Extremo: fenômeno meteorológico ou climatológico de grande intensidade, frequência ou duração, capaz de provocar sérias perturbações ao funcionamento normal da sociedade, como ondas de calor, chuvas intensas, inundações, secas severas e tempestades;\nXII - Risco de Desastre: potencialidade de perdas de vidas e lesões ou de destruição ou danos a bens e ativos, que poderia ocorrer a um sistema, sociedade ou comunidade em um período específico, determinada em função do perigo, da exposição, da vulnerabilidade e da capacidade;\nXIII - Gestão de Risco de Desastres: abordagem e prática sistemática para identificar, analisar, avaliar, tratar, monitorar e comunicar os riscos associados, visando prevenir a criação de novos riscos, reduzir os existentes e fortalecer a resiliência;\nXIV - Reconstruir Melhor (Build Back Better): princípio norteador da recuperação, da reabilitação e da reconstrução pós-desastre que visa reduzir o risco de desastres futuros, por meio da incorporação de medidas de redução de risco na restauração das infraestruturas e dos sistemas sociais;\nXV - Bens e Serviços Ambientais: serviços e bens proporcionados pela natureza que favorecem a vida, o bem-estar humano e as economias, possuindo um valor econômico agregado denominado capital natural;\nXVI - Pagamento por Serviços Ambientais (PSA): transação de natureza voluntária, mediante a qual um pagador de serviços ambientais transfere a um provedor desses serviços recursos financeiros ou outra forma de remuneração, nas condições acertadas, respeitadas as disposições legais e regulamentares pertinentes;\nXVII - Gases de Efeito Estufa (GEE): gases presentes na atmosfera que absorvem e emitem radiação infravermelha, contribuindo para o aquecimento global;\nXVIII - Inventário Municipal de Emissões de GEE: instrumento técnico utilizado para quantificar as emissões e as remoções de gases de efeito estufa em um território municipal, por período e setor de atividade, subsidiando a formulação de políticas públicas e o cumprimento de compromissos climáticos;\nXIX - Redução das Emissões de GEE: diminuição mensurável da quantidade de gases de efeito estufa lançados na atmosfera por atividades em determinado período, em relação a um nível de referência, por meio de intervenções direcionadas à eficiência energética, às energias renováveis, aos sistemas agrícolas e pecuários mais eficientes, à preservação florestal, ao manejo sustentável de florestas, à mobilidade sustentável, ao tratamento e à destinação final ambientalmente adequada de resíduos e à reciclagem, entre outros;\nXX - Mercado de Carbono: ambiente regulado ou voluntário de transação de créditos de carbono, baseado na quantificação, na certificação e na comercialização de reduções verificadas de emissões de GEE oriundas de atividades antrópicas, visando incentivar a mitigação e promover a precificação das emissões;\nXXI - Crédito de carbono: ativo transacionável, autônomo, com natureza jurídica de fruto civil, no caso de créditos florestais de preservação ou reflorestamento - exceto os oriundos de programas jurisdicionais, observadas as restrições da Lei Federal n.º 15.042 e suas eventuais alterações -, representativo da retenção, da redução ou remoção de 1 tCO₂e, obtido a partir de projetos ou programas submetidos a metodologias nacionais ou internacionais com critérios de mensuração, relato e verificação externos ao Sistema Brasileiro de Comércio de Emissões (SBCE).\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "## SEÇÃO II Dos Princípios\nArt. 3º A Política Municipal de Mudança do Clima de Fortaleza (PMMC) e as ações dela decorrentes, executadas sob a responsabilidade dos entes políticos e dos órgãos da Administração Pública, observarão os seguintes princípios:\nI - precaução;\nII - prevenção;\nIII - sustentabilidade;\nIV - responsabilidades comuns, porém diferenciadas, em âmbito internacional;\nV - equidade intergeracional e intrageracional;\nVI - transversalidade;\nVII - resiliência;\nVIII - cooperação;\nIX - gestão democrática;\nX - publicidade e transparência;\nXI - eficiência e efetividade;\nXII - protetor-recebedor;\nXIII - poluidor-pagador;\nXIV - reparação integral;\nXV - incorporação dos custos sociais e ambientais;\nXVI - valorização do conhecimento tradicional local e/ou comunitário;\nXVII - justiça climática;\nXVIII - abordagem abrangente e centrada nas pessoas;\nXIX - federalismo climático.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "## SEÇÃO III Dos Objetivos\nArt. 4º São objetivos da Política Municipal de Mudança do Clima de Fortaleza:\nI - alcançar a neutralidade em carbono, zerando as emissões líquidas de gases de efeito estufa (GEE) até o ano de 2050, em alinhamento com os compromissos climáticos globais e nacionais para a estabilização do clima;\nII - promover a transição para uma economia urbana de baixo carbono, resiliente e inclusiva, com a redução progressiva e sustentada das emissões de gases de efeito estufa (GEE), em consonância com os compromissos nacionais e internacionais assumidos por Fortaleza;\nIII - ampliar a capacidade adaptativa do território municipal aos impactos presentes e futuros das mudanças climáticas, com foco na proteção da população, da infraestrutura crítica e dos ecossistemas natos (ARVC);\nIV - fortalecer a resiliência climática urbana e ambiental, com ênfase na redução da vulnerabilidade de comunidades expostas a eventos extremos, como inundações, aumento do nível do mar, ondas de calor e secas prolongadas, com base em uma contínua Análise de Riscos e Vulnerabilidades Climáticas, priorizando as áreas e os grupos identificados como mais vulnerabilizados pela Análise de Riscos e Vulnerabilidades Climáticas (ARVC);\nV - integrar as políticas de adaptação e mitigação climática de forma transversal na elaboração e na execução das demais políticas públicas municipais;\nVI - assegurar a participação social ampla, equitativa e representativa na formulação, na execução, no monitoramento e na avaliação das políticas públicas relacionadas ao clima;\nVII - fomentar a inovação, a pesquisa científica e tecnológica, a produção de dados e o uso de informações climáticas para subsidiar a tomada de decisão, a formulação de políticas públicas baseadas em evidências e a construção de soluções locais eficientes e adaptadas, incluindo o desenvolvimento e a aplicação de metodologias de Análise de Riscos e Vulnerabilidades Climáticas (ARVC);\nVIII - incentivar práticas sustentáveis de produção, consumo, mobilidade, uso do solo e conservação da biodiversidade, reconhecendo e valorizando os serviços ecossistêmicos e o uso de soluções baseadas na natureza (SBN);\nIX - promover instrumentos econômicos, financeiros e regulatórios para viabilizar ações climáticas, incluindo os mercados de carbono, os fundos climáticos e os incentivos à transição energética justa;\nX - combater as desigualdades socioambientais e promover a justiça climática, assegurando que os benefícios das ações climáticas alcancem prioritariamente os grupos mais afetados pelas mudanças do clima, respeitando seus direitos, saberes e modos de vida;\nXI - alinhar as políticas municipais aos marcos legais e aos planos climáticos em todas as esferas federativas, fortalecendo o federalismo climático e a cooperação entre governos, setor produtivo, academia e sociedade civil;\nXII - garantir mecanismos permanentes de avaliação, revisão e aprimoramento da política climática municipal, com indicadores mensuráveis, metas de curto, médio e longo prazo, e integração com os instrumentos de monitoramento globais e nacionais;\nXIII - assegurar a manutenção de níveis de emissões de gases de efeito estufa (GEE) condizentes com o impedimento de uma interferência antrópica prejudicial no sistema climático, prevenindo, minimizando, mitigando, compensando e/ou reparando os impactos e os danos gerados;\nXIV - buscar a sinergia entre as ações de mitigação e adaptação, reduzindo as compensações negativas e garantindo a efetividade da ação climática;\nXV - promover a gestão integrada do risco de desastres associados a eventos climáticos, em alinhamento com as prioridades de ação estabelecidas pelo Marco de Sendai Para a Redução do Risco de Desastres, visando compreender e governar o risco, investir em resiliência e aprimorar a preparação e a capacidade de reconstruir melhor.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "## Seção IV Das Diretrizes\nArt. 5º São diretrizes da Política Municipal de Mudança do Clima de Fortaleza:\nI - o alinhamento com os marcos legais federais, estaduais e municipais pertinentes, em especial com as Políticas Nacional e Estadual sobre Mudança do Clima, com a Política Nacional de Proteção e Defesa Civil e com a Política Municipal do Meio Ambiente, garantindo coerência normativa e institucional na implementação das ações climáticas;\nII - a articulação das políticas públicas setoriais e dos instrumentos de gestão ambiental e urbana com os instrumentos de planejamento climático do Município, como o Plano de Ação Climática (PAC) de Fortaleza, para incorporar ações de mitigação e adaptação, assegurando a otimização de recursos e a efetividade das ações;\nIII - a priorização de soluções baseadas na natureza (SBN) e de infraestrutura verde e azul, para proteção, recuperação e ampliação dos sumidouros naturais de carbono, como florestas urbanas, áreas verdes, zonas úmidas, manguezais e mananciais, mediante ações de conservação, restauração ecológica e uso sustentável do solo;\nIV - o fomento à transição para uma economia de baixo carbono, justa e inclusiva, por meio do incentivo a atividades sustentáveis, como agricultura urbana resiliente, manejo florestal e transporte sustentáveis, energia limpa, economia circular e geração de empregos verdes, promovendo a remoção de GEE e a redução das emissões setoriais;\nV - a gestão de informação e o fomento à pesquisa científica, à inovação tecnológica e ao conhecimento local, com foco em soluções baseadas em evidências e monitoramento climático, para subsidiar a tomada de decisões e garantir a transparência da política climática;\nVI - a priorização de territórios e grupos em situação de vulnerabilidade, adotando-se medidas específicas para proteção e adaptação de áreas costeiras e comunidades vulnerabilizadas, de modo a assegurar que os benefícios das ações climáticas alcancem prioritariamente os grupos sociais mais afetados;\nVII - a promoção da educação, da capacitação e sensibilização da sociedade, por meio do apoio à educação climática na rede de ensino e nas comunidades vulnerabilizadas, e da garantia da capacitação continuada de servidores, profissionais técnicos e gestores municipais;\nVIII - a promoção da cooperação nacional e internacional para mobilização de recursos financeiros, o desenvolvimento de capacidades institucionais, o intercâmbio técnico-científico e a difusão de boas práticas voltadas à mitigação e à adaptação climática;\nIX - a promoção de uma abordagem de toda a sociedade, incentivando a participação e a parceria do setor privado, da academia, das organizações da sociedade civil e dos cidadãos;\nX - a integração de questões relacionadas aos riscos climáticos e aos desastres decorrentes de eventos extremos aos planos de desenvolvimento urbano e de uso e ocupação do solo, considerando o planejamento urbano e ambiental como instrumento estratégico para a redução de riscos e a promoção da adaptação e da resiliência climática.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "## CAPÍTULO II DOS INSTRUMENTOS\n## SEÇÃO I Dos Instrumentos de Planejamento e Gestão\nArt. 6º O cumprimento da Política Municipal de Mudança do Clima de Fortaleza será realizado por instrumentos de planejamento e gestão que estabeleçam metas e indicadores de desempenho, cronogramas de execução, estratégias de financiamento e mecanismos de avaliação contínua, a exemplo de:\nI - Plano de Ação Climática - PAC;\nII - Observatório de Riscos Climáticos de Fortaleza;\nIII - Plano Municipal de Contingência Para Desastres Climáticos - PMCDC;\nIV - Análise de Riscos e Vulnerabilidades Climáticas - ARVC;\nV - Inventários Municipais de Emissões de Gases de Efeito Estufa - GEE;\nVI - Programa Municipal de Educação Para Riscos Climáticos;\nVII - Pagamento por Serviços Ambientais (PSA).\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O principal instrumento será o Plano de Ação Climática (PAC), que deverá conter metas de mitigação e adaptação compatíveis com a Contribuição Nacionalmente Determinada (CND) do Brasil e com os outros compromissos nacionais e internacionais assumidos por Fortaleza, além de:\nI - considerar o contexto socioecológico de Fortaleza;\nII - considerar os setores prioritários definidos nos Inventários Municipais de Emissões de Gases de Efeito Estufa (GEE);\nIII - incluir ações de curto, médio e longo prazo, com prazos definidos para sua implementação;\nIV - priorizar a inclusão de grupos socialmente vulneráveis e territórios com maior exposição aos riscos climáticos;\nV - apresentar metas mensuráveis, reportáveis e verificáveis (MRV), com mecanismos de acompanhamento e revisão periódica;\nVI - indicar fontes de financiamento e estratégias de mobilização de recursos para a sua execução.\nO PAC deverá ser elaborado de forma integrada, incluindo ações de mitigação e adaptação, garantindo coerência entre as metas, os cenários de riscos e as ações mitigadoras e adaptativas previstas para o território municipal.\nO PAC será instituído por decreto do Poder Executivo, após prévia consulta ao Fórum Municipal de Mudanças Climáticas - FORCLIMA e aprovação no Gabinete de Governança Climática (GGC).\nO Município poderá elaborar, complementarmente ao PAC, planos setoriais voltados a temas estratégicos como energia, resíduos sólidos, infraestrutura verde, saneamento, saúde pública, mobilidade urbana sustentável, habitação e uso do solo, entre outros, de modo a aprofundar ações específicas por setor.\nOs planos setoriais deverão manter compatibilidade com os princípios, as diretrizes e as metas definidos no PAC de Fortaleza, integrando-se aos demais instrumentos de planejamento urbano e ambiental do Município.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Deverá ser instituído o Observatório de Riscos Climáticos de Fortaleza, plataforma permanente de monitoramento, análise e comunicação, para subsidiar a gestão de riscos e a adaptação do Município aos impactos adversos das mudanças climáticas.\nO Observatório será coordenado pelo Instituto de Pesquisa e Planejamento de Fortaleza (Ipplan), em articulação com a Coordenadoria Municipal de Defesa Civil e a Secretaria Municipal do Urbanismo e Meio Ambiente (SEUMA), podendo firmar parcerias com instituições de pesquisa, universidades e especialistas para o desenvolvimento de suas atividades.\nConstituem fontes primordiais de dados para o Observatório, sem prejuízo de outras:\nI - o monitoramento e o acompanhamento de metas estabelecidas pelo Plano de Ação Climática (PAC);\nII - os resultados da Análise de Riscos e Vulnerabilidades Climáticas (ARVC);\nIII - os cenários e os protocolos do Plano Municipal de Contingência Para Desastres Climáticos (PMCDC);\nIV - os dados dos Inventários Municipais de Emissões de Gases de Efeito Estufa (GEE);\nV - as informações geradas por redes de monitoramento da qualidade do ar, meteorológico e hidrológico;\nVI - as bases de dados socioeconômicos e de infraestrutura urbana do Município;\nVII - o acompanhamento de ações, projetos e políticas públicas relacionadas às políticas de adaptação e mitigação às mudanças climáticas do Município.\nCompete ao Observatório de Riscos Climáticos:\nI - manter e atualizar uma base de dados georreferenciada sobre ameaças, exposições e vulnerabilidades climáticas, integrando informações de diferentes setores;\nII - desenvolver e publicar, em plataforma digital de acesso público, painéis de indicadores, mapas de risco dinâmicos e relatórios analíticos sobre a evolução dos riscos no território;\nIII - modelar cenários de impacto de eventos climáticos extremos, a fim de apoiar o planejamento de ações preventivas e de resposta;\nIV - emitir notas técnicas e informes periódicos para o Gabinete de Governança Climática (GGC) e demais órgãos municipais, orientando a formulação e o aprimoramento de políticas públicas de adaptação e mitigação à mudança do clima;\nV - promover canais de diálogo e consulta com a sociedade civil, organizações não governamentais e comunidades locais, para coletar percepções, demandas e contribuições que enriqueçam a análise e a gestão dos riscos climáticos.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º O monitoramento e a avaliação das ações climáticas do Município serão contínuos, integrados e participativos, com a efetiva participação da sociedade civil, baseando-se em dados técnicos atualizados e garantindo transparência e melhoria contínua dos instrumentos climáticos.\nO monitoramento e a avaliação serão coordenados pelo Gabinete de Governança Climática (GGC), com apoio consultivo do Fórum Municipal de Mudanças Climáticas - FORCLIMA.\nO Município publicará, periodicamente, a Comunicação Climática Municipal, contendo os avanços, as dificuldades, os indicadores de desempenho e a revisão das metas previstas no PAC.\nA revisão do PAC ocorrerá a cada 5 (cinco) anos, podendo ser antecipada em caso de:\nI - atualização das CNDs brasileiras;\nII - revisão de compromissos nacionais e internacionais dos quais Fortaleza é signatária;\nIII - ocorrência de eventos climáticos extremos de grande impacto;\nIV - mudanças relevantes nas condições urbanas, socioambientais ou institucionais do Município.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. O Poder Executivo deverá elaborar e manter atualizado o Plano Municipal de Contingência Para Desastres Climáticos (PMCDC), instrumento de caráter operacional que estabelece os procedimentos e as responsabilidades para as ações de preparação e resposta a emergências e desastres decorrentes de eventos climáticos extremos.\nO PMCDC será elaborado e coordenado pela Coordenadoria Municipal de Defesa Civil, em articulação com o Gabinete de Governança Climática (GGC) e o Fórum Municipal de Mudanças Climáticas - FORCLIMA.\nO Plano deverá ser elaborado com base nos cenários de riscos identificados no Plano de Ação Climática (PAC) e na Análise de Riscos e Vulnerabilidades Climáticas (ARVC) e deverá detalhar, no mínimo:\nI - a identificação e a descrição dos cenários de desastres prováveis, incluindo a delimitação das áreas de impacto, a população vulnerável e os bens e os serviços essenciais que podem ser afetados;\nII - a definição de um sistema de alerta e alarme, com protocolos claros para sua ativação e para a comunicação com a população em risco, utilizando múltiplos canais de divulgação;\nIII - o estabelecimento de rotas de fuga seguras e a localização de abrigos temporários, com a infraestrutura necessária para acolhimento da população desalojada ou desabrigada, garantindo acessibilidade e segurança;\nIV - a definição clara das atribuições e das responsabilidades de cada órgão municipal e das entidades parceiras nas ações de resposta, estabelecendo uma estrutura de comando e coordenação unificada sob a liderança da Defesa Civil;\nV - o levantamento e a organização dos recursos humanos, materiais, logísticos e financeiros necessários para a resposta, incluindo a previsão de acionamento de recursos de outras esferas de governo e de parceiros privados, quando necessário;\nVI - a previsão de protocolos para o restabelecimento de serviços essenciais, como energia, água, saneamento, saúde e transporte, em áreas afetadas;\nVII - a criação de um programa de capacitação e treinamento continuado para as equipes de resposta e a realização de exercícios simulados periódicos com a participação das comunidades vulneráveis, para validar e aprimorar os procedimentos do plano.\nO PMCDC deverá ser amplamente divulgado à população, em linguagem clara e acessível.\nO PMCDC deverá ser revisado anualmente ou sempre que ocorrer um desastre de grande impacto ou a identificação de novos riscos, garantindo assim sua permanente atualização e eficácia.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. A Análise de Riscos e Vulnerabilidades Climáticas (ARVC) será um instrumento fundamental da Política Municipal de Mudança do Clima de Fortaleza (PMMC), devendo ser realizada periodicamente e seus resultados utilizados para:\nI - Subsidiar a elaboração e a revisão do Plano de Ação Climática de Fortaleza e dos demais planos setoriais;\nII - Orientar a alocação de recursos e investimentos em ações de adaptação e redução de riscos de desastres;\nIII - Informar o planejamento urbano e territorial, incluindo a definição de áreas de risco e a implementação de medidas de ordenamento do uso e ocupação do solo;\nIV - Apoiar a formulação de políticas públicas intersetoriais que visem à redução da exposição e da vulnerabilidade de populações e ecossistemas.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. O Município manterá atualizados os Inventários Municipais de Emissões de Gases de Efeito Estufa (GEE) como instrumento técnico de acompanhamento das emissões municipais, devendo contemplar:\nI - o levantamento das emissões e remoções de GEE por setor de atividade;\nII - a identificação dos principais emissores e sumidouros;\nIII - a estimativa do balanço líquido das emissões;\nIV - a compatibilidade metodológica com diretrizes nacionais e internacionais.\nParágrafo único. Os inventários deverão ser elaborados bianualmente, para subsidiar a formulação e a revisão das metas do planejamento climático do município, bem como os relatórios de comunicação climática do Município, devendo contemplar metas de redução das emissões de GEE alinhadas à Contribuição Nacionalmente Determinada (CND) do Brasil.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. Deverá ser instituído o Programa Municipal de Educação Para Riscos Climáticos, instrumento estratégico de caráter contínuo e multissetorial, visando construir uma cultura de prevenção e resiliência na sociedade fortalezense.\nParágrafo único. O Programa Municipal de Educação Para Riscos Climáticos deverá ser regulamentado por meio de decreto, respeitando as diretrizes gerais da PMMC.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "## SEÇÃO II Dos Instrumentos Econômicos e Financeiros\nArt. 14. O Município poderá instituir programas de incentivos fiscais e financeiros, visando estimular a adoção de práticas e tecnologias que contribuam para a mitigação e a adaptação às mudanças climáticas.\nOs incentivos fiscais poderão incluir, entre outros:\nI - concessão de descontos ou isenções de impostos municipais, como o Imposto Predial e Territorial Urbano (IPTU Verde), para imóveis que adotem medidas de sustentabilidade ambiental, como sistemas de captação de água da chuva, energia renovável, telhados verdes e reuso de água;\nII - redução de taxas e tarifas municipais para empreendimentos que demonstrem comprovada contribuição para a redução de emissões de GEE ou para o aumento da resiliência climática;\nIII - linhas de crédito especiais e condições facilitadas de financiamento para projetos e iniciativas de baixo carbono ou de adaptação.\nIV - A regulamentação dos programas de incentivos fiscais e financeiros definirá os critérios, as condições e os procedimentos para a sua concessão, bem como os mecanismos de monitoramento e avaliação dos resultados alcançados.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. O Município poderá fomentar a participação de agentes públicos e privados no mercado de carbono, como mecanismo de incentivo à redução de emissões de gases de efeito estufa (GEE) e à captação de recursos para projetos climáticos.\nO fomento à participação no mercado de carbono poderá ocorrer por meio de:\nI - apoio técnico e jurídico para o desenvolvimento de projetos de redução de emissões elegíveis para a geração de créditos de carbono;\nII - promoção de plataformas e mecanismos que viabilizem a transação de créditos de carbono no âmbito municipal;\nIII - estabelecimento de diretrizes e critérios para a validação, a verificação e o registro de projetos de carbono desenvolvidos no território municipal, conforme as normas nacionais e internacionais aplicáveis.\nO Poder Executivo municipal deverá, mediante legislação específica e em alinhamento às normas estaduais e federais pertinentes, regulamentar o Mercado de Carbono no âmbito municipal, estabelecendo regras e procedimentos para a sua operação e a sua fiscalização.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. O Município deverá incentivar a obtenção e o reconhecimento de certificações ambientais e climáticas, em níveis municipal, nacional e internacional, por parte de empreendimentos, produtos, serviços e eventos, para valorizar as boas práticas de sustentabilidade e de combate às mudanças climáticas.\nO incentivo à obtenção de certificações poderá ocorrer por meio de:\nI - divulgação e reconhecimento público dos empreendimentos e iniciativas certificadas, incluindo o Selo Empresa Amiga do Meio Ambiente e a Certificação Fator Verde;\nII - apoio técnico e orientação para o processo de certificação;\nIII - estabelecimento de critérios de preferência em licitações e contratações públicas para empresas e produtos certificados, quando aplicável e conforme a legislação vigente.\nAs certificações deverão estar alinhadas com os objetivos e as diretrizes da Política Municipal de Mudança do Clima, contribuindo para a redução de emissões de GEE, a adaptação aos impactos climáticos e o desenvolvimento sustentável do Município.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "## SEÇÃO III Da Governança, do Monitoramento e da Avaliação\nArt. 17. A governança da Política Municipal de Mudança do Clima será exercida em articulação com os órgãos e as entidades da Administração Pública municipal, sob a coordenação do Gabinete de Governança Climática - GGC.\nO Gabinete de Governança Climática (GGC), de caráter deliberativo, terá sua estrutura, composição e funcionamento regulamentados por meio de decreto, devendo exercer suas atribuições com vistas à concretização da política pública voltada à sustentabilidade, economia verde, redução das emissões líquidas de gases de efeito estufa, adaptação, previstas nos planos, programas, pactos e acordos municipais.\nCompete ao Gabinete de Governança Climática (GGC):\nI - discutir e propor diretrizes para a Política Municipal de Mudança do Clima;\nII - propor, avaliar e acompanhar a implantação e execução das ações relativas à Política Municipal de Mudança do Clima de Fortaleza;\nIII - coordenar, articular e propor medidas voltadas à conexão e integração das políticas, planos, programas, diretrizes, ações e metas de mitigação e adaptação às mudanças climáticas, promovendo a convergência de propostas, esforços, recursos e atividades na consecução dos objetivos e das metas da Política Municipal de Mudança do Clima;\nIV - assegurar o alinhamento e a articulação entre o Fórum Municipal de Mudanças Climáticas - FORCLIMA e o Comitê de Riscos Climáticos - CRC, garantindo coerência e complementaridade de suas deliberações e contribuições;\nV - colaborar com os órgãos públicos, entidades privadas e sociedade civil para as soluções dos problemas referentes às mudanças climáticas locais;\nVI - manter intercâmbio com órgãos congêneres municipais, estaduais e federais e instituições internacionais, objetivando a troca de subsídios técnicos e informações pertinentes à Política Municipal de Mudança do Clima.\nO Gabinete de Governança Climática (GGC) poderá consultar o Fórum Municipal de Mudanças Climáticas (Forclima), de modo a assegurar maior integração, coerência, participação popular e efetividade na implementação da Política Municipal de Mudança do Clima.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18. O Fórum Municipal de Mudanças Climáticas (Forclima), de natureza consultiva e caráter permanente, é instância de participação da sociedade civil na implementação, no monitoramento e na avaliação da Política Municipal de Mudança do Clima, assegurando transparência, diversidade de saberes e apoio à tomada de decisões.\nO Forclima terá composição paritária, com igual número de representantes do poder público municipal e da sociedade civil, devendo sua estrutura, composição e funcionamento serem regulamentados por meio de decreto.\nOs representantes do poder público municipal, titulares e suplentes, serão indicados pelo Gabinete de Governança Climática (GGC), garantindo a representatividade das secretarias e dos órgãos municipais envolvidos com a temática climática.\nO Forclima terá as seguintes atribuições:\nI - auxiliar o Gabinete de Governança Climática (GGC) na proposição de diretrizes e normas para a Política Municipal de Mudança do Clima de Fortaleza;\nII - analisar Relatórios e Inventários de Emissões de Gases de Efeito Estufa (GEE) e estratégias de ações mitigadoras e adaptativas para a Política Municipal de Mudança do Clima;\nIII - reunir propostas que promovam a mitigação e a adaptação das emissões de GEE e incentivem práticas de desenvolvimento sustentável no âmbito da Política Municipal de Mudança do Clima de Fortaleza;\nIV - estimular a conscientização e a mobilização da sociedade fortalezense sobre as mudanças climáticas e a importância da Política Municipal de Mudança do Clima;\nV - facilitar a interação entre a sociedade civil e o poder público na implementação e no aprimoramento da Política Municipal de Mudança do Clima;\nVI - apoiar e facilitar a realização de estudos, pesquisas e ações de educação e capacitação relacionadas às mudanças climáticas e à Política Municipal de Mudança do Clima;\nVII - propor medidas que estimulem padrões sustentáveis de produção e consumo, em consonância com os objetivos da Política Municipal de Mudança do Clima de Fortaleza;\nVIII - atuar de forma articulada com o Gabinete de Governança Climática - GGC e com o Comitê de Riscos Climáticos - CRC, contribuindo, em caráter consultivo, para a integração e a efetividade da Política Municipal de Mudança do Clima.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "Art. 19. Fica instituído o Comitê de Monitoramento do Clima, com atribuições executivas e operacionais, vinculado diretamente ao Gabinete de Governança Climática - GGC, para execução de ações de prevenção, monitoramento e avaliação dos riscos climáticos.\nParágrafo único. A composição, a estrutura, as atribuições e o funcionamento do Comitê de Monitoramento do Clima serão definidos pelo Gabinete de Governança Climática - GGC.\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "## CAPÍTULO III DOS RECURSOS PARA FINANCIAMENTO CLIMÁTICO\nArt. 20. As ações decorrentes da Política Municipal de Mudança do Clima poderão ser financiadas por recursos públicos e privados, nacionais e internacionais, incluindo, a exemplo de:\nI - dotações orçamentárias próprias do Município, por meio da Lei Orçamentária Anual (LOA), do Plano Plurianual (PPA) e da Lei de Diretrizes Orçamentárias (LDO);\nII - recursos do Fundo Municipal de Defesa do Meio Ambiente (FUNDEMA), do Fundo Municipal de Desenvolvimento Urbano (FUNDURB) ou de outros fundos municipais vinculados à política ambiental ou climática;\nIII - transferências voluntárias da União, do Estado do Ceará e de consórcios públicos;\nIV - recursos oriundos de fundos climáticos e ambientais, públicos ou privados, nacionais ou internacionais, entre outros com finalidade correlata;\nV - receitas provenientes de programas de Pagamento por Serviços Ambientais (PSA), comercialização de créditos de carbono, instrumentos de compensação ambiental e mecanismos similares;\nVI - acordos de cooperação, convênios, doações, parcerias, editais de inovação, operações de crédito e empréstimos firmados com organismos nacionais ou internacionais, públicos ou privados, voltados ao financiamento de ações climáticas;\nVII - recursos provenientes de contrapartidas financeiras e não financeiras firmadas com o Município, decorrentes de acordos, convênios ou termos de ajustamento de conduta;\nVIII - recursos oriundos de emendas parlamentares federais, estaduais e municipais, destinadas a projetos e ações relacionados à política climática;\nIX - incentivos econômicos e instrumentos financeiros municipais, como benefícios fiscais, subsídios, taxas regulatórias, linhas de crédito verdes e mecanismos de precificação de carbono, desde que regulamentados.\nParágrafo único. Serão de execução prioritária os projetos que promovam mitigação e adaptação climática, beneficiem populações e territórios vulneráveis, estejam alinhados ao PAC e aos compromissos internacionais de Fortaleza e adotem soluções sustentáveis, inovadoras e com impactos socioambientais positivos.\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "## CAPÍTULO IV DAS DISPOSIÇÕES FINAIS\nArt. 21. A elaboração, a revisão e implementação do Plano Diretor, da Lei de Uso e Ocupação do Solo e das Leis Orçamentárias (Plano Plurianual - PPA, Lei de Diretrizes Orçamentárias - LDO e Lei Orçamentária Anual - LOA) deverão ser compatibilizadas com os objetivos e diretrizes estabelecidas por esta Lei, visando à promoção do desenvolvimento urbano sustentável e resiliente.\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "Art. 22. O Poder Executivo regulamentará esta Lei, no que couber, por meio de decreto, no prazo de até 180 (cento e oitenta) dias a contar da data de sua publicação.\nParágrafo único. Ficam reconhecidos os atos normativos infralegais anteriores que regulamentam questões relacionadas à presente PMMC, naquilo que for compatível com as disposições desta Lei, até que venham a ser revogados expressamente.\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "Art. 23. Os órgãos e entidades da administração pública municipal deverão adotar as providências necessárias à implementação desta Lei, observando os princípios da transversalidade, da eficiência administrativa e da cooperação interinstitucional.\n"
+      },
+      "art-0024": {
+       "label": "Art. 24",
+       "kind": "article",
+       "text": "Art. 24. Fica revogada a Lei n.º 10.586, de 2 de junho de 2017, que institui a Política de Desenvolvimento Urbano de Baixo Carbono.\n"
+      },
+      "art-0025": {
+       "label": "Art. 25",
+       "kind": "article",
+       "text": "Art. 25. Revogam-se as disposições em contrário.\n"
+      },
+      "art-0026": {
+       "label": "Art. 26",
+       "kind": "article",
+       "text": "Art. 26. Esta Lei entra em vigor na data de sua publicação.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 23 DE OUTUBRO DE 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.595, de 23 de outubro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-11593",
+   "short": "Lei 11593/2025",
+   "title": "Lei nº 11.593, de 21 de outubro de 2025",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14268",
+   "first_law": "lei-2025-11593",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-10-23",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2025/14268/11.593_plo_0464-23.pdf",
+     "sha256": "5d5683b357522bf41c5df9fef06c9ce608f4ad5d07702a0c9e5f9c792d168593",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.593, DE 21 DE OUTUBRO DE 2025 Desafeta bem de uso comum do povo, via pública (não implantada), autoriza sua alienação pelo Poder Executivo municipal e dá outras providências.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica desafetado, por motivo de interesse público, de sua destinação original, como via pública, bem de uso comum do povo, totalizando uma área de 2.833,20 m² e um perímetro de 462,27 m, passando a integrar o patrimônio municipal disponível como bem dominial, com a seguinte descrição, conforme planta de situação em anexo: terreno irregular situado na Rua Vereador Pedro Paulo, no Bairro Engenheiro Luciano Cavalcante, destinado ao uso como via pública, possuindo os seguintes limites e dimensões: ao norte, por onde mede 93,26 m em um segmento de reta, com início no ponto P1 (X: 557451.4697; Y: 9581534.4415), com ângulo interno de 89º36'27\" e término no ponto 92, no sentido oeste-leste, e limita-se com o terreno registrado na matrícula n.º 22.212 do 1º CRI; a leste, por onde mede 13,01 m em um segmento de reta, com início no vértice P2 (X: 557544.3684; Y: 9581542.5905) e término no vértice P3, no sentido norte-sul, e limita-se com a Rua República da Armênia; ao sul, por onde mede 218,00 m em três segmentos de reta: o primeiro mede 80,00 m, tem início no ponto P3 (X: 557545.3386; Y: 9581529.6257), com ângulo interno de 90°43'31\", e término no ponto P4, no sentido leste-oeste, e limita-se com o terreno registrado na matrícula n.º 101.781 do 1º CRI; o segundo mede 125,00 m, tem início no ponto P4 (X:\n557465.6453; Y: 9581522.6359), com ângulo interno de 270º34'46\", e término no ponto P5, segue no sentido norte-sul e limita-se com o terreno registrado na matrícula n.º 101.781 do 1º CRI; o terceiro mede 13,00 m, tem início no ponto P5 (X: 557477.8269; Y:\n9581398.2313), com ângulo interno de 89º25'21\", e término no ponto P6, no sentido leste-oeste, e limita-se com a Rua Vereador Pedro Paulo; a oeste, por onde mede 138,00 m em um segmento de reta, com início no ponto P6 (X: 557464.8759; Y: 9581397.0948), com ângulo interno de 90º34'39\" e término no ponto P1, no sentido sul-norte, e limita-se com o terreno registrado na matrícula n.º 22.211 do 1º CRI.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica o Chefe do Poder Executivo autorizado a alienar o bem público descrito no art. 1º desta Lei, por inexigibilidade de licitação, que possui valor de mercado avaliado em R$ 2.850.482,52 (dois milhões, oitocentos e cinquenta mil, quatrocentos e oitenta e dois reais e cinquenta e dois centavos), de acordo com o Laudo Técnico n.º 445/2023, elaborado pela Coordenadoria de Gerenciamento de Programas e Projetos da Secretaria Municipal de Infraestrutura da Prefeitura Municipal de Fortaleza (Cogepro/Seinf/PMF), na forma das determinações da legislação em vigor.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º VETADO.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º VETADO.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Qualquer transação jurídica que envolva os bens desafetados dispostos nesta Lei não trará quaisquer ônus financeiros ao Município de Fortaleza, incluindo-se todos os custos com escrituração e registro, inclusive de abertura de matrícula, desmembramento e demais ações cartoriais, os quais correrão por conta da permutante e pactuante com o Município de Fortaleza.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entrará em vigor na data de sua publicação, revogando-se as disposições em contrário.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 21 DE OUTUBRO DE 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.593, de 21 de outubro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-11591",
+   "short": "Lei 11591/2025",
+   "title": "Lei nº 11.591, de 20 de outubro de 2025",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14261",
+   "first_law": "lei-2025-11591",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-10-20",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2025/14261/11.591_plo_0602-25.pdf",
+     "sha256": "241a2370de3c3f84862233e5bba9a081b3bb9bc99fe1c98a449a50a0f118febe",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.591, DE 20 DE OUTUBRO DE 2025 Dispõe sobre o pagamento de incentivo adicional (cota única) do componente de qualidade oriundo da Portaria GM/MS n.º 3.493, de 10 de abril de 2024, aos profissionais de eSF, eAP, eSB e E-multi da Atenção Primária à Saúde (APS), conforme Nota Informativa n.º 4/2025- CGESCO/DESCO/SAPS/MS, no âmbito do Sistema Único de Saúde (SUS), no Município de Fortaleza, e dá outras providências.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O repasse do pagamento de incentivo adicional (cota única) do componente de qualidade aos profissionais do Poder Executivo municipal disposto no § 3º do art. 12-D da\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "## Seção III da Portaria GM/MS n.º 3.493/2024, será aplicado conforme a sugestão da Nota Informativa n.º 4/2025- CGESCO/DESCO/SAPS/MS, em seu item 2.6.1 - Transferência de recurso diretamente aos profissionais, segundo os critérios e as formas de pagamento dispostos nesta Lei.\nArt. 2º O incentivo adicional do componente de qualidade será pago em parcela única, de forma igualitária, conforme o repasse recebido por bloco de tipo de equipe, para seus respectivos profissionais, de forma proporcional à sua carga horária, conforme cadastrado no Sistema de Cadastro Nacional de Estabelecimentos de Saúde (SCNES).\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Fica o Poder Executivo municipal autorizado a conceder o pagamento de incentivo adicional (cota única) por desempenho, por meio de transferência direta e exclusivamente aos profissionais cadastrados no Sistema de Cadastro Nacional de Estabelecimentos de Saúde (SCNES) e integrantes das equipes homologadas/ credenciadas junto ao Ministério da Saúde, que compõem a Atenção Primária de Fortaleza, com suas respectivas denominações: equipes de Saúde da Família (eSF), equipes de Atenção Primária (eAP), equipes de Saúde Bucal (eSB) e equipes Multiprofissionais (eMulti).\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O incentivo adicional do componente de qualidade a que se refere esta Lei será pago em parcela única, de acordo com o último quadrimestre do ano, para fins de avaliação e aplicação dos critérios de exclusão.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Os profissionais das equipes eSF, eAP, eSB e E-multi serão avaliados ainda conforme utilização do Prontuário Eletrônico do Paciente (PEP) vigente no Município, segundo inserção de todos os atendimentos e procedimentos realizados, considerando inclusive os registrados por meio de fichas de contingências, além das visitas domiciliares, das atividades coletivas e das ações extramuros, como requisito para o recebimento da cota única.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O atesto municipal de dezembro do referido ano servirá de referência para definição dos profissionais os quais farão jus ao recebimento do incentivo adicional, conforme desempenho atingido pela referida equipe da qual faz parte, em concordância com o disposto no § 3º do art. 12-D da Seção III da Portaria GM/MS n.º 3.493/2024, reconhecendo a contribuição de cada componente para a melhoria contínua dos serviços prestados à população.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Não fará jus ao incentivo de que trata esta Lei, de acordo com o período de avaliação descrito no art. 4º, o profissional que:\nI - ficar ausente das atividades da equipe, por motivo de licença saúde, por período superior a 15 (quinze) dias, dentro do quadrimestre avaliado;\nII - gozar de licença-prêmio (30 dias) e férias (independente da quantidade de dias) no quadrimestre avaliado;\nIII - tiver falta não justificada no serviço, dentro do quadrimestre avaliado;\nIV - estiver afastado, cedido ou à disposição, com ou sem ônus, para outro órgão ou entidade da Administração direta ou indireta, em nível municipal, estadual e federal;\nV - não tiver, no caso do agente comunitário de saúde (ACS), 95% dos cadastros completos de seus usuários, conforme os parâmetros de cobertura populacional estabelecidos pelo Ministério da Saúde, de acordo com o componente de vínculo e acompanhamento do novo financiamento da APS;\nVI - for integrante dos Programas de Provimento Médico do Ministério da Saúde (Mais Médico para o Brasil e Mais Médico pelo Brasil), conforme estabelecido na legislação específica dos referidos programas;\nVII - for contratado por organização social (OS) ou por cooperativa.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º O valor do recurso referente ao incentivo de que trata esta Lei não servirá de base de cálculo para quaisquer outras vantagens ou indenizações, bem como não será incorporado aos vencimentos a qualquer título ou para quaisquer fins.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Caso não haja o efetivo repasse do recurso pelo Ministério da Saúde ao Município, o incentivo ficará suspenso enquanto o repasse não for efetivado.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. A utilização do recurso adicional do componente de qualidade deve constar no Plano Municipal de Saúde e na Programação Anual de Saúde do Município, submetidos ao respectivo Conselho de Saúde, e deve configurar como ações e serviços da Atenção Primária em Saúde (APS), conforme disposto na Lei Complementar n.º 141/2012 e nas Leis Orgânicas da Saúde.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nParágrafo único. A Secretaria Municipal da Saúde regulamentará, por meio de ato próprio, os procedimentos administrativos necessários para a efetivação do pagamento do incentivo adicional previsto neste artigo.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 20 DE OUTUBRO DE 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.591, de 20 de outubro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-11589",
+   "short": "Lei 11589/2025",
+   "title": "Lei nº 11.589, de 15 de outubro de 2025",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14253",
+   "first_law": "lei-2025-11589",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-10-15",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2025/14253/11.589_plo_0604-25.pdf",
+     "sha256": "22f3926b1d6436c64c202765b6fef33687be12d7c8e4c0304e8cdd2379c42a4c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.589, DE 15 DE OUTUBRO DE 2025 Dispõe sobre a concessão de isenção de ITBI de imóveis financiados junto à Cohab-CE.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Esta Lei concede isenção do Imposto Sobre a Transmissão de Bens Imóveis por Ato Oneroso Inter Vivos (ITBI) de imóveis financiados junto à Companhia de Habitação do Ceará (Cohab-CE), nos termos que estabelece, com o objetivo de fomentar a transferência da propriedade dos imóveis para os respectivos mutuários.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As transferências de propriedade de imóveis localizados nos conjuntos habitacionais descritos no Anexo I desta Lei realizadas pela Cohab-CE para os seus mutuários ficam isentas do ITBI.\nA isenção prevista no caput deste artigo abrangerá os fatos geradores ocorridos até 31 de dezembro de 2028 e será atestada por meio de declaração emitida mediante consulta ao portal da Secretaria Municipal das Finanças (Sefin).\nO disposto neste artigo não dá direito à restituição de valores pagos a título de ITBI referentes a títulos translativos de propriedade ainda não levados a registro no cartório de registro de imóveis competente.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os benefícios previstos nesta Lei não se aplicam à hipótese de a transferência de propriedade não ser realizada para adquirente pessoa física nem aos imóveis que estejam sendo utilizados como estabelecimento de pessoa jurídica ou empregados para o exercício de atividade econômica.\nParágrafo único. A vedação disposta no caput deste artigo não se aplica ao imóvel que seja utilizado pelo Microempreendedor Individual (MEI), definido na Lei Complementar federal n.º 123, de 14 de dezembro de 2006, como residência e para fins de realização de sua atividade.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Na hipótese de existência de dúvida acerca da localização do imóvel nos conjuntos habitacionais previstos no Anexo I desta Lei, serão utilizadas, para dirimir a dúvida, as delimitações cartográficas previstas nos anexos das Leis municipais n.º 10.087 e 10.088, de 4 de julho de 2013.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação, ficando revogadas as disposições em contrário.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 15 DE OUTUBRO DE 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.589, de 15 de outubro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-11588",
+   "short": "Lei 11588/2025",
+   "title": "Lei nº 11.588, de 15 de outubro de 2025",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14260",
+   "first_law": "lei-2025-11588",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-10-15",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2025/14260/11.588_plo_0605-25.pdf",
+     "sha256": "e1d5796081b006536ae7bb193c0a9c4ec26210df0da5d6f210f7557e30554fb2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.588, DE 15 DE OUTUBRO DE 2025 Dispõe sobre a concessão de isenção e de remissão de créditos tributários de IPTU de imóveis financiados junto à Cohab-CE.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Esta Lei concede isenção e remissão de créditos tributários do Imposto Sobre a Propriedade Predial e Territorial Urbana (IPTU) de imóveis financiados junto à Companhia de Habitação do Ceará (Cohab-CE), nos termos que estabelece, com o objetivo de fomentar a transferência da propriedade dos imóveis para os respectivos mutuários.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os imóveis financiados junto à Cohab-CE localizados nos conjuntos habitacionais descritos no Anexo I desta Lei serão isentos do IPTU relativamente aos fatos geradores dos exercícios de 2026 a 2028.\nParágrafo único. O disposto no caput deste artigo aplica-se somente aos imóveis que ainda estejam pendentes de transferência da propriedade para o mutuário junto ao competente cartório de registro de imóveis, desde que a lavratura do ato hábil à transmissão da propriedade para o mutuário seja realizada até o dia 31 de dezembro de 2028.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Ficam remitidos os créditos tributários do IPTU decorrentes dos fatos geradores ocorridos até o exercício de 2025, relativamente aos imóveis situados nos conjuntos habitacionais descritos no Anexo I desta Lei que tenham sido objeto de financiamento junto à Cohab-CE, desde que ainda não tenha havido a transferência de propriedade para o mutuário.\nA remissão prevista no caput deste artigo aplica-se somente se a lavratura do ato hábil à transmissão da propriedade para o mutuário for realizada até o dia 31 de dezembro de 2028.\nO disposto no caput deste artigo abrange os créditos tributários constituídos e não constituídos, inscritos e não inscritos na Dívida Ativa do Município, inclusive os que estejam com execução fiscal ajuizada.\nO benefício previsto no caput deste artigo não enseja direito à restituição de qualquer valor que tenha sido pago a título de IPTU até a data da publicação desta Lei.\nNo caso de créditos tributários objeto de parcelamento em curso, a remissão a que se refere o caput deste artigo alcança exclusivamente o saldo remanescente do parcelamento, não ensejando qualquer direito à restituição das parcelas já pagas até a data da publicação desta Lei.\nNo caso de créditos objeto de execução fiscal ajuizada, as custas processuais e demais encargos referentes aos processos ficarão a cargo do executado.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Os benefícios previstos nesta Lei não se aplicam à hipótese de a transferência de propriedade não ser realizada para adquirente pessoa física nem aos imóveis que estejam sendo utilizados como estabelecimento de pessoa jurídica ou empregados para o exercício de atividade econômica.\nParágrafo único. A vedação disposta no caput deste artigo não se aplica ao imóvel que seja utilizado pelo Microempreendedor Individual (MEI), definido na Lei Complementar federal n.º 123, de 14 de dezembro de 2006, como residência e para fins de realização de sua atividade.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Na hipótese de existência de dúvida acerca da localização do imóvel nos conjuntos habitacionais previstos no Anexo I nesta Lei, serão utilizadas, para dirimir a dúvida, as delimitações cartográficas previstas nos Anexos das Leis municipais n.º 10.087 e 10.088, de 4 de julho de 2013.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação, ficando revogadas as disposições em contrário.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 15 DE OUTUBRO DE 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.588, de 15 de outubro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-11587",
+   "short": "Lei 11587/2025",
+   "title": "Lei nº 11.587, de 14 de outubro de 2025",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14258",
+   "first_law": "lei-2025-11587",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-10-14",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2025/14258/11.587_plo_0533-25.pdf",
+     "sha256": "02386042e9edb53eb99e3951048843aa8cc8a78e7413bfc7a57f0b236c45f8bd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.587, DE 14 DE OUTUBRO DE 2025 Considera de utilidade pública a Associação Instituto Povos.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica considerada de utilidade pública a Associação Instituto Povos, pessoa jurídica de direito sem fins lucrativos inscrita no Cadastro Nacional de Pessoa Jurídica sob o número 10.469.645/0001-21.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 14 DE OUTUBRO DE 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.587, de 14 de outubro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-11586",
+   "short": "Lei 11586/2025",
+   "title": "Lei nº 11.586, de 14 de outubro de 2025",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14252",
+   "first_law": "lei-2025-11586",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-10-14",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2025/14252/11.586_plo_0308-25.pdf",
+     "sha256": "3c614c6ba8144f32b409f4870240b6ba577249282699c6116d14f6622177db33",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.586, DE 14 DE OUTUBRO DE 2025 Declara de utilidade pública a entidade Associação Cearense das Indústrias de Águas Adicionadas de Sais - Aceagua.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica declarada de utilidade pública a entidade Associação Cearense das Indústrias de Águas Adicionadas de Sais - Aceagua.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 14 DE OUTUBRO DE 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.586, de 14 de outubro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-11585",
+   "short": "Lei 11585/2025",
+   "title": "Lei nº 11.585, de 14 de outubro de 2025",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14257",
+   "first_law": "lei-2025-11585",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-10-14",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2025/14257/11.585_plo_0135-22.pdf",
+     "sha256": "e48f743ee4de550276bf5a1b5706a0d5e14a7f3ef41de5ff851a5cde3be8371f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.585, DE 14 DE OUTUBRO DE 2025 Institui o Dia Municipal do Atleta Olímpico, a ser celebrado anualmente no dia 3 de agosto, e dá outras providências.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído no Município de Fortaleza o Dia Municipal do Atleta Olímpico, que será celebrado anualmente todo dia 3 de agosto.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A data comemorativa ora instituída passará a constar no Calendário Oficial de Datas e Eventos do Município.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O poder público poderá organizar e promover eventos e palestras que tenham os seguintes objetivos, sem prejuízo de outros correlatos:\nI - valorizar os profissionais instrutores, treinadores e atletas do Município de Fortaleza que se dedicam às atividades esportivas de forma mais competitiva, procurando atingir bons resultados nas modalidades em que atuam;\nII - informar, esclarecer e promover iniciativas, programas e bolsas que assistam aos instrutores, aos treinadores e aos atletas olímpicos no Município de Fortaleza;\nIII - promover premiações aos instrutores, aos treinadores e aos atletas que se dedicam às competições olímpicas.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 14 DE OUTUBRO DE 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.585, de 14 de outubro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-11584",
+   "short": "Lei 11584/2025",
+   "title": "Lei nº 11.584, de 10 de outubro de 2025",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14251",
+   "first_law": "lei-2025-11584",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-10-10",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2025/14251/11.584_plo_0086-23.pdf",
+     "sha256": "3de2ef2104c0d1bd75c4b4edf1e7ec2917c4251af0599b509aa20ae89b9738f1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.584, DE 10 DE OUTUBRO DE 2025 Dispõe sobre a obrigatoriedade de permanência e acesso do (a) fisioterapeuta nas maternidades, nos hospitais e nas instituições congêneres quando contratados (as) pela própria paciente, durante todo o trabalho de pré-parto, parto e pós-parto imediato, na forma que menciona.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Dispõe sobre a obrigatoriedade de permanência e acesso do (a) fisioterapeuta nas maternidades, nos hospitais e nas instituições congêneres quando contratados (as) pela própria paciente, durante todo o trabalho de pré-parto, parto e pós-parto imediato, sempre que solicitado pela paciente, sem ônus e sem vínculos empregatícios com os estabelecimentos acima especificados, na forma que menciona.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A presença do (a) fisioterapeuta não excluirá a presença de acompanhante.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º VETADO.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º VETADO.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 10 DE OUTUBRO DE 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.584, de 10 de outubro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-11583",
+   "short": "Lei 11583/2025",
+   "title": "Lei nº 11.583, de 10 de outubro de 2025",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14249",
+   "first_law": "lei-2025-11583",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-10-10",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2025/14249/11.583_plo__0156-2025.pdf",
+     "sha256": "b9df7f1c81b586edf8d5e36c4c7466e3e7ff0fbc93ed9c2f0619be0591c3935c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.583, DE 10 DE OUTUBRO DE 2025 Institui o selo Autista a Bordo no Município de Fortaleza/CE, com o objetivo de identificar veículos que transportam pessoas com Transtorno do Espectro Autista (TEA) e conscientizar a sociedade sobre a necessidade de atenção especial em situações de risco.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o selo Autista a Bordo no Município de Fortaleza/CE, com o objetivo de identificar veículos que transportam pessoas com Transtorno do Espectro Autista (TEA) e conscientizar a sociedade sobre a necessidade de atenção especial em situações de risco.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O selo Autista a Bordo será concedido a pessoas com TEA ou a seus responsáveis legais, mediante comprovação da condição.\nParágrafo único. O Município poderá firmar convênios e parcerias para a confecção e a distribuição do selo Autista a Bordo.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º VETADO.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º VETADO.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O direito de uso do selo poderá ser cancelado em caso de descumprimento das normas estabelecidas para sua concessão, conforme regulamentação do Poder Executivo.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O Poder Executivo, o Conselho Municipal dos Direitos da Pessoa com Deficiência e as entidades da sociedade civil poderão promover campanhas de conscientização sobre o autismo e a importância do selo Autista a Bordo.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei entra em vigor na data de sua publicação, cabendo ao Poder Executivo regulamentá-la, inclusive quanto ao prazo de validade do selo e às condições para sua renovação.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 10 DE OUTUBRO DE 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.583, de 10 de outubro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-11582",
+   "short": "Lei 11582/2025",
+   "title": "Lei nº 11.582, de 10 de outubro de 2025",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14256",
+   "first_law": "lei-2025-11582",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-10-10",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2025/14256/11.582_plo_0314-23.pdf",
+     "sha256": "05e3199365badb65042cfdbc7b87ee33a04eb354c33da708955dd18eda6da347",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.582, DE 10 DE OUTUBRO DE 2025 Dispõe sobre a regulamentação da prática esportiva do parkour, no âmbito do Município de Fortaleza, e dá outras providências.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica disciplinada e regulamentada a prática da atividade esportiva parkour, no âmbito do Município de Fortaleza, obedecendo ao disposto nesta Lei.\nParágrafo único. Entendem-se como o esporte parkour as atividades que utilizam habilidades e capacidades corporais para superar obstáculos e desafios em ambientes naturais ou urbanos, podendo ser desenvolvidas individualmente ou em grupo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º VETADO.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º É livre a atividade esportiva parkour no Município de Fortaleza, visando torná-la acessível a todos os interessados, de modo que possam promover o desenvolvimento físico e mental, proporcionando a socialização, a diversão e a aprendizagem de todos os praticantes.\nParágrafo único. São objetivos específicos do esporte parkour:\nI - incentivar e valorizar o aperfeiçoamento da prática esportiva em todos os níveis;\nII - promover a socialização de crianças, jovens e adultos, independente de credo, raça ou classe social;\nIII - proporcionar melhoria na habilidade corporal e intelectual do praticante;\nIV - promover o incentivo da prática esportiva em espaços adequados, buscando parcerias junto à Administração Pública e à iniciativa privada; e\nV - promover, fomentar e estimular a elaboração de campeonatos em todo o Município.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Município de Fortaleza reconhece como fomentadoras da atividade esportiva a confederação, a federação, a liga e as entidades associativas que normatizam e difundem a prática do parkour.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 10 DE OUTUBRO DE 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.582, de 10 de outubro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
