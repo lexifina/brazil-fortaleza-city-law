@@ -1,0 +1,435 @@
+{
+ "country": {
+  "code": "BR-CE-FORTALEZA",
+  "name": "Fortaleza",
+  "slug": "brazil-fortaleza-city",
+  "lang": "pt",
+  "tz": "America/Fortaleza",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Fortaleza (SAPL)",
+   "email": "sapl@fortaleza.ce.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Fortaleza, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.fortaleza.ce.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Fortaleza, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Fortaleza, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.fortaleza.ce.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "6 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2025-11539": {
+   "label": "Lei nº 11.539, de 17 de junho de 2025",
+   "title": "INSTITUI O PROGRAMA DE APOIO À APRENDIZAGEM E EQUIDADE NO ÂMBITO DA REDE PÚBLICA MUNICIPAL DE ENSINO DE FORTALEZA E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2025-06-17",
+   "published": "2025-06-17",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14171",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-11538": {
+   "label": "Lei nº 11.538, de 13 de junho de 2025",
+   "title": "PRORROGA, ATÉ 24 DE JUNHO DE 2026, A VIGÊNCIA DO PLANO MUNICIPAL DE EDUCAÇÃO, APROVADO POR MEIO DA LEI Nº 10.371, DE 24 DE JUNHO DE 2015.",
+   "kind": "law",
+   "enacted": "2025-06-13",
+   "published": "2025-06-16",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14170",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-00429": {
+   "label": "Lei Complementar nº 429, de 13 de junho de 2025",
+   "title": "DISPÕE SOBRE A CRIAÇÃO DE CARGOS DE PROVIMENTO EFETIVO NO QUADRO DE PESSOAL DO MUNICÍPIO DE FORTALEZA E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2025-06-13",
+   "published": "2025-06-13",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14168",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-00428": {
+   "label": "Lei Complementar nº 428, de 12 de junho de 2025",
+   "title": "DISCIPLINA OS PROCEDIMENTOS REFERENTES À ABSORÇÃO DOS EMPREGADOS PÚBLICOS DA FUNDAÇÃO DE APOIO À GESTÃO INTEGRADA EM SAÚDE DE FORTALEZA (FAGIFOR) PELA SECRETARIA MUNICIPAL DA SAÚDE (SMS), E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2025-06-12",
+   "published": "2025-06-13",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14167",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-11512": {
+   "label": "Lei nº 11.512, de 26 de dezembro de 2024",
+   "title": "INSTITUI O DIA DO MARCO ZERO E O INCLUI NO CALENDÁRIO OFICIAL DO MUNICIPIO DE FORTALEZA.",
+   "kind": "law",
+   "enacted": "2024-12-26",
+   "published": "2024-12-26",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14080",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-11511": {
+   "label": "Lei nº 11.511, de 26 de dezembro de 2024",
+   "title": "DISPÕE SOBRE O ACESSO GRATUITO PARA MENOR DE 12(DOZE) ANOS ACOMPANHADO DO PAI OU RESPONSÁVEL LEGAL EM EVENTOS ESPORTIVOS NO MUNICÍPIO DE FORTALEZA.",
+   "kind": "law",
+   "enacted": "2024-12-26",
+   "published": "2024-12-26",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14079",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2025-11539",
+   "short": "Lei 11539/2025",
+   "title": "Lei nº 11.539, de 17 de junho de 2025",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14171",
+   "first_law": "lei-2025-11539",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-06-17",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2025/14171/lei_11.539_-_plo_0369-25.pdf",
+     "sha256": "f3a7b98da0a358731cb5f956bf82746e1fa68cd3507e32373abb49bd64ee0ccd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.539, DE 17 DE JUNHO DE 2025 Institui o Programa de Apoio à Aprendizagem e Equidade no âmbito da rede pública municipal de ensino de Fortaleza e dá outras providências.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no âmbito da rede pública municipal de ensino de Fortaleza, o Programa de Apoio à Aprendizagem e Equidade, com o objetivo de promover atividades pedagógicas complementares, voltadas à redução das desigualdades de aprendizagem entre estudantes do ensino fundamental e prioritariamente nas disciplinas curriculares de Língua Portuguesa e Matemática.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Programa de Apoio à Aprendizagem e Equidade possui natureza pedagógica e estratégica, com adesão voluntária pelas unidades escolares e participação facultativa dos professores e dos servidores que atuem nas escolas e/ou na Secretaria Municipal da Educação (SME).\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As ações do Programa serão organizadas com base em diagnóstico educacional, por meio de turmas agrupadas por níveis de aprendizagem, com metodologias ativas, personalizadas e inovadoras, orientadas por planejamento técnico da Secretaria Municipal da Educação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A SME será responsável pelo acompanhamento, pelo monitoramento e pela avaliação do Programa de Apoio à Aprendizagem e Equidade, com base em indicadores de aprendizagem, frequência escolar e engajamento estudantil, assegurando-se a transparência e a correta aplicação dos recursos públicos.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Fica autorizada a concessão de bolsas aos professores e aos servidores que atuem nas escolas e/ou na Secretaria Municipal da Educação que participarem das atividades do Programa de Apoio à Aprendizagem e Equidade, conforme critérios definidos em regulamento próprio, respeitada a legislação vigente.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º No âmbito do Programa de Apoio à Aprendizagem e Equidade, a Secretaria Municipal da Educação (SME) poderá instituir premiações, sob a forma de doação de equipamentos e/ou concessão de bolsas, destinadas aos estudantes do ensino fundamental da rede pública municipal de Fortaleza que se destacarem em ações de monitoria, protagonismo estudantil ou desempenho acadêmico.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Fica autorizada a concessão de transporte, passagens e demais despesas relativas a viagens e deslocamentos dos estudantes, dos professores e dos servidores que atuem nas escolas e/ou na SME, participantes do Programa de Apoio à Aprendizagem e Equidade, para fins de realização de atividades extracurriculares e de extensão educacional vinculadas à iniciativa.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º As despesas decorrentes da execução desta Lei correrão à conta de recursos do Tesouro municipal e do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (Fundeb) ou de dotação orçamentária específica da Secretaria Municipal da Educação, podendo ser suplementadas, se necessário.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Esta Lei poderá ser regulamentada por decreto do Chefe do Poder Executivo.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Esta Lei entra em vigor na data de sua publicação.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 17 DE JUNHO DE 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.539, de 17 de junho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-11538",
+   "short": "Lei 11538/2025",
+   "title": "Lei nº 11.538, de 13 de junho de 2025",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14170",
+   "first_law": "lei-2025-11538",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-06-16",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2025/14170/lei_11.538_-_plo_0402-25.pdf",
+     "sha256": "e64885d3bcdd3c62b2be1bd263131f1a446c00f0e9533d979934b14462145324",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.538, DE 13 DE JUNHO DE 2025 Prorroga, até 24 de junho de 2026, a vigência do Plano Municipal de Educação, aprovado por meio da Lei n.º 10.371, de 24 de junho de 2015.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica prorrogada, até 24 de junho de 2026, a vigência do Plano Municipal de Educação, aprovado por meio da Lei n.º 10.371, de 24 de junho de 2015.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data da sua publicação, revogadas as disposições em contrário.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 13 DE JUNHO DE 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.538, de 13 de junho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-00429",
+   "short": "LC 429/2025",
+   "title": "Lei Complementar nº 429, de 13 de junho de 2025",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14168",
+   "first_law": "lc-2025-00429",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-06-13",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2025/14168/lc_429_plc_0034-25.pdf",
+     "sha256": "761210dc3eb59e7f780fd236f3b5f714d5e428d60c44ea841942cb9c3df8d72d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 429, DE 13 DE JUNHO DE 2025 Dispõe sobre a criação de cargos de provimento efetivo no quadro de pessoal do Município de Fortaleza e dá outras providências.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI COMPLEMENTAR:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam criados, no quadro de pessoal do Município de Fortaleza, 256 (duzentos e cinquenta e seis) cargos de provimento efetivo, distribuídos conforme previsto no Anexo Único desta Lei Complementar.\nParágrafo único. Os cargos de que trata o Anexo Único desta Lei Complementar passam a integrar o Plano de Cargos, Carreiras e Salários (PCCS) dos servidores municipais da Saúde, instituído pela Lei n.º 9.265, de 11 de setembro de 2007.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os cargos de que trata o artigo anterior serão providos mediante prévia aprovação em concurso público, de acordo com o Estatuto dos Servidores Públicos do Município (Lei n.º 6.794, de 27 de dezembro de 1990), a fim de suprir as necessidades institucionais, respeitando o quantitativo da lotação global do quadro de pessoal, bem como a respectiva previsão orçamentária.\nParágrafo único. O provimento dos cargos a que se refere esta Lei Complementar dar-se-á sempre no padrão de vencimento inicial da carreira.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Competirá à Secretaria Municipal da Saúde (SMS) tomar as providências para a integração do servidor admitido, por meio de treinamento introdutório, dando- lhe conhecimento do ambiente de trabalho, dos direitos e dos deveres e das formas de promoção e progressão.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As despesas decorrentes desta Lei Complementar correrão por conta das dotações orçamentárias próprias da Secretaria Municipal da Saúde (SMS), suplementadas, se necessário.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei Complementar entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 13 DE JUNHO DE 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 429, de 13 de junho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-00428",
+   "short": "LC 428/2025",
+   "title": "Lei Complementar nº 428, de 12 de junho de 2025",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14167",
+   "first_law": "lc-2025-00428",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-06-13",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2025/14167/lc_428_plc_0032-25.pdf",
+     "sha256": "493d854123043abe4e81497e029f850adb46424c45b6ddd0cc15c6da406ca471",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 428, DE 12 DE JUNHO DE 2025 Disciplina os procedimentos referentes à absorção dos empregados públicos da Fundação de Apoio à Gestão Integrada em Saúde de Fortaleza (Fagifor) pela Secretaria Municipal da Saúde (SMS) e dá outras providências.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU SANCIONO A SEGUINTE LEI COMPLEMENTAR:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Esta Lei Complementar dispõe sobre a absorção dos empregados públicos da Fundação de Apoio à Gestão Integrada em Saúde de Fortaleza (Fagifor), extinta pela Lei Complementar n.º 422, de 20 de março de 2025, os quais passam a integrar o quadro único de pessoal do Poder Executivo, com lotação na Secretaria Municipal da Saúde (SMS).\nParágrafo único. Os empregados do quadro permanente da Fagifor em exercício na data de 20 de março de 2025 e então regidos pela Consolidação das Leis do Trabalho (CLT) passam a ser submetidos ao regime jurídico estatutário previsto na Lei n.º 6.794, de 27 de dezembro de 1990.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Ficam extintos os empregos públicos integrantes do quadro de pessoal da Fagifor, criados pela Resolução n.º 5 do Conselho Curador, de 24 de novembro de 2023.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Ficam criados no quadro de pessoal-parte permanente do Poder Executivo, para fins de lotação na SMS, os cargos de provimento efetivo constantes nos Anexos I, II e III desta Lei Complementar.\nOs cargos do Anexo I passam a integrar o Plano de Cargos, Carreiras e Salários (PCCS) dos servidores municipais médicos, instituído pela Lei n.º 9.310, de 6 de dezembro de 2007.\nOs cargos do Anexo II passam a integrar o PCCS dos servidores do ambiente de especialidade Saúde, instituído pela Lei n.º 9.265, de 11 de setembro de 2007.\nOs cargos do Anexo III passam a integrar o PCCS dos servidores do ambiente de especialidade Gestão Pública, instituído pela Lei n.º 9.277, de 10 de outubro de 2007.\nO provimento dos cargos a que se refere esta Lei Complementar dar-se-á sempre no padrão de vencimento inicial da carreira, conforme matriz hierárquica salarial e carga horária, na forma prevista nos respectivos PCCSs.\nAs cargas horárias dos cargos de provimento efetivo criados nos termos dos Anexos I, II e III ficam estabelecidas conforme as linhas de correlação entre a situação anterior na Fagifor e a situação atual, nos termos do Anexo IV desta Lei Complementar.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Os empregados a que se refere o parágrafo único do art. 1º serão enquadrados nos cargos de provimento efetivo criados por esta Lei Complementar, conforme os respectivos PCCSs, atendidos os critérios de correlação de atribuições, grau de escolaridade exigido, habilidades específicas dos empregos então exercidos na Fagifor, seguindo os perfis constantes no Anexo V desta Lei Complementar, carga horária e, ainda, o disposto no § 4º do art. 3º.\nParágrafo único. Ato da Secretaria Municipal do Planejamento, Orçamento e Gestão será publicado com o Quadro Discriminativo de Enquadramento previsto neste artigo.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A mudança de regime jurídico a que se refere esta Lei Complementar ocorrerá no prazo de até 120 (cento e vinte) dias, contados a partir de 20 de março de 2025, conforme previsto no art. 19, § 5º, da Lei Complementar n.º 422, de 20 de março de 2025.\nO estágio probatório dos servidores enquadrados nos termos do art. 4º desta Lei Complementar será de 3 (três) anos, a contar da data de ingresso no regime estatutário, ficando as correspondentes avaliações a cargo da SMS, sob o novo regime.\nVerificada a existência de decesso remuneratório quando do enquadramento de que trata o art. 4º desta Lei Complementar, considerando o somatório do último salário percebido pelo ex-empregado na Fagifor, incluída a gratificação de insalubridade ou periculosidade, com a nova remuneração no regime estatutário, a diferença será devida e paga a título de Vantagem Pessoal Nominalmente Identificada (VPNI).\nQuando houver majoração da atual carga horária, a VPNI prevista no parágrafo anterior considerará a nova jornada de trabalho a que se submeterá o servidor, sendo utilizado como parâmetro para seu cálculo o salário proporcional a essa mesma jornada a que faria jus o ex-empregado caso ainda pertencente ao quadro da Fagifor.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º A partir da publicação do ato que implemente a mudança de regime jurídico de que trata esta Lei Complementar não poderá ocorrer recolhimento, sob qualquer condição, quanto aos empregados absorvidos na forma do art. 1º:\nI - para o Instituto Nacional do Seguro Social (INSS);\nII - para o Fundo de Garantia de Tempo de Serviço (FGTS).\nOs contratos de trabalho dos empregados de que trata o art. 1º desta Lei Complementar serão considerados rescindidos a partir da data da publicação do ato a que se refere o caput deste artigo, procedendo-se às devidas anotações nas respectivas carteiras profissionais e fichas funcionais da mudança do regime jurídico funcional.\nO tempo de serviço prestado à Fagifor sob o regime da CLT será contabilizado no regime estatutário, exceto para fins de cumprimento do estágio probatório, na forma da legislação correlata.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O concurso público da Fagifor regido pelo edital n.º 1, de 23 de janeiro de 2024, publicado no suplemento do DOM de 23 de janeiro de 2024, fica prorrogado por 2 (dois) anos, a contar do término do prazo de validade original, conforme art. 20, § 3º, da Lei Complementar n.º 422, de 20 de março de 2025.\nOs candidatos aprovados dentro do número de vagas previstas no concurso público de que trata o caput deste artigo e que não haviam sido convocados serão convocados e nomeados dentro do prazo de validade do referido certame para ocupar os cargos de provimento efetivo criados por esta Lei Complementar, observados os critérios de correlação previstos no caput do art. 4º, com submissão ao regime estatutário previsto na Lei n.º 6.794, de 27 de dezembro de 1990, e lotação na SMS.\nAs nomeações de que trata o § 1º deste artigo serão realizadas de forma gradual nos anos de 2026, 2027 e 2028, até que todos os candidatos aprovados dentro do número de vagas sejam convocados.\nHavendo disponibilidade orçamentária e financeira, e observado ainda o limite de gastos com pessoal estabelecido na Lei Complementar federal n.º 101, de 4 de maio de 2000, fica o Poder Executivo autorizado a realizar, no ano de 2025, a nomeação dos candidatos de que trata o § 1º deste artigo.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º O passivo relativo a pagamento de pessoal, até sua extinção, será assumido pela SMS, observado o § 3º do art. 19 da Lei Complementar n.º 422, de 20 de março de 2025.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Fica autorizado ao Chefe do Poder Executivo municipal disciplinar, por meio de decreto ou outro ato normativo, medidas complementares que julgar necessárias.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. As despesas decorrentes desta Lei Complementar correrão à conta das dotações orçamentárias próprias da SMS, suplementadas, se necessário.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Esta Lei Complementar entra em vigor na data de sua publicação, revogando-se as disposições em contrário.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 12 DE JUNHO DE 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 428, de 12 de junho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-11512",
+   "short": "Lei 11512/2024",
+   "title": "Lei nº 11.512, de 26 de dezembro de 2024",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14080",
+   "first_law": "lei-2024-11512",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-26",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2024/14080/lei_n._11.512_2024.pdf",
+     "sha256": "9f88e7962cd0be501d725b72caad5ef5ffc73745723e706b37a8c2833adb6856",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.512, DE 26 DE DEZEMBRO DE 2024 Institui o Dia do Marco Zero e o inclui no Calendário Oficial do Município de Fortaleza.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU PROMULGO, NOS TERMOS DO PARÁGRAFO 6º DO ART. 53 DA LEI ORGÂNICA DO MUNICÍPIO, A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído no Município de Fortaleza o Dia do Marco Zero, que será celebrado anualmente todo dia 25 de julho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A data comemorativa ora instituída passará a constar no Calendário Oficial do Município de Fortaleza.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Nesse dia, serão encorajadas homenagens à memória de São Tiago, e dos pais fundadores de Fortaleza: Martim Soares Moreno, Pero Coelho de Souza, Simão Nunes, os padres jesuítas Francisco Pinto e Luís Figueira.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Haverá sessão solene na Câmara Municipal de Fortaleza para comemorar o Dia do Marco Zero, em dia próximo ao 25 de julho, ressalvado o recesso parlamentar.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 26 DE DEZEMBRO DE 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.512, de 26 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-11511",
+   "short": "Lei 11511/2024",
+   "title": "Lei nº 11.511, de 26 de dezembro de 2024",
+   "url": "https://sapl.fortaleza.ce.leg.br/norma/14079",
+   "first_law": "lei-2024-11511",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-26",
+     "source_url": "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2024/14079/lei_n._11.511_2024.pdf",
+     "sha256": "ed0f87c21168021165a4b41f284a84395da8609570e2d6c3670e429561f6dcc4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 11.511, DE 26 DE DEZEMBRO DE 2024.\nDispõe sobre o acesso gratuito para menor de 12 (doze) anos acompanhado do pai ou do responsável legal em eventos esportivos no Município de Fortaleza.\nFAÇO SABER QUE A CÂMARA MUNICIPAL DE FORTALEZA APROVOU E EU PROMULGO, NOS TERMOS DO PARÁGRAFO 6º DO ART. 53 DA LEI ORGÂNICA DO MUNICÍPIO, A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica assegurado, para menor de 12 (doze) anos, o acesso gratuito a even-tos esportivos realizados no Município de Fortaleza.\n§ 1.º O pai ou o responsável legal, além de estar acompanhado do menor, deverá apresentar documento de identidade ou certidão de nascimento comprovando a me-noridade do beneficiário.\n§ 2.º A gratuidade será em todos os equipamentos: estádios, ginásios ou estrutu-ras montáveis.\n§ 3.º Eventos municipais, nacionais ou internacionais.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Caberá às entidades promotoras do evento estabelecerem o setor ou os setores para o atendimento da gratuidade, divulgando-os amplamente através de mei-os de comunicação, a fim de que não impeçam ou dificultem a prática das atividades descritas no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O beneficiário da gratuidade deverá receber ingresso diferenciado fisica-mente daquele colocado à venda ao público pagante.\n§ 1.º O ingresso a que se refere o caput deverá ser oferecido pelos organizadores com antecedência mínima de 48 (quarenta e oito) horas da realização do evento.\n§ 2.º O prazo para que o beneficiário retire o ingresso a que se refere o caput en-cerrar-se-á 24 (vinte e quatro) horas antes do início do evento.\n§ 3.º Não será permitida a distribuição ou a entrega de ingresso para o beneficiá-rio, no dia do evento.\nRua Dr. Thompson Bulcão, 830, Bairro Luciano Cavalcante, Fortaleza, Ceará CEP: 60810-460 - Fone: (85) 3444-8300 DIÁRIO OFICIAL MUNICÍPIO DE FORTALEZA SECRETARIA MUNICIPAL DO GOVERNO 26 Dez 2024\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Fica estabelecido o percentual de 1% (um por cento) da capacidade de público do evento para o atendimento da gratuidade de que trata esta Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação, revogadas as disposi-ções em contrário.\nPAÇO DA PREFEITURA MUNICIPAL DE FORTALEZA, EM 26 DE DEZEMBRO DE 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 11.511, de 26 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
