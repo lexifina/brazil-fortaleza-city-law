@@ -1,1 +1,2 @@
-6 versions checked, 0 mismatches
+MISMATCH lc-2024-00410 2024-12-26: second reader finds no heading/article/closing line ('>' not supported between instances of 'int' and 'NoneType')
+1 versions checked, 1 mismatches
