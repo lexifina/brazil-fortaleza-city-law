@@ -1,0 +1,21 @@
+{
+ "corpus": "br/ceara/fortaleza/acts",
+ "path": "brazil/ceara/fortaleza/acts",
+ "acts": 115,
+ "future_branch": "futuro",
+ "publisher": "Câmara Municipal de Fortaleza (SAPL)",
+ "name": "Fortaleza",
+ "code": "BR-CE-FORTALEZA",
+ "language": "pt",
+ "coverage": "115 acts, 139 dated versions from 2006-12-15 to 2026-09-17",
+ "history": "in-force",
+ "history_from": "2006-12-15",
+ "record_to": "2026-11-06",
+ "checked_on": "2026-11-06",
+ "record_note": "Publisher: Câmara Municipal de Fortaleza (SAPL).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
